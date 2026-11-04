@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ÉLITE DENTAL | Odontología de Alta Gama</title>
+<!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS v3 Script -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary": "#ffffff",
+            "inverse-primary": "#e4c379",
+            "background": "#fff8f4",
+            "on-secondary-fixed-variant": "#00504e",
+            "surface-container-lowest": "#ffffff",
+            "on-surface-variant": "#4d4639",
+            "on-primary-container": "#fffbff",
+            "secondary-fixed-dim": "#6fd7d3",
+            "on-secondary-container": "#00706e",
+            "error-container": "#ffdad6",
+            "surface-container-highest": "#ece1d6",
+            "on-error": "#ffffff",
+            "inverse-surface": "#352f29",
+            "surface-bright": "#fff8f4",
+            "primary-container": "#8c7130",
+            "tertiary-container": "#6473a1",
+            "error": "#ba1a1a",
+            "secondary-container": "#8cf4ef",
+            "on-primary": "#ffffff",
+            "primary": "#71591a",
+            "on-secondary-fixed": "#00201f",
+            "on-primary-fixed": "#251a00",
+            "tertiary-fixed-dim": "#b6c5f8",
+            "surface-container": "#f7ece2",
+            "secondary": "#006a67",
+            "primary-fixed-dim": "#e4c379",
+            "outline-variant": "#d0c5b4",
+            "inverse-on-surface": "#faefe4",
+            "on-primary-fixed-variant": "#5a4304",
+            "tertiary": "#4c5b87",
+            "on-error-container": "#93000a",
+            "surface": "#fff8f4",
+            "primary-fixed": "#ffdf9a",
+            "on-background": "#201b15",
+            "surface-dim": "#e3d8ce",
+            "surface-tint": "#745b1c",
+            "outline": "#7e7667",
+            "on-tertiary-fixed": "#061942",
+            "on-secondary": "#ffffff",
+            "on-surface": "#201b15",
+            "surface-variant": "#ece1d6",
+            "on-tertiary-container": "#fefcff",
+            "surface-container-low": "#fdf2e7",
+            "secondary-fixed": "#8cf4ef",
+            "on-tertiary-fixed-variant": "#364570",
+            "surface-container-high": "#f2e6dc",
+            "tertiary-fixed": "#dbe1ff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1.5rem",
+            "space-xl": "2.5rem",
+            "space-2xl": "4rem",
+            "gutter-mobile": "1rem",
+            "margin-mobile": "1.25rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "margin": "3.5rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-sm": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "display-hero": ["Playfair Display"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "headline-md": ["Playfair Display"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "label-uppercase": ["Plus Jakarta Sans"],
+            "display-hero-mobile": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"],
+            "title-lg": ["Plus Jakarta Sans"],
+            "title-md": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "headline-sm": ["22px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "display-hero": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "body-sm": ["13px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-lg": ["17px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-md": ["15px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "label-uppercase": ["11px", { "lineHeight": "16px", "letterSpacing": "0.12em", "fontWeight": "700" }],
+            "display-hero-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "title-lg": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "title-md": ["17px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .material-symbols-outlined.fill-icon {
+      font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    /* Ambient luxury shadows */
+    .shadow-luxury-card {
+      box-shadow: 0 4px 20px -2px rgba(29, 24, 18, 0.04), 0 1px 3px rgba(143, 116, 51, 0.05);
+    }
+    .shadow-luxury-glow {
+      box-shadow: 0 16px 36px -8px rgba(113, 89, 26, 0.16);
+    }
+  </style>
+<style>
+html,body{margin:0;padding:0;background:#15120F}
+body > div { max-width:100vw; overflow-x:hidden }
+img{max-width:100%;height:auto}
+/* NAV PWA: FIJA abajo en móvil, oculta en desktop */
+@media (max-width: 767px) {
+  [data-pencil-name="Nav"] { position:fixed !important; bottom:0 !important; left:0 !important; right:0 !important; z-index:50 !important; box-shadow:0 -8px 24px rgba(0,0,0,0.45) !important; border-top:1px solid #2E2820 !important; padding-bottom:max(12px, env(safe-area-inset-bottom)) !important; background:#1B1712 !important }
+  body { padding-bottom:70px !important }
+}
+@media (min-width: 768px) {
+  [data-pencil-name="Nav"] { display:none !important }
+}
+/* TABLET */
+@media (min-width: 768px) and (max-width: 1024px) {
+  div[data-pencil-name="H1"] { font-size:46px !important }
+  div[data-pencil-name="HeroImg"] { height:400px !important }
+}
+/* DESKTOP */
+@media (min-width: 1025px) {
+  div[data-pencil-name="H1"] { font-size:52px !important; text-align:center }
+  div[data-pencil-name="HeroImg"] { width:1100px !important; height:460px !important }
+}
+/* MÓVIL detalle */
+@media (max-width: 767px) {
+  div[data-pencil-name="H1"] { font-size:28px !important; line-height:1.2 !important; text-align:center }
+  div[data-pencil-name="FormTitle"] { font-size:26px !important }
+  div[data-pencil-name="Sub"] { font-size:15px !important; text-align:center; padding:0 16px }
+  div[data-pencil-name="HeroImg"] { width:100% !important; height:280px !important }
+  [data-pencil-name="Badges"] { flex-wrap:wrap !important }
+  [data-pencil-name="Badges"] > div { width:100% !important }
+}
+/* CRAFT: sombras suaves internas en cards */
+[data-pencil-name="TestiCard"], [data-pencil-name="FaqCard"], [data-pencil-name="FormBox"], [data-pencil-name="MetCard"], [data-pencil-name="BeneGrid"] > div {
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.04);
+}
+/* focus visible en inputs */
+input:focus { border:1px solid #C9A96E !important; border-radius:12px }
+</style></head>
+<body class="bg-background text-on-surface antialiased font-body-md selection:bg-primary/20 selection:text-primary">
+<!-- ================= TOP APP BAR (Shared Component) ================= -->
+<header class="sticky top-0 z-50 flex items-center justify-between px-margin-mobile w-full h-16 bg-surface/90 backdrop-blur-md shadow-sm border-b border-outline-variant/30">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="dentistry">dentistry</span>
+<span class="font-headline-sm text-headline-sm tracking-wider text-primary font-bold">ÉLITE DENTAL</span>
+</div>
+<!-- Trailing Action -->
+<a class="bg-primary text-on-primary font-label-md text-label-md px-4 py-2 rounded-full hover:bg-primary-container active:scale-95 transition-all duration-150 shadow-sm flex items-center gap-1.5" href="#reserva">
+<span>Agendar</span>
+<span class="material-symbols-outlined text-sm" data-icon="calendar_month">calendar_month</span>
+</a>
+</header>
+<!-- ================= HERO SECTION ================= -->
+<section class="pt-6 pb-12 px-margin-mobile relative overflow-hidden">
+<div class="max-w-xl mx-auto flex flex-col">
+<!-- Badge superior sutil -->
+<div class="inline-flex items-center gap-2 self-start bg-surface-container border border-outline-variant/40 rounded-full px-3 py-1 mb-4">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-uppercase text-label-uppercase text-primary tracking-widest uppercase">CLÍNICA BOUTIQUE DE ALTA GAMA</span>
+</div>
+<!-- H1 Exacto -->
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-3 tracking-tight font-serif font-medium">
+        Tu sonrisa, en su versión más armónica
+      </h1>
+<!-- Subtítulo -->
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 leading-relaxed">
+        Odontología estética personalizada, mínimamente invasiva y guiada por tecnología digital 3D. El balance perfecto entre salud médica y sofisticación artística.
+      </p>
+<!-- Imagen Hero Editorial -->
+<div class="relative w-full rounded-2xl overflow-hidden shadow-luxury-card mb-6 border border-outline-variant/30 bg-surface-container-low aspect-[4/3]">
+<img alt="Paciente sonriendo en consultorio Élite Dental" class="w-full h-full object-cover object-center transform hover:scale-102 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida/AEtjO1WVk4WQuIjtF8TAyKJ8jzeqcftvIbopmC7AauoGucWKy4taynxiFVAH3jMJKxvl2aQfb5Bk1O0XMEQXS9gcHYylqhRgSX7I-WiOYFklHoIxCRfAa7B5hwGoQH6Vyp-Yjiorm6RVo_KxWnw5TO5cBfIgPk7B3Y1oGw2t3jDRUkkGmilsN3me4pvHp5vB7GKHY11MxvjC3ItvgiLbsgQF7KesHfGv1Pm7Ck9wUF2s5p8uN3_hgSrcRPU0EKc"/>
+<!-- Tag / Badge integrado sutil -->
+<div class="absolute bottom-3 left-3 bg-surface/90 backdrop-blur-md border border-outline-variant/40 rounded-full px-3.5 py-1.5 flex items-center gap-2 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-uppercase text-label-uppercase text-on-surface tracking-wider">Diseño Digital 3D Activo</span>
+</div>
+</div>
+<!-- CTA Principal & Confianza -->
+<div class="flex flex-col gap-3">
+<a class="w-full bg-primary-container text-on-primary-container py-3.5 px-6 rounded-xl font-label-md text-label-md flex items-center justify-center gap-2 hover:bg-primary active:scale-95 transition-all duration-200 shadow-luxury-glow" href="#reserva">
+<span>Agenda tu valoración — es gratis</span>
+<span class="material-symbols-outlined text-lg" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<div class="flex items-center justify-center gap-2 text-on-surface-variant font-body-sm text-body-sm pt-1">
+<span class="material-symbols-outlined text-secondary text-base fill-icon" data-icon="verified">verified</span>
+<span>Sin compromiso · Diagnóstico digital 3D incluido</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= STATS / METRICS BAR ================= -->
+<section class="px-margin-mobile pb-12">
+<div class="max-w-xl mx-auto bg-surface-container-low border border-outline-variant/30 rounded-2xl p-5 shadow-luxury-card">
+<div class="grid grid-cols-3 divide-x divide-outline-variant/40 text-center">
+<!-- Stat 1 -->
+<div class="px-2">
+<div class="flex items-center justify-center gap-1 text-primary mb-1">
+<span class="font-headline-sm text-headline-sm font-semibold">4.9</span>
+<span class="material-symbols-outlined text-sm fill-icon text-primary" data-icon="star">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-tight text-[12px]">+850 reseñas verificadas</p>
+</div>
+<!-- Stat 2 -->
+<div class="px-2">
+<div class="font-headline-sm text-headline-sm font-semibold text-on-surface mb-1">98%</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-tight text-[12px]">Pacientes nos recomiendan</p>
+</div>
+<!-- Stat 3 -->
+<div class="px-2">
+<div class="font-headline-sm text-headline-sm font-semibold text-secondary mb-1">95%</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-tight text-[12px]">Precisión en 1 visita</p>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= TRATAMIENTOS / ESPECIALIDADES ================= -->
+<section class="py-12 px-margin-mobile bg-surface-container-lowest border-y border-outline-variant/20" id="tratamientos">
+<div class="max-w-xl mx-auto">
+<div class="mb-8">
+<span class="font-label-uppercase text-label-uppercase text-secondary tracking-widest uppercase block mb-1">Procedimientos Exclusivos</span>
+<h2 class="font-headline-md text-headline-md text-on-surface font-serif">Tratamientos a Medida</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5">Tratamientos diseñados con rigor médico y acabados de naturalidad milimétrica.</p>
+</div>
+<div class="flex flex-col gap-4">
+<!-- Tratamiento 1 -->
+<div class="bg-surface rounded-xl p-5 border border-outline-variant/30 shadow-luxury-card hover:border-primary/50 transition-colors">
+<div class="flex items-start justify-between mb-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary border border-outline-variant/20">
+<span class="material-symbols-outlined text-xl" data-icon="sparkles">arrow_back_ios_new</span>
+</div>
+<span class="font-label-uppercase text-[10px] text-primary bg-primary/10 px-2.5 py-1 rounded-full uppercase tracking-wider">Alta Cosmética</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-1">Diseño de Sonrisa</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+            Carillas de porcelana ultrafinas, planeación digital estética y armonización facial personalizada para una expresión luminosa.
+          </p>
+<a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-primary font-semibold hover:text-primary-container transition-colors" href="#reserva">
+<span>Conocer detalles</span>
+<span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<!-- Tratamiento 2 -->
+<div class="bg-surface rounded-xl p-5 border border-outline-variant/30 shadow-luxury-card hover:border-primary/50 transition-colors">
+<div class="flex items-start justify-between mb-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary border border-outline-variant/20">
+<span class="material-symbols-outlined text-xl" data-icon="dentistry">dentistry</span>
+</div>
+<span class="font-label-uppercase text-[10px] text-secondary bg-secondary/10 px-2.5 py-1 rounded-full uppercase tracking-wider">Quirúrgico Guiado</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-1">Implantes Dentales</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+            Cirugía guiada mínimamente invasiva, integración ósea de grado premium y reposición en el mismo día con máxima predictibilidad.
+          </p>
+<a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-primary font-semibold hover:text-primary-container transition-colors" href="#reserva">
+<span>Conocer detalles</span>
+<span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<!-- Tratamiento 3 -->
+<div class="bg-surface rounded-xl p-5 border border-outline-variant/30 shadow-luxury-card hover:border-primary/50 transition-colors">
+<div class="flex items-start justify-between mb-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary border border-outline-variant/20">
+<span class="material-symbols-outlined text-xl" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<span class="font-label-uppercase text-[10px] text-primary bg-primary/10 px-2.5 py-1 rounded-full uppercase tracking-wider">Sin Brackets</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-1">Ortodoncia Invisible</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+            Alineadores transparentes de última generación sin brackets metálicos, escaneo intraoral 3D y tiempos optimizados.
+          </p>
+<a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-primary font-semibold hover:text-primary-container transition-colors" href="#reserva">
+<span>Conocer detalles</span>
+<span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= HISTORIAS Y TESTIMONIOS ================= -->
+<section class="py-12 px-margin-mobile">
+<div class="max-w-xl mx-auto">
+<div class="mb-8">
+<span class="font-label-uppercase text-label-uppercase text-primary tracking-widest uppercase block mb-1">Experiencias Reales</span>
+<h2 class="font-headline-md text-headline-md text-on-surface font-serif">Historias que Inspiran</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Voces de pacientes que confiaron la salud y armonía de su sonrisa.</p>
+</div>
+<div class="flex flex-col gap-4">
+<!-- Testimonio 1 -->
+<div class="bg-surface-container-low rounded-xl p-5 border border-outline-variant/30 shadow-luxury-card">
+<div class="flex items-center gap-3 mb-3">
+<img class="w-12 h-12 rounded-full object-cover border border-outline-variant/40" data-alt="Portrait photography of Valeria M., an elegant woman in her early thirties with a radiant confident smile, wearing a refined linen top, shot with soft natural studio daylight against a warm neutral architectural clinic backdrop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIfL7scfm5mkAJsXhg3-sxDvMqyt8Ch9u4IRJhRr_2IQdWXm379QUgVNWiihZy0e3ZKj1z_v5JKmfjmKGa2oykiG9M6OwdpsMl0HEqGTW6O-3Bj3qeqYYsAxZvkMNDzhiyDn8GJWQROCsBybD1lT_hC7_pk3raAXFKhxd49KyxqxAAmYZxgnL1673ON0-Ogz8_QfpuZ_hbVGyrFeBGgPGEOD-poN2TaAWUMHYGMPw3CUhMT4ZFovVfAOX0F6n_RvjtT-32nzstgGw"/>
+<div>
+<h4 class="font-title-md text-title-md text-on-surface leading-tight">Valeria M.</h4>
+<span class="font-body-sm text-body-sm text-primary font-medium text-[12px]">Diseño de Sonrisa</span>
+</div>
+<div class="ml-auto flex text-primary">
+<span class="material-symbols-outlined text-sm fill-icon" data-icon="star">star</span>
+<span class="material-symbols-outlined text-sm fill-icon" data-icon="star">star</span>
+<span class="material-symbols-outlined text-sm fill-icon" data-icon="star">star</span>
+<span class="material-symbols-outlined text-sm fill-icon" data-icon="star">star</span>
+<span class="material-symbols-outlined text-sm fill-icon" data-icon="star">star</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic leading-relaxed">
+            “El trato fue impecable desde el primer minuto. Mis carillas se ven completamente naturales y no sentí ningún dolor.”
+          </p>
+</div>
+<!-- Testimonio 2 -->
+<div class="bg-surface-container-low rounded-xl p-5 border border-outline-variant/30 shadow-luxury-card">
+<div class="flex items-center gap-3 mb-3">
+<img class="w-12 h-12 rounded-full object-cover border border-outline-variant/40" data-alt="Close up professional portrait of Carlos G., an executive man in his forties with well-groomed appearance smiling warmly and comfortably, captured with clean studio illumination and subtle champagne tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBctNcZjJWdiLYk2n8D09II_dwFQnDBHJ47jAI7axRA3x8mXoz_aFIkpkSNpnhF1JVTmbSUfCZlnWOkapHFk-vtX3gfaRwwJ6Glt_UxLETFhw-f1l9CLJ8VxXieli7QPJUKsr0LzCOERgwPQTmjvNiQirw-EOgE4_hpbmMj_5psD6o64MHa0D6OoD25swwK_8UeNOIOvF0HyL1_DPjP2VBC4M_z8Xp2F-DyJcbclVtOg7OUigmMWZOGuj1pSRNKiW0D5K6Dp9M57mo"/>
+<div>
+<h4 class="font-title-md text-title-md text-on-surface leading-tight">Carlos G.</h4>
+<span class="font-body-sm text-body-sm text-secondary font-medium text-[12px]">Implantes Dentales</span>
+</div>
+<div class="ml-auto flex text-primary">
+<span class="material-symbols-outlined text-sm fill-icon" data-icon="star">star</span>
+<span class="material-symbols-outlined text-sm fill-icon" data-icon="star">star</span>
+<span class="material-symbols-outlined text-sm fill-icon" data-icon="star">star</span>
+<span class="material-symbols-outlined text-sm fill-icon" data-icon="star">star</span>
+<span class="material-symbols-outlined text-sm fill-icon" data-icon="star">star</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic leading-relaxed">
+            “Recuperé la seguridad para sonreír en mi trabajo y eventos. La precisión del equipo médico es sobresaliente.”
+          </p>
+</div>
+<!-- Testimonio 3 -->
+<div class="bg-surface-container-low rounded-xl p-5 border border-outline-variant/30 shadow-luxury-card">
+<div class="flex items-center gap-3 mb-3">
+<img class="w-12 h-12 rounded-full object-cover border border-outline-variant/40" data-alt="Chic editorial style portrait of Sofia R., a cheerful creative woman in her twenties showing perfectly aligned teeth, bathed in gentle warm ambient light inside a high-end architectural dental suite." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDteKeNEkWorlbspSce07u8ooz2O0Q6h2RlBR3sHlxMoWwYju6qyjc1kyLggPrCxL8tFXStkwphm-A9DPBm0dAxvbSbFMuU8UowDqkwYV0qB2r-CExxQrd58i0128wH1l0V5hKtnB6CEV0VIam5o6af6GoshgI5unk7Zy-ScHvKR5IHoPBYScHh7m83m-lM0B6ZZi0hT6GuRJo6HR-QkvzNXhHFfu2b4jr1uKUmHNyEYww902rlIcbtJMpBhj14TblSn5R3_I5YFtQ"/>
+<div>
+<h4 class="font-title-md text-title-md text-on-surface leading-tight">Sofía R.</h4>
+<span class="font-body-sm text-body-sm text-primary font-medium text-[12px]">Ortodoncia Invisible</span>
+</div>
+<div class="ml-auto flex text-primary">
+<span class="material-symbols-outlined text-sm fill-icon" data-icon="star">star</span>
+<span class="material-symbols-outlined text-sm fill-icon" data-icon="star">star</span>
+<span class="material-symbols-outlined text-sm fill-icon" data-icon="star">star</span>
+<span class="material-symbols-outlined text-sm fill-icon" data-icon="star">star</span>
+<span class="material-symbols-outlined text-sm fill-icon" data-icon="star">star</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic leading-relaxed">
+            “Llevar alineadores invisibles fue facilísimo y el resultado superó todas mis expectativas.”
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= FORMULARIO DE RESERVA & SCARCITY ================= -->
+<section class="py-12 px-margin-mobile bg-surface-container-high/50" id="reserva">
+<div class="max-w-xl mx-auto">
+<!-- Badge Escasez -->
+<div class="bg-primary/10 border border-primary/20 rounded-xl p-3 mb-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl flex-shrink-0" data-icon="hourglass_top">hourglass_top</span>
+<p class="font-body-sm text-body-sm text-primary font-medium">
+          Cupos limitados para esta semana <span class="font-bold underline decoration-primary/40">(Solo 4 espacios disponibles)</span>
+</p>
+</div>
+<!-- Encabezado Form -->
+<div class="mb-6">
+<h2 class="font-headline-md text-headline-md text-on-surface font-serif mb-2">Reserva tu cita de valoración</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Completa el formulario en 30 segundos para apartar tu espacio preferencial sin costo ni compromiso.
+        </p>
+</div>
+<!-- Form Box -->
+<form class="bg-surface-container-lowest rounded-2xl p-6 border border-outline-variant/30 shadow-luxury-card flex flex-col gap-4" onsubmit="event.preventDefault(); alert('¡Gracias! Nuestro especialista se comunicará contigo vía WhatsApp en breve.');">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="name">Nombre y Apellido</label>
+<div class="relative">
+<span class="absolute inset-y-0 left-0 flex items-center pl-3.5 pointer-events-none text-outline">
+<span class="material-symbols-outlined text-lg" data-icon="person">person</span>
+</span>
+<input class="w-full pl-10 pr-4 py-3 rounded-xl bg-surface border border-outline-variant/50 text-on-surface placeholder:text-outline text-body-md focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all" id="name" placeholder="Ej. Camila Morales" required="" type="text"/>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="whatsapp">Número de WhatsApp</label>
+<div class="relative">
+<span class="absolute inset-y-0 left-0 flex items-center pl-3.5 pointer-events-none text-outline">
+<span class="material-symbols-outlined text-lg" data-icon="call">call</span>
+</span>
+<input class="w-full pl-10 pr-4 py-3 rounded-xl bg-surface border border-outline-variant/50 text-on-surface placeholder:text-outline text-body-md focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all" id="whatsapp" placeholder="+34 600 000 000" required="" type="tel"/>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="tratamiento">Tratamiento de interés</label>
+<div class="relative">
+<span class="absolute inset-y-0 left-0 flex items-center pl-3.5 pointer-events-none text-outline">
+<span class="material-symbols-outlined text-lg" data-icon="dentistry">dentistry</span>
+</span>
+<select class="w-full pl-10 pr-10 py-3 rounded-xl bg-surface border border-outline-variant/50 text-on-surface text-body-md focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all appearance-none" id="tratamiento">
+<option value="diseno">Diseño de Sonrisa (Carillas de porcelana)</option>
+<option value="implantes">Implantes Dentales Guiados</option>
+<option value="ortodoncia">Ortodoncia Invisible (Alineadores)</option>
+<option value="valoracion_general">Valoración Integral / Limpieza Profunda</option>
+</select>
+<span class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none text-outline">
+<span class="material-symbols-outlined text-lg" data-icon="expand_more">expand_more</span>
+</span>
+</div>
+</div>
+<!-- Botón Principal -->
+<button class="mt-2 w-full bg-primary-container text-on-primary-container py-3.5 px-6 rounded-xl font-label-md text-label-md flex items-center justify-center gap-2 hover:bg-primary active:scale-95 transition-all shadow-luxury-glow" type="submit">
+<span class="material-symbols-outlined text-lg fill-icon" data-icon="check_circle">check_circle</span>
+<span>Confirmar mi valoración sin costo</span>
+</button>
+<!-- Divisor sutil -->
+<div class="relative flex py-2 items-center">
+<div class="flex-grow border-t border-outline-variant/30"></div>
+<span class="flex-shrink mx-3 text-on-surface-variant font-label-uppercase text-[11px] uppercase tracking-wider">o preferencia inmediata</span>
+<div class="flex-grow border-t border-outline-variant/30"></div>
+</div>
+<!-- Botón WhatsApp Secundario -->
+<a class="w-full bg-surface-container text-secondary border border-secondary/30 py-3 px-4 rounded-xl font-label-md text-label-md flex items-center justify-center gap-2 hover:bg-surface-container-high transition-colors active:scale-95" href="https://wa.me/#" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-lg" data-icon="chat">chat</span>
+<span>Hablar directo con un especialista vía WhatsApp</span>
+</a>
+</form>
+</div>
+</section>
+<!-- ================= PREGUNTAS FRECUENTES (FAQ) ================= -->
+<section class="py-12 px-margin-mobile">
+<div class="max-w-xl mx-auto">
+<div class="mb-6">
+<span class="font-label-uppercase text-label-uppercase text-primary tracking-widest uppercase block mb-1">Dudas Habituales</span>
+<h2 class="font-headline-md text-headline-md text-on-surface font-serif">Preguntas Frecuentes</h2>
+</div>
+<div class="flex flex-col gap-3" id="faq-container">
+<!-- FAQ 1 -->
+<details class="group bg-surface rounded-xl border border-outline-variant/30 p-4 transition-all">
+<summary class="flex justify-between items-center cursor-pointer list-none font-title-md text-title-md text-on-surface font-semibold gap-3">
+<span>¿En qué consiste la primera cita de valoración gratuita?</span>
+<span class="material-symbols-outlined text-primary transform group-open:rotate-180 transition-transform" data-icon="keyboard_arrow_down">keyboard_arrow_down</span>
+</summary>
+<div class="mt-3 font-body-md text-body-md text-on-surface-variant leading-relaxed border-t border-outline-variant/20 pt-3">
+            Incluye un escaneo intraoral 3D de alta definición, fotografías clínicas diagnósticas, evaluación exhaustiva por nuestros especialistas y una propuesta digital personalizada de su plan de tratamiento sin ningún compromiso.
+          </div>
+</details>
+<!-- FAQ 2 -->
+<details class="group bg-surface rounded-xl border border-outline-variant/30 p-4 transition-all">
+<summary class="flex justify-between items-center cursor-pointer list-none font-title-md text-title-md text-on-surface font-semibold gap-3">
+<span>¿Los tratamientos de estética dental son dolorosos o invasivos?</span>
+<span class="material-symbols-outlined text-primary transform group-open:rotate-180 transition-transform" data-icon="keyboard_arrow_down">keyboard_arrow_down</span>
+</summary>
+<div class="mt-3 font-body-md text-body-md text-on-surface-variant leading-relaxed border-t border-outline-variant/20 pt-3">
+            Priorizamos la odontología mínimamente invasiva. Gracias a la tecnología de micro-preparación y protocolos de anestesia computarizada indolora, la experiencia es confortable, suave y preserva al máximo la estructura natural del diente.
+          </div>
+</details>
+<!-- FAQ 3 -->
+<details class="group bg-surface rounded-xl border border-outline-variant/30 p-4 transition-all">
+<summary class="flex justify-between items-center cursor-pointer list-none font-title-md text-title-md text-on-surface font-semibold gap-3">
+<span>¿Qué opciones de financiación y facilidades de pago ofrecen?</span>
+<span class="material-symbols-outlined text-primary transform group-open:rotate-180 transition-transform" data-icon="keyboard_arrow_down">keyboard_arrow_down</span>
+</summary>
+<div class="mt-3 font-body-md text-body-md text-on-surface-variant leading-relaxed border-t border-outline-variant/20 pt-3">
+            Disponemos de planes de pago flexibles hasta 24 meses sin intereses con entidades bancarias colaboradoras, así como pagos por etapas según la evolución clínica de su tratamiento.
+          </div>
+</details>
+</div>
+</div>
+</section>
+<!-- ================= FOOTER INSTITUCIONAL ================= -->
+<footer class="pt-10 pb-24 px-margin-mobile bg-surface-container border-t border-outline-variant/30">
+<div class="max-w-xl mx-auto flex flex-col gap-6 text-center sm:text-left">
+<!-- Marca & Descripción -->
+<div class="flex flex-col items-center sm:items-start gap-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="dentistry">dentistry</span>
+<span class="font-headline-sm text-headline-sm tracking-wider text-primary font-bold">ÉLITE DENTAL</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm">
+          Clínica odontológica de alta especialidad estética y reconstructiva. Excelencia clínica bajo un ambiente de serenidad y calidez arquitectónica.
+        </p>
+</div>
+<!-- Información Práctica -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-left border-y border-outline-variant/30 py-4 font-body-sm text-body-sm text-on-surface-variant">
+<div>
+<span class="font-label-uppercase text-label-uppercase text-on-surface block mb-1">Ubicación y Contacto</span>
+<p>Av. Paseo de Gracia 108, Planta 2ª</p>
+<p>contacto@elitedentalclinic.com</p>
+<p>+34 912 345 678</p>
+</div>
+<div>
+<span class="font-label-uppercase text-label-uppercase text-on-surface block mb-1">Horario de Atención</span>
+<p>Lunes a Viernes: 09:00 — 20:00</p>
+<p>Sábados: 10:00 — 14:00 (Citas preferenciales)</p>
+<p>Atención de urgencias 24/7</p>
+</div>
+</div>
+<!-- Certificaciones & Garantías -->
+<div class="flex flex-wrap items-center justify-center sm:justify-start gap-4 text-on-surface-variant font-label-uppercase text-[10px] tracking-wider">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-secondary" data-icon="verified_user">verified_user</span>
+<span>Colegio Oficial de Odontólogos</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-primary" data-icon="shield">shield</span>
+<span>Garantía Médica Certificada</span>
+</div>
+</div>
+<!-- Copyright -->
+<div class="text-center font-body-sm text-[12px] text-on-surface-variant/80 pt-2">
+        © 2025 ÉLITE DENTAL S.L. Todos los derechos reservados. Registro Sanitario C-08-009121.
+      </div>
+</div>
+</footer>
+<!-- ================= BOTTOM NAVIGATION BAR (Shared Component) ================= -->
+<!-- Contextual active tab: 'Inicio' represents the top landing page anchor -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 bg-surface/95 backdrop-blur-lg border-t border-outline-variant/30 shadow-[0_-4px_20px_-2px_rgba(32,27,21,0.06)] pb-safe">
+<!-- Tab 1: Inicio (Active) -->
+<a class="flex flex-col items-center justify-center text-primary font-bold py-1 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined text-2xl fill-icon" data-icon="home">home</span>
+<span class="font-label-uppercase text-label-uppercase mt-0.5">Inicio</span>
+</a>
+<!-- Tab 2: Tratamientos (Inactive) -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant py-1 hover:text-primary transition-colors duration-150 active:scale-90" href="#tratamientos">
+<span class="material-symbols-outlined text-2xl" data-icon="sparkles">arrow_back_ios_new</span>
+<span class="font-label-uppercase text-label-uppercase mt-0.5">Tratamientos</span>
+</a>
+<!-- Tab 3: Cita (Inactive) -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant py-1 hover:text-primary transition-colors duration-150 active:scale-90" href="#reserva">
+<span class="material-symbols-outlined text-2xl" data-icon="calendar_month">calendar_month</span>
+<span class="font-label-uppercase text-label-uppercase mt-0.5">Cita</span>
+</a>
+</nav>
+
+<script>
+(function(){
+  var rm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els = document.querySelectorAll('[data-pencil-name]');
+  if (!rm) {
+    els.forEach(function(e){
+      e.style.opacity='0'; e.style.transform='translateY(18px)';
+      e.style.transition='opacity .7s cubic-bezier(0.32,0.72,0,1), transform .7s cubic-bezier(0.32,0.72,0,1)';
+    });
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) { en.target.style.opacity='1'; en.target.style.transform='translateY(0)'; io.unobserve(en.target); }
+      });
+    }, {threshold:0.1});
+    els.forEach(function(e){ io.observe(e); });
+  }
+  document.querySelectorAll('a[href*="wa.me"], [data-pencil-name="SubmitBtn"], [data-pencil-name="CTA"]').forEach(function(b){
+    b.style.transition='transform .3s cubic-bezier(0.32,0.72,0,1)';
+    b.addEventListener('mouseenter', function(){ b.style.transform='scale(1.03)'; });
+    b.addEventListener('mousedown', function(){ b.style.transform='scale(0.97)'; });
+    b.addEventListener('mouseleave', function(){ b.style.transform='scale(1)'; });
+  });
+})();
+</script></body></html>
