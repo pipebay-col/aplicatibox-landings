@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es-CO"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Houm Colombia — Vende o arrienda tu inmueble sin trámites ni demoras</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-surface": "#191c1d",
+            "surface-variant": "#e1e3e4",
+            "surface-bright": "#f8f9fa",
+            "surface-container-highest": "#e1e3e4",
+            "on-error-container": "#93000a",
+            "on-error": "#ffffff",
+            "on-primary-fixed": "#061d2f",
+            "surface": "#f8f9fa",
+            "on-secondary": "#ffffff",
+            "on-primary-fixed-variant": "#34495c",
+            "primary-fixed": "#cfe5fd",
+            "inverse-surface": "#2e3132",
+            "on-secondary-fixed": "#261900",
+            "primary-container": "#0f2537",
+            "error": "#ba1a1a",
+            "on-tertiary-fixed-variant": "#3d4759",
+            "surface-container-low": "#f3f4f5",
+            "outline-variant": "#c3c7cd",
+            "secondary-container": "#fed488",
+            "on-tertiary-container": "#818b9f",
+            "tertiary-fixed-dim": "#bdc7dc",
+            "outline": "#74777d",
+            "surface-dim": "#d9dadb",
+            "surface-container-high": "#e7e8e9",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary-fixed": "#121c2c",
+            "secondary-fixed-dim": "#e9c176",
+            "primary-fixed-dim": "#b3c9e0",
+            "secondary-fixed": "#ffdea5",
+            "secondary": "#775a19",
+            "on-tertiary": "#ffffff",
+            "inverse-on-surface": "#f0f1f2",
+            "background": "#f8f9fa",
+            "on-primary-container": "#788da3",
+            "on-primary": "#ffffff",
+            "tertiary-fixed": "#d9e3f9",
+            "tertiary": "#040e1e",
+            "surface-tint": "#4c6075",
+            "error-container": "#ffdad6",
+            "primary": "#000f1d",
+            "on-surface-variant": "#43474c",
+            "on-secondary-container": "#785a1a",
+            "on-background": "#191c1d",
+            "on-secondary-fixed-variant": "#5d4201",
+            "surface-container": "#edeeef",
+            "inverse-primary": "#b3c9e0",
+            "tertiary-container": "#1a2434"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-xl": "2.5rem",
+            "margin": "1.5rem",
+            "gutter": "1rem",
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "label-lg": ["Inter"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "headline-sm": ["Inter"],
+            "headline-lg": ["Playfair Display"],
+            "label-sm": ["Inter"],
+            "body-md": ["Inter"],
+            "label-md": ["Inter"],
+            "body-sm": ["Inter"],
+            "headline-xl": ["Playfair Display"],
+            "headline-md": ["Playfair Display"],
+            "body-lg": ["Inter"],
+            "headline-xl-mobile": ["Playfair Display"]
+          },
+          "fontSize": {
+            "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "500" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "headline-xl-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary-container selection:text-on-primary">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 w-full bg-surface-container-lowest dark:bg-inverse-surface">
+<div class="max-w-[1280px] mx-auto flex justify-between items-center w-full px-6 py-3">
+<a class="flex items-center gap-2.5 group active:scale-[0.98] transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-primary dark:text-inverse-primary text-[24px]" data-icon="domain">domain</span>
+<span class="font-headline-md text-headline-md font-semibold text-primary dark:text-inverse-primary tracking-tight">Houm Colombia</span>
+</a>
+<a class="inline-flex items-center justify-center min-h-[44px] px-4 rounded-xl font-label-lg text-label-lg text-primary dark:text-inverse-primary hover:bg-surface-container-low dark:hover:bg-surface-dim active:scale-[0.98] transition-all duration-200" href="#valoracion">
+        Asesoría
+      </a>
+</div>
+</header>
+<main>
+<!-- 1. A - ATENCIÓN (Hero) -->
+<section class="bg-surface pt-space-lg pb-space-xl md:py-space-xl">
+<div class="max-w-[1280px] mx-auto px-margin md:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg lg:gap-12 items-center">
+<div class="lg:col-span-6 flex flex-col items-start">
+<!-- Badge superior de credencial real -->
+<div class="inline-flex items-center gap-2 bg-surface-container-lowest border border-outline-variant/40 rounded-full px-3.5 py-1.5 mb-space-md">
+<span class="material-symbols-outlined text-secondary text-[16px]" data-icon="verified" data-weight="fill" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Inmobiliaria certificada en Colombia • +5.000 propiedades gestionadas</span>
+</div>
+<!-- Titular H1 claro en 3 segundos -->
+<h1 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-primary mb-space-md">
+              Vende o arrienda tu inmueble en Colombia sin trámites ni demoras
+            </h1>
+<!-- Subtítulo específico del resultado -->
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-space-lg max-w-xl">
+              Valoración precisa, compradores verificados y cierre legal seguro en tiempo récord.
+            </p>
+<!-- CTA único de alto contraste -->
+<div class="w-full sm:w-auto flex flex-col items-stretch sm:items-start gap-2.5">
+<a class="inline-flex items-center justify-center gap-2.5 bg-primary-container text-on-primary min-h-[52px] px-space-lg rounded-xl font-label-lg text-label-lg hover:bg-primary active:scale-[0.98] transition-all duration-200" href="#valoracion">
+<span>Agendar ahora</span>
+<span class="material-symbols-outlined text-[20px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<div class="flex items-center justify-center sm:justify-start gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-[16px]" data-icon="schedule">schedule</span>
+<span class="font-label-md text-label-md">Respuesta en menos de 24 horas</span>
+</div>
+</div>
+</div>
+<!-- Imagen editorial luminosa -->
+<div class="lg:col-span-6">
+<div class="relative rounded-xl overflow-hidden border border-outline-variant/40 bg-surface-container-lowest">
+<img class="w-full h-[280px] sm:h-[360px] lg:h-[440px] object-cover" data-alt="A bright, sunlit modern luxury apartment living room in Bogota, Colombia, featuring floor-to-ceiling windows with natural daylight, warm oak hardwood floors, minimalist linen sofa, and curated architectural decor. Editorial architectural photography style with a clean, serene light-mode palette of crisp whites, soft grays, and subtle navy and warm sand accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1GGO_R7GDDHSibfUa6yogsMjucWnyuqX5l6KVnnLdEZD1VWAYKyZ7N80NBZH4fwy4yXnGTDB1zL6uCy-uMU9SxJq5B3BAGYlGLQeoqPbEMEQBUTLJJd-QcLu0_SZrnKB3wvCZacCzuMbJ9FBUDOgpcC8QHlauULsYFrdcAwJXN3ltNNGz3e_gGJcDaXYNkhDLAoNXAY-hAMIl8dKZgUnkvxIwPCt4rVtrEArtWzkAK62s7gZlkuJta7MW96wOLQ"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. I - INTERÉS (Problema y Proceso) -->
+<section class="bg-surface-container-lowest py-space-xl">
+<div class="max-w-[1280px] mx-auto px-margin md:px-8">
+<div class="max-w-3xl mb-space-xl">
+<span class="inline-block font-label-sm text-label-sm text-secondary tracking-widest mb-space-sm">EL PROBLEMA ACTUAL</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-space-md">
+            ¿Cansado de publicar tu inmueble sin recibir ofertas serias, perder tiempo en visitas y lidiar con trámites legales complejos?
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            En Houm Colombia transformamos la venta o arriendo de tu propiedad en una operación patrimonial clara, respaldada por datos reales del mercado y asesoría jurídica de principio a fin.
+          </p>
+</div>
+<!-- Proceso en 3 pasos numerados -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md md:gap-space-lg">
+<div class="bg-surface border border-outline-variant/40 rounded-xl p-space-lg flex flex-col gap-space-sm">
+<span class="font-headline-md text-headline-md text-secondary font-semibold">01</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Valoración</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Análisis real del mercado en tu zona para fijar el precio óptimo sin regalar tu patrimonio.
+            </p>
+</div>
+<div class="bg-surface border border-outline-variant/40 rounded-xl p-space-lg flex flex-col gap-space-sm">
+<span class="font-headline-md text-headline-md text-secondary font-semibold">02</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Plan personalizado</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Estrategia de comercialización y filtrado estricto de interesados calificados.
+            </p>
+</div>
+<div class="bg-surface border border-outline-variant/40 rounded-xl p-space-lg flex flex-col gap-space-sm">
+<span class="font-headline-md text-headline-md text-secondary font-semibold">03</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Resultado</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Cierre seguro, acompañamiento jurídico integral y pago garantizado.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. D - DESEO (Métricas, Beneficios y Testimonios) -->
+<section class="bg-surface py-space-xl">
+<div class="max-w-[1280px] mx-auto px-margin md:px-8 space-y-space-xl">
+<!-- 3 métricas de confianza -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md">
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-space-lg text-center">
+<p class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-1">+6 años</p>
+<p class="font-label-md text-label-md text-on-surface-variant">de trayectoria</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-space-lg text-center">
+<p class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-1">+12.000</p>
+<p class="font-label-md text-label-md text-on-surface-variant">clientes atendidos</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-space-lg text-center">
+<p class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-1">98%</p>
+<p class="font-label-md text-label-md text-on-surface-variant">cierres exitosos</p>
+</div>
+</div>
+<!-- 4 beneficios enfocados en RESULTADO -->
+<div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-space-lg">
+            Diseñado para proteger tu tiempo y tu patrimonio
+          </h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-space-lg flex items-start gap-space-md">
+<span class="material-symbols-outlined text-primary-container text-[24px] shrink-0" data-icon="bolt">bolt</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1">Venta o arriendo más rápido</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Posicionamiento estratégico ante compradores e inquilinos reales desde el primer día.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-space-lg flex items-start gap-space-md">
+<span class="material-symbols-outlined text-primary-container text-[24px] shrink-0" data-icon="gavel">gavel</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1">Respaldo jurídico total</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Contratos, estudio de títulos y trámites notariales revisados por especialistas.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-space-lg flex items-start gap-space-md">
+<span class="material-symbols-outlined text-primary-container text-[24px] shrink-0" data-icon="person_check">person_check</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1">Cero visitas improductivas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Validamos la capacidad financiera de cada interesado antes de agendar una visita.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-space-lg flex items-start gap-space-md">
+<span class="material-symbols-outlined text-primary-container text-[24px] shrink-0" data-icon="visibility">visibility</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1">Transparencia en cada paso</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Reportes claros de gestión, ofertas recibidas y estado del proceso en todo momento.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- 2 testimonios breves de propietarios en Colombia -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-space-lg flex flex-col justify-between gap-space-md">
+<p class="font-body-md text-body-md text-on-surface italic">
+              "Vendimos nuestro apartamento en Chicó en menos de seis semanas. Se encargaron de filtrar a los compradores y de todo el papeleo en notaría con total seriedad."
+            </p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-label-md text-label-md">CR</div>
+<div>
+<p class="font-label-lg text-label-lg text-primary">Carolina Restrepo</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Propietaria en Bogotá D.C.</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-space-lg flex flex-col justify-between gap-space-md">
+<p class="font-body-md text-body-md text-on-surface italic">
+              "Tenía mi casa en El Poblado sin arrendar por meses. Con Houm Colombia conseguimos inquilino verificado en 12 días y el contrato quedó blindado jurídicamente."
+            </p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-label-md text-label-md">AM</div>
+<div>
+<p class="font-label-lg text-label-lg text-primary">Andrés Mejía</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Propietario en Medellín, Antioquia</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. A - ACCIÓN (Formulario y WhatsApp) -->
+<section class="bg-surface-container-lowest py-space-xl" id="valoracion">
+<div class="max-w-[640px] mx-auto px-margin md:px-8">
+<div class="text-center mb-space-lg">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-space-sm">
+            Solicita tu valoración gratuita
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Déjanos tus datos y un asesor patrimonial te contactará en menos de 24 horas.
+          </p>
+</div>
+<form class="bg-surface border border-outline-variant/40 rounded-xl p-space-lg space-y-space-md" id="lead-form">
+<div>
+<label class="block font-label-md text-label-md text-primary mb-1.5" for="nombre">Nombre completo</label>
+<input class="w-full min-h-[48px] bg-surface-container-lowest border border-outline-variant rounded-lg px-4 font-body-md text-body-md text-on-surface focus:border-primary-container focus:ring-1 focus:ring-primary-container" id="nombre" name="nombre" placeholder="Ej. Juan Pablo Gómez" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-primary mb-1.5" for="whatsapp">WhatsApp</label>
+<input class="w-full min-h-[48px] bg-surface-container-lowest border border-outline-variant rounded-lg px-4 font-body-md text-body-md text-on-surface focus:border-primary-container focus:ring-1 focus:ring-primary-container" id="whatsapp" name="whatsapp" placeholder="Ej. 300 123 4567" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-primary mb-1.5" for="interes">Qué te interesa</label>
+<select class="w-full min-h-[48px] bg-surface-container-lowest border border-outline-variant rounded-lg px-4 font-body-md text-body-md text-on-surface focus:border-primary-container focus:ring-1 focus:ring-primary-container" id="interes" name="interes" required="">
+<option value="Vender mi inmueble">Vender mi inmueble</option>
+<option value="Arrendar mi inmueble">Arrendar mi inmueble</option>
+<option value="Asesoría patrimonial">Asesoría patrimonial</option>
+</select>
+</div>
+<button class="w-full min-h-[52px] bg-primary-container text-on-primary rounded-xl font-label-lg text-label-lg hover:bg-primary active:scale-[0.98] transition-all duration-200 flex items-center justify-center gap-2" type="submit">
+<span>Quiero mi valoración</span>
+<span class="material-symbols-outlined text-[20px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<div class="hidden rounded-lg bg-primary-fixed/40 text-primary p-3 text-center font-label-md text-label-md" id="form-feedback">
+            ¡Solicitud recibida! Un asesor de Houm Colombia te contactará pronto.
+          </div>
+<div class="relative flex py-2 items-center">
+<div class="flex-grow border-t border-outline-variant/60"></div>
+<span class="shrink mx-3 font-label-md text-label-md text-on-surface-variant">o si prefieres</span>
+<div class="flex-grow border-t border-outline-variant/60"></div>
+</div>
+<a class="w-full min-h-[52px] bg-surface-container-lowest border border-primary-container text-primary-container rounded-xl font-label-lg text-label-lg hover:bg-surface-container-low active:scale-[0.98] transition-all duration-200 flex items-center justify-center gap-2" href="https://wa.me/573246093116" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]" data-icon="chat">chat</span>
+<span>Hablar por WhatsApp directo</span>
+</a>
+<p class="text-center font-body-sm text-body-sm text-on-surface-variant pt-1">
+            Tus datos están protegidos bajo la Ley 1581 de 2012 de protección de datos personales en Colombia.
+          </p>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface-container-low dark:bg-inverse-surface border-t border-outline-variant dark:border-outline">
+<div class="max-w-[1280px] mx-auto flex flex-col items-center justify-center w-full px-6 py-8 gap-4">
+<div class="flex items-center gap-6">
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary active:scale-[0.98] transition-all duration-200" href="#valoracion">Privacidad</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary active:scale-[0.98] transition-all duration-200" href="#valoracion">Términos</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary active:scale-[0.98] transition-all duration-200" href="https://wa.me/573246093116" rel="noopener noreferrer" target="_blank">Contacto</a>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant text-center">
+        © 2025 Houm Colombia. Todos los derechos reservados.
+      </p>
+</div>
+</footer>
+<script>
+    document.getElementById('lead-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const feedback = document.getElementById('form-feedback');
+      feedback.classList.remove('hidden');
+      this.reset();
+    });
+  </script>
+</body></html>
