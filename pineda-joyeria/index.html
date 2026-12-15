@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pineda Joyería | Joyería Fina Artesanal en Colombia</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-background": "#1e1b19",
+            "surface-bright": "#fff8f5",
+            "surface-container-lowest": "#ffffff",
+            "primary-container": "#b55b41",
+            "on-secondary-container": "#785a1a",
+            "on-tertiary": "#ffffff",
+            "secondary-fixed": "#ffdea5",
+            "surface-container-highest": "#e9e1dd",
+            "secondary": "#775a19",
+            "surface-variant": "#e9e1dd",
+            "inverse-on-surface": "#f7efeb",
+            "tertiary-fixed": "#8ff4e7",
+            "surface-dim": "#e0d8d5",
+            "on-surface-variant": "#55433e",
+            "surface-container-high": "#eee7e3",
+            "inverse-surface": "#33302d",
+            "on-primary-fixed-variant": "#7a2f18",
+            "surface-container": "#f4ece8",
+            "surface-tint": "#99452d",
+            "on-primary": "#ffffff",
+            "on-tertiary-fixed-variant": "#00504a",
+            "surface-container-low": "#faf2ee",
+            "outline-variant": "#dbc1ba",
+            "on-primary-fixed": "#3b0900",
+            "on-tertiary-container": "#f4fffc",
+            "on-tertiary-fixed": "#00201d",
+            "secondary-container": "#fed488",
+            "on-secondary-fixed-variant": "#5d4201",
+            "tertiary": "#006860",
+            "tertiary-container": "#008379",
+            "on-secondary": "#ffffff",
+            "error": "#ba1a1a",
+            "on-error": "#ffffff",
+            "on-error-container": "#93000a",
+            "on-surface": "#1e1b19",
+            "background": "#fff8f5",
+            "primary-fixed": "#ffdbd1",
+            "outline": "#88726c",
+            "secondary-fixed-dim": "#e9c176",
+            "tertiary-fixed-dim": "#72d7cb",
+            "surface": "#fff8f5",
+            "primary": "#96432b",
+            "inverse-primary": "#ffb5a0",
+            "primary-fixed-dim": "#ffb5a0",
+            "error-container": "#ffdad6",
+            "on-secondary-fixed": "#261900",
+            "on-primary-container": "#fffbff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-xs": "0.25rem",
+            "gutter": "1rem",
+            "margin": "1.25rem",
+            "margin-desktop": "3rem",
+            "gutter-desktop": "1.5rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2.5rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "label-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Cormorant Garamond"],
+            "body-md": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Cormorant Garamond"],
+            "display-lg-mobile": ["Cormorant Garamond"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "display-lg": ["Cormorant Garamond"],
+            "headline-lg-mobile": ["Cormorant Garamond"]
+          },
+          "fontSize": {
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "500" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "headline-md": ["28px", { "lineHeight": "34px", "fontWeight": "600" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "42px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 bg-surface/95 backdrop-blur-md">
+<div class="max-w-7xl mx-auto flex justify-between items-center w-full px-margin md:px-margin-desktop h-16">
+<button aria-label="Abrir menú" class="p-2 -ml-2 rounded-lg text-on-surface hover:bg-surface-container-low hover:text-primary active:scale-95 transition-all duration-200" id="menu-toggle" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<a class="font-headline-md text-headline-md font-semibold tracking-tight text-on-surface" href="#">
+        Pineda Joyería
+      </a>
+<a class="font-label-lg text-label-lg text-primary hover:bg-surface-container-low px-3 py-2 rounded-lg active:scale-95 transition-all duration-200" href="#valoracion">
+        Cotizar
+      </a>
+</div>
+<!-- Mobile Drawer -->
+<nav class="hidden bg-surface-container-low px-margin py-space-md md:px-margin-desktop" id="mobile-menu">
+<ul class="flex flex-col gap-space-sm max-w-7xl mx-auto">
+<li><a class="block py-2 font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#proceso">Nuestro Proceso</a></li>
+<li><a class="block py-2 font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#beneficios">Garantía y Materiales</a></li>
+<li><a class="block py-2 font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#testimonios">Testimonios</a></li>
+<li><a class="block py-2 font-label-lg text-label-lg text-primary" href="#valoracion">Agendar valoración</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<!-- SECCIÓN A: ATENCIÓN (Hero) -->
+<section class="px-margin md:px-margin-desktop pt-space-lg pb-space-xl max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg lg:gap-gutter-desktop items-center">
+<div class="lg:col-span-6 flex flex-col items-start">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/40 font-label-sm text-label-sm text-on-secondary-container mb-space-md">
+<span class="material-symbols-outlined text-secondary" style="font-size: 16px;">verified</span>
+            Joyería Artesanal Certificada • Colombia
+          </span>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface mb-space-md">
+            Joyas únicas en oro y plata que eternizan tu historia
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-space-lg max-w-xl">
+            Piezas artesanales hechas a tu medida en Pineda Joyería, con oro certificado de 18k y diseño exclusivo sin intermediarios.
+          </p>
+<div class="w-full sm:w-auto flex flex-col items-center sm:items-start gap-space-sm">
+<a class="w-full sm:w-auto min-h-[52px] px-8 py-3.5 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 hover:bg-primary-container active:scale-95 transition-all duration-200 shadow-sm" href="#valoracion">
+<span>Agendar ahora</span>
+<span class="material-symbols-outlined" style="font-size: 20px;">arrow_forward</span>
+</a>
+<p class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary" style="font-size: 16px;">schedule</span>
+              Respuesta en menos de 24 horas
+            </p>
+</div>
+</div>
+<div class="lg:col-span-6">
+<div class="relative rounded-xl overflow-hidden bg-surface-container-low aspect-[4/5] sm:aspect-[4/3] lg:aspect-[4/5] border border-outline-variant/20">
+<img class="w-full h-full object-cover" data-alt="Editorial luxury macro photography of handcrafted 18k gold and emerald fine jewelry resting on a warm ivory travertine stone surface. Soft natural morning sunlight casts delicate shadows, highlighting the artisanal brushed gold texture and brilliant gemstone facets. Warm minimalist aesthetic with ivory, cream, and subtle terracotta-gold tones, shallow depth of field, high-end Colombian jewelry atelier." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRUTjQXiNluV8QdkGI2ZUcGf-xx-bDL55BlCh7W8Di_oETDPefW75xzwIldYh3Ci5b0nsOIf5h4hMZ0sPueFedwIJ53IwF3KBDbZl9yjJQl0M53LM8RZ_1i82nbEON-t4_OPL6-OTHBIzNE2u2hGYYCBvW7goL7xKViBBfIys5HfiOwE0zC-yglg0FY6jAyjo6VwxcIaFIfavs-F6wVAryhs_aGuiXNu23Sfq3K0VGauBhPuzGEpqpg_V7JixIqQ"/>
+</div>
+</div>
+</div>
+</section>
+<!-- SECCIÓN I: INTERÉS (Problema + Proceso en 3 pasos) -->
+<section class="bg-surface-container-low py-space-xl px-margin md:px-margin-desktop" id="proceso">
+<div class="max-w-7xl mx-auto">
+<div class="max-w-2xl mx-auto text-center mb-space-xl">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mb-space-md">
+            ¿Cansado de buscar joyas genéricas que pierden su brillo o no transmiten lo que quieres expresar?
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Las piezas producidas en masa carecen de alma, utilizan aleaciones de baja pureza y se desgastan con el tiempo. En nuestro taller orfebre creamos cada joya desde cero, pensada exclusivamente para ti.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md md:gap-gutter-desktop">
+<!-- Paso 01 -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg border border-outline-variant/25 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-headline-md text-headline-md text-primary">01</span>
+<span class="material-symbols-outlined text-secondary">chat_bubble</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-sm">01 Valoración</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Asesoría personalizada para definir estilo, metales, gemas y presupuesto real.
+              </p>
+</div>
+</div>
+<!-- Paso 02 -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg border border-outline-variant/25 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-headline-md text-headline-md text-primary">02</span>
+<span class="material-symbols-outlined text-secondary">design_services</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-sm">02 Plan personalizado</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Diseño exclusivo y boceto a tu medida con materiales certificados.
+              </p>
+</div>
+</div>
+<!-- Paso 03 -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg border border-outline-variant/25 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-headline-md text-headline-md text-primary">03</span>
+<span class="material-symbols-outlined text-secondary">diamond</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-sm">03 Resultado</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Una joya artesanal única, con garantía de por vida y entrega segura en toda Colombia.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECCIÓN D: DESEO (Métricas, 4 Beneficios, 2 Testimonios) -->
+<section class="py-space-xl px-margin md:px-margin-desktop max-w-7xl mx-auto" id="beneficios">
+<!-- Métricas de confianza -->
+<div class="grid grid-cols-3 gap-space-sm md:gap-gutter-desktop bg-surface-container rounded-xl p-space-md md:p-space-lg mb-space-xl text-center">
+<div>
+<p class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary">+10 años</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">de tradición orfebre</p>
+</div>
+<div class="border-x border-outline-variant/30 px-2">
+<p class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary">+3.500</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">piezas entregadas</p>
+</div>
+<div>
+<p class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary">99%</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">clientes satisfechos</p>
+</div>
+</div>
+<!-- 4 Beneficios enfocados en RESULTADO -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md mb-space-xl">
+<div class="bg-surface-container-lowest rounded-lg p-space-md border border-outline-variant/25 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary shrink-0">workspace_premium</span>
+<p class="font-body-md text-body-md text-on-surface">Oro de 18k y plata ley 925 certificados</p>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-space-md border border-outline-variant/25 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary shrink-0">auto_awesome</span>
+<p class="font-body-md text-body-md text-on-surface">Diseño exclusivo adaptado a tu estilo</p>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-space-md border border-outline-variant/25 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary shrink-0">verified_user</span>
+<p class="font-body-md text-body-md text-on-surface">Garantía de autenticidad y mantenimiento</p>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-space-md border border-outline-variant/25 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary shrink-0">local_shipping</span>
+<p class="font-body-md text-body-md text-on-surface">Envío asegurado a todo Colombia</p>
+</div>
+</div>
+<!-- Testimonios -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md md:gap-gutter-desktop" id="testimonios">
+<article class="bg-surface-container-low rounded-xl p-space-lg border border-outline-variant/20">
+<div class="flex items-center gap-1 text-secondary mb-space-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 18px;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 18px;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 18px;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 18px;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 18px;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-space-md">
+            "Mandé hacer el anillo de compromiso de mi prometida y superó cualquier expectativa. El acompañamiento por WhatsApp fue impecable y el certificado de oro 18k me dio total tranquilidad."
+          </p>
+<p class="font-label-lg text-label-lg text-on-surface-variant">Camila &amp; Andrés — Bogotá</p>
+</article>
+<article class="bg-surface-container-low rounded-xl p-space-lg border border-outline-variant/20">
+<div class="flex items-center gap-1 text-secondary mb-space-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 18px;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 18px;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 18px;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 18px;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 18px;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-space-md">
+            "Buscaba unos aretes en plata ley 925 con un diseño sobrio para un regalo especial. Llegaron a Medellín en tiempo récord, en un empaque hermoso y con acabados de alta joyería."
+          </p>
+<p class="font-label-lg text-label-lg text-on-surface-variant">Valentina Gómez — Medellín</p>
+</article>
+</div>
+</section>
+<!-- SECCIÓN A: ACCIÓN (Cierre + Formulario) -->
+<section class="bg-surface-container-low py-space-xl px-margin md:px-margin-desktop" id="valoracion">
+<div class="max-w-xl mx-auto bg-surface-container-lowest rounded-xl p-space-lg md:p-space-xl border border-outline-variant/30">
+<div class="text-center mb-space-lg">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mb-space-xs">
+            Da el primer paso hacia tu joya ideal
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Agenda tu valoración gratuita sin compromiso.
+          </p>
+</div>
+<form class="flex flex-col gap-space-md" id="lead-form">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="nombre">Nombre</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" id="nombre" name="nombre" placeholder="Ej. María Fernanda López" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="whatsapp">WhatsApp</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" id="whatsapp" inputmode="numeric" name="whatsapp" placeholder="Ej. 300 123 4567" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="interes">Qué te interesa</label>
+<select class="w-full h-12 px-4 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" id="interes" name="interes" required="">
+<option value="Anillos de compromiso">Anillos de compromiso</option>
+<option value="Cadenas y dijes">Cadenas y dijes</option>
+<option value="Diseño personalizado">Diseño personalizado</option>
+<option value="Aretes y pulseras">Aretes y pulseras</option>
+</select>
+</div>
+<button class="w-full min-h-[52px] mt-2 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 hover:bg-primary-container active:scale-95 transition-all duration-200" type="submit">
+<span>Quiero mi valoración</span>
+</button>
+</form>
+<div class="hidden mt-space-md p-space-md rounded-lg bg-surface-container-low border border-primary/30 text-center" id="form-success">
+<p class="font-label-lg text-label-lg text-primary">¡Solicitud recibida!</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Un asesor orfebre de Pineda Joyería te escribirá por WhatsApp en menos de 24 horas.</p>
+</div>
+<div class="flex items-center gap-3 my-space-md">
+<div class="h-px flex-1 bg-outline-variant/40"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">o si prefieres</span>
+<div class="h-px flex-1 bg-outline-variant/40"></div>
+</div>
+<a class="w-full min-h-[52px] rounded-lg border border-outline text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-2 hover:bg-surface-container-low active:scale-95 transition-all duration-200" href="https://wa.me/573226841035" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">chat</span>
+<span>Hablar por WhatsApp directo</span>
+</a>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center mt-space-md">
+          Tus datos están protegidos conforme a la Ley 1581 de 2012 de protección de datos en Colombia.
+        </p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant/20">
+<div class="max-w-7xl mx-auto flex flex-col items-center text-center w-full px-margin py-space-xl gap-space-md">
+<span class="font-headline-md text-headline-md font-semibold text-on-surface">Pineda Joyería</span>
+<div class="flex flex-wrap justify-center gap-space-md">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Aviso de Privacidad</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Términos y Condiciones</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Cuidados y Envíos</a>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        © 2024 Pineda Joyería. Todos los derechos reservados.
+      </p>
+</div>
+</footer>
+<script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    const leadForm = document.getElementById('lead-form');
+    const formSuccess = document.getElementById('form-success');
+    leadForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      leadForm.classList.add('hidden');
+      formSuccess.classList.remove('hidden');
+    });
+  </script>
+</body></html>

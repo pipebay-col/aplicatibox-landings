@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es-CO"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cima Medical Center | Odontología Especializada en Colombia</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container": "#efeeeb",
+            "primary": "#00685f",
+            "on-primary-fixed-variant": "#005049",
+            "tertiary-fixed-dim": "#b2cbd0",
+            "secondary-fixed": "#b7eaff",
+            "on-secondary": "#ffffff",
+            "surface-variant": "#e3e2e0",
+            "error": "#ba1a1a",
+            "primary-fixed": "#89f5e7",
+            "inverse-on-surface": "#f2f1ee",
+            "on-error": "#ffffff",
+            "on-primary-container": "#f4fffc",
+            "outline": "#6d7a77",
+            "on-tertiary": "#ffffff",
+            "inverse-surface": "#2f312f",
+            "background": "#faf9f6",
+            "on-primary": "#ffffff",
+            "primary-fixed-dim": "#6bd8cb",
+            "surface-tint": "#006a61",
+            "surface-container-lowest": "#ffffff",
+            "on-secondary-fixed": "#001f28",
+            "secondary-container": "#76dcff",
+            "on-tertiary-fixed-variant": "#344a4f",
+            "surface-container-highest": "#e3e2e0",
+            "tertiary-fixed": "#cee7ec",
+            "on-tertiary-container": "#f7feff",
+            "primary-container": "#008378",
+            "on-error-container": "#93000a",
+            "on-secondary-container": "#006077",
+            "on-background": "#1a1c1a",
+            "tertiary-container": "#61797d",
+            "surface": "#faf9f6",
+            "inverse-primary": "#6bd8cb",
+            "tertiary": "#496064",
+            "on-surface-variant": "#3d4947",
+            "secondary": "#006780",
+            "secondary-fixed-dim": "#6cd3f7",
+            "on-primary-fixed": "#00201d",
+            "surface-container-high": "#e9e8e5",
+            "outline-variant": "#bcc9c6",
+            "error-container": "#ffdad6",
+            "surface-bright": "#faf9f6",
+            "surface-dim": "#dbdad7",
+            "on-secondary-fixed-variant": "#004e61",
+            "on-tertiary-fixed": "#071f23",
+            "surface-container-low": "#f4f3f1",
+            "on-surface": "#1a1c1a"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1.5rem",
+            "space-xl": "2.5rem",
+            "space-sm": "0.5rem",
+            "margin": "2rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "body-sm": ["Plus Jakarta Sans"],
+            "display-lg": ["Playfair Display"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Playfair Display"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Playfair Display"]
+          },
+          "fontSize": {
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .ambient-shadow {
+      box-shadow: 0 12px 32px -8px rgba(19, 42, 46, 0.06);
+    }
+    .ambient-shadow-lg {
+      box-shadow: 0 20px 48px -12px rgba(19, 42, 46, 0.08);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar (Shared Component) -->
+<header class="bg-surface shadow-sm flex justify-between items-center w-full px-4 py-3 sticky top-0 z-50">
+<a class="flex items-center gap-2.5 group" href="#">
+<span class="material-symbols-outlined text-primary text-2xl">medical_services</span>
+<span class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface">Cima Medical Center</span>
+</a>
+<a class="font-label-lg text-label-lg text-primary font-semibold px-4 py-2 rounded-full hover:bg-surface-container active:scale-95 transition-all duration-200" href="#agendar">
+      Reservar
+    </a>
+</header>
+<main class="w-full overflow-x-hidden">
+<!-- 1. A - ATENCIÓN (Hero) -->
+<section class="max-w-6xl mx-auto px-4 md:px-8 pt-8 pb-16 md:py-20">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+<div class="lg:col-span-7 flex flex-col items-start">
+<div class="inline-flex items-center gap-2 bg-primary/10 text-primary px-3.5 py-1.5 rounded-full mb-6">
+<span class="material-symbols-outlined text-base" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-md text-label-md">Odontología Especializada Certificada • Colombia</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface mb-5">
+            Sonríe con seguridad, naturalidad y salud oral real
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-xl">
+            Diseño de sonrisa, rehabilitación e implantología en Cima Medical Center, sin dolor ni resultados artificiales.
+          </p>
+<div class="w-full sm:w-auto flex flex-col items-stretch sm:items-start gap-3">
+<a class="inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg px-8 py-4 rounded-xl ambient-shadow active:scale-95 transition-all duration-200 text-center" href="#agendar">
+<span>Agendar ahora</span>
+<span class="material-symbols-outlined text-xl">arrow_forward</span>
+</a>
+<div class="flex items-center justify-center sm:justify-start gap-1.5 text-on-surface-variant px-1">
+<span class="material-symbols-outlined text-base text-primary">schedule</span>
+<span class="font-body-sm text-body-sm">Respuesta en menos de 24 horas</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5">
+<div class="relative rounded-xl overflow-hidden ambient-shadow-lg bg-surface-container-lowest p-2">
+<img class="w-full h-80 sm:h-96 lg:h-[460px] object-cover rounded-lg" data-alt="Warm, candid editorial portrait of a friendly Colombian specialist dentist smiling naturally in a bright, modern dental clinic. Soft natural daylight illuminates a serene minimalist interior with warm cream walls, organic wood accents, and subtle teal details. The atmosphere feels calm, trustworthy, and luxurious rather than cold or clinical, matching a light-mode wellness aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNHUEcRLwkjIm5kZiprc6DRLL-4M9kGzcGITU5Iu6ThpcXO17hBB01M8cgC8-3COoNDuNN5CoWOaZxQ_yhS1Uz5fFNcnbUJ23GXthT98H92CArxxz3C521jrGNoZG3hUYwBFch2EFFD1s5OE4DHuydby--fpU9VB0RXlzFtPmIodMG41E5_K3kSt0SZOQRCKrOad2pGRYTybVA34Wz6MRxFdrx7S0X8Y4pWhSWfVax3saecHVsoii07ivec2I9CA"/>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. I - INTERÉS (Problema + Proceso en 3 pasos) -->
+<section class="bg-surface-container-low py-16 md:py-24">
+<div class="max-w-5xl mx-auto px-4 md:px-8">
+<div class="max-w-2xl mb-12">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mb-4">
+            ¿Cansado de ocultar tu sonrisa o temer a tratamientos odontológicos dolorosos y artificiales?
+          </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+            En Cima Medical Center practicamos una odontología conservadora y humana: respetamos la estructura natural de tus dientes, sin desgastes innecesarios ni sorpresas en tu tratamiento.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Paso 01 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 md:p-8 ambient-shadow flex flex-col justify-between">
+<div>
+<span class="inline-block font-headline-md text-headline-md text-primary mb-3">01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Valoración</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Diagnóstico digital completo de tu salud oral y armonía facial.
+              </p>
+</div>
+</div>
+<!-- Paso 02 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 md:p-8 ambient-shadow flex flex-col justify-between">
+<div>
+<span class="inline-block font-headline-md text-headline-md text-primary mb-3">02</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Plan personalizado</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Diseño de sonrisa o tratamiento a tu medida, claro y sin sorpresas.
+              </p>
+</div>
+</div>
+<!-- Paso 03 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 md:p-8 ambient-shadow flex flex-col justify-between">
+<div>
+<span class="inline-block font-headline-md text-headline-md text-primary mb-3">03</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Resultado</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Una sonrisa natural, funcional y saludable desde las primeras citas.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. D - DESEO (Métricas + Beneficios + Testimonios) -->
+<section class="py-16 md:py-24 max-w-5xl mx-auto px-4 md:px-8">
+<!-- Métricas de confianza -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-16">
+<div class="bg-surface-container-lowest rounded-xl p-6 text-center ambient-shadow">
+<p class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-1">+12 años</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">de experiencia</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 text-center ambient-shadow">
+<p class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-1">+4.500</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">sonrisas atendidas</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 text-center ambient-shadow">
+<p class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-1">98%</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">satisfacción en resultados</p>
+</div>
+</div>
+<!-- 4 Beneficios enfocados en RESULTADO -->
+<div class="mb-16">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mb-8 text-center md:text-left">
+          Por qué elegir Cima Medical Center
+        </h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-shadow flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-2xl shrink-0 mt-0.5">auto_awesome</span>
+<p class="font-body-md text-body-md text-on-surface font-medium">Resultados naturales que respetan tus facciones</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-shadow flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-2xl shrink-0 mt-0.5">biotech</span>
+<p class="font-body-md text-body-md text-on-surface font-medium">Tecnología odontológica digital de alta precisión</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-shadow flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-2xl shrink-0 mt-0.5">spa</span>
+<p class="font-body-md text-body-md text-on-surface font-medium">Procedimientos cómodos y prácticamente sin dolor</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-shadow flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-2xl shrink-0 mt-0.5">diversity_1</span>
+<p class="font-body-md text-body-md text-on-surface font-medium">Acompañamiento directo de especialistas en Cima Medical Center</p>
+</div>
+</div>
+</div>
+<!-- 2 Testimonios auténticos -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="bg-surface-container-low rounded-xl p-6 md:p-8 flex flex-col justify-between">
+<p class="font-body-md text-body-md text-on-surface italic mb-6">
+            “Tenía pánico al odontólogo y miedo de quedar con dientes falsos. En Cima me explicaron todo paso a paso, no sentí dolor y hoy sonrío en todas las fotos con total confianza.”
+          </p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center font-label-lg text-label-lg">
+              CM
+            </div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Carolina Mendoza</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Bogotá • Diseño de sonrisa</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-6 md:p-8 flex flex-col justify-between">
+<p class="font-body-md text-body-md text-on-surface italic mb-6">
+            “Me realicé un tratamiento de implantes dentales y la atención fue impecable desde la primera valoración. Recuperé la seguridad para hablar y comer sin molestias.”
+          </p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center font-label-lg text-label-lg">
+              AR
+            </div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Andrés Restrepo</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Medellín • Implantología</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. A - ACCIÓN (Formulario minimalista + WhatsApp) -->
+<section class="bg-surface-container-low py-16 md:py-24" id="agendar">
+<div class="max-w-xl mx-auto px-4 md:px-8">
+<div class="bg-surface-container-lowest rounded-xl p-6 sm:p-10 ambient-shadow-lg">
+<div class="text-center mb-8">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mb-3">
+              Da el primer paso hacia tu mejor sonrisa
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Déjanos tus datos y te contactaremos para agendar tu valoración personalizada.
+            </p>
+</div>
+<form class="space-y-5" id="lead-form">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="nombre">Nombre</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3.5 font-body-md text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all" id="nombre" name="nombre" placeholder="Tu nombre completo" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="whatsapp">WhatsApp</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3.5 font-body-md text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all" id="whatsapp" name="whatsapp" placeholder="Ej. 315 770 0096" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="interes">Qué te interesa</label>
+<select class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3.5 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all" id="interes" name="interes" required="">
+<option value="Diseño de sonrisa">Diseño de sonrisa</option>
+<option value="Implantes dentales">Implantes dentales</option>
+<option value="Ortodoncia">Ortodoncia</option>
+<option value="Valoración general">Valoración general</option>
+</select>
+</div>
+<button class="w-full bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg py-4 px-6 rounded-xl ambient-shadow active:scale-95 transition-all duration-200" type="submit">
+              Quiero mi valoración
+            </button>
+</form>
+<div class="hidden mt-4 p-4 rounded-lg bg-primary/10 text-primary text-center font-body-sm text-body-sm" id="form-success">
+            ¡Gracias! Hemos recibido tus datos. Te contactaremos en menos de 24 horas.
+          </div>
+<div class="flex items-center gap-3 my-6">
+<div class="h-px bg-outline-variant flex-1"></div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">o si prefieres</span>
+<div class="h-px bg-outline-variant flex-1"></div>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 border border-primary text-primary hover:bg-primary/5 font-label-lg text-label-lg py-4 px-6 rounded-xl active:scale-95 transition-all duration-200" href="https://wa.me/573157700096" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-xl">chat</span>
+<span>Hablar por WhatsApp directo</span>
+</a>
+<p class="font-label-sm text-label-sm text-on-surface-variant text-center mt-6">
+            Tus datos están protegidos conforme a la Ley 1581 de 2012 de protección de datos en Colombia.
+          </p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-surface-container-low flex flex-col items-center justify-center w-full px-4 py-6 gap-2 text-center">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+      © 2025 Cima Medical Center. Todos los derechos reservados.
+    </p>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#agendar">
+      Aviso de privacidad
+    </a>
+</footer>
+<script>
+    document.getElementById('lead-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      document.getElementById('form-success').classList.remove('hidden');
+      this.reset();
+    });
+  </script>
+</body></html>
