@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Leyla Barrios Spa Barranquilla | Bienestar y Estética</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "secondary-container": "#76dcff",
+            "background": "#faf9f6",
+            "surface-container": "#efeeeb",
+            "tertiary-container": "#61797d",
+            "error-container": "#ffdad6",
+            "surface": "#faf9f6",
+            "on-secondary-fixed": "#001f28",
+            "primary-fixed": "#89f5e7",
+            "outline-variant": "#bcc9c6",
+            "outline": "#6d7a77",
+            "tertiary-fixed-dim": "#b2cbd0",
+            "on-tertiary-container": "#f7feff",
+            "on-primary": "#ffffff",
+            "secondary": "#006780",
+            "primary-container": "#008378",
+            "secondary-fixed-dim": "#6cd3f7",
+            "on-surface": "#1a1c1a",
+            "on-error-container": "#93000a",
+            "on-error": "#ffffff",
+            "tertiary": "#496064",
+            "inverse-on-surface": "#f2f1ee",
+            "on-secondary-fixed-variant": "#004e61",
+            "primary": "#00685f",
+            "inverse-primary": "#6bd8cb",
+            "on-primary-fixed": "#00201d",
+            "error": "#ba1a1a",
+            "on-secondary": "#ffffff",
+            "on-secondary-container": "#006077",
+            "surface-variant": "#e3e2e0",
+            "on-tertiary-fixed": "#071f23",
+            "surface-container-lowest": "#ffffff",
+            "surface-dim": "#dbdad7",
+            "on-tertiary": "#ffffff",
+            "inverse-surface": "#2f312f",
+            "surface-bright": "#faf9f6",
+            "surface-container-highest": "#e3e2e0",
+            "surface-container-high": "#e9e8e5",
+            "on-surface-variant": "#3d4947",
+            "on-primary-fixed-variant": "#005049",
+            "surface-tint": "#006a61",
+            "secondary-fixed": "#b7eaff",
+            "on-tertiary-fixed-variant": "#344a4f",
+            "surface-container-low": "#f4f3f1",
+            "primary-fixed-dim": "#6bd8cb",
+            "on-background": "#1a1c1a",
+            "tertiary-fixed": "#cee7ec",
+            "on-primary-container": "#f4fffc"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "gutter": "1.5rem",
+            "space-md": "1rem",
+            "margin": "2rem",
+            "space-lg": "1.5rem",
+            "space-xs": "0.25rem",
+            "space-xl": "2.5rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Playfair Display"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Playfair Display"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "display-lg": ["Playfair Display"],
+            "headline-md": ["Playfair Display"]
+          },
+          "fontSize": {
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-inverse-surface shadow-sm dark:shadow-none flex justify-between items-center w-full px-space-md py-space-sm sticky top-0 z-50">
+<a class="flex items-center gap-space-sm active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-primary dark:text-inverse-primary" data-icon="spa">spa</span>
+<span class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface dark:text-inverse-on-surface">Leyla Barrios Spa</span>
+</a>
+<a class="font-label-lg text-label-lg text-primary dark:text-inverse-primary bg-primary/10 px-space-md py-space-sm rounded-full hover:bg-surface-container-low dark:hover:bg-surface-variant hover:text-primary dark:hover:text-inverse-primary active:scale-95 transition-all duration-200" href="#accion">
+      Reservar
+    </a>
+</header>
+<main class="max-w-md mx-auto md:max-w-2xl lg:max-w-5xl px-space-md pb-space-xl">
+<!-- 1. A - ATENCIÓN (Hero) -->
+<section class="pt-space-lg pb-space-xl flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-md">
+<div class="inline-flex items-center gap-space-xs self-start bg-primary/10 text-primary px-space-md py-space-xs rounded-full">
+<span class="material-symbols-outlined text-primary text-body-sm" data-icon="verified">verified</span>
+<span class="font-label-md text-label-md">Spa certificado en bienestar y estética • Barranquilla, Colombia</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface">
+          Recupera tu calma, luminosidad y bienestar en una sola sesión
+        </h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Rituales faciales, corporales y terapéuticos diseñados a tu medida en Leyla Barrios Spa Barranquilla, sin afanes y con resultados visibles desde el primer día.
+        </p>
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<a class="w-full bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg py-space-md px-space-lg rounded-xl flex items-center justify-center gap-space-sm shadow-sm active:scale-95 transition-all duration-200" href="#accion">
+<span>Agendar ahora</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<div class="flex items-center justify-center gap-space-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-body-sm text-primary" data-icon="schedule">schedule</span>
+<span class="font-body-sm text-body-sm">Respuesta en menos de 24 horas</span>
+</div>
+</div>
+</div>
+<div class="w-full overflow-hidden rounded-xl shadow-sm bg-surface-container-lowest">
+<img class="w-full h-72 md:h-96 object-cover" data-alt="A serene, luminous modern spa treatment cabin in Barranquilla featuring a massage bed dressed in crisp white and cream organic linen, surrounded by subtle botanical greenery and soft warm natural sunlight filtering through sheer curtains. The aesthetic is editorial minimalism with a warm cream, pure white, and subtle teal color palette, evoking calm, luxury, and holistic wellness." src="img/177123082568.jpg"/>
+</div>
+</section>
+<!-- 2. I - INTERÉS (Problema + Proceso en 3 pasos) -->
+<section class="py-space-xl flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-md">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          ¿Sientes la piel apagada, tensión acumulada y falta de tiempo real para ti?
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          El ritmo acelerado del día a día pasa factura en tu rostro y en tu cuerpo. Los protocolos genéricos no funcionan porque cada piel y cada nivel de estrés son distintos; mereces un espacio que escuche lo que realmente necesitas.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Paso 01 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-primary bg-primary/10 px-space-sm py-space-xs rounded-lg">01</span>
+<span class="material-symbols-outlined text-primary" data-icon="clinical_notes">clinical_notes</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface pt-space-xs">Valoración</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Diagnóstico personalizado de tu piel, nivel de tensión y objetivos reales.
+          </p>
+</div>
+<!-- Paso 02 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-primary bg-primary/10 px-space-sm py-space-xs rounded-lg">02</span>
+<span class="material-symbols-outlined text-primary" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface pt-space-xs">Plan personalizado</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Ritual facial o corporal adaptado a tus necesidades, con activos y técnicas específicas.
+          </p>
+</div>
+<!-- Paso 03 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-primary bg-primary/10 px-space-sm py-space-xs rounded-lg">03</span>
+<span class="material-symbols-outlined text-primary" data-icon="self_improvement">self_improvement</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface pt-space-xs">Resultado</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Piel visiblemente más luminosa, cuerpo ligero y mente en calma desde la primera visita.
+          </p>
+</div>
+</div>
+</section>
+<!-- 3. D - DESEO (Métricas de confianza + Beneficios + Testimonios) -->
+<section class="py-space-xl flex flex-col gap-space-xl">
+<!-- Métricas de confianza -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col items-center text-center gap-space-xs">
+<span class="font-headline-md text-headline-md text-primary">+10 años</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">de experiencia</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col items-center text-center gap-space-xs">
+<span class="font-headline-md text-headline-md text-primary">+4.500</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">clientes atendidos</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col items-center text-center gap-space-xs">
+<span class="font-headline-md text-headline-md text-primary">98%</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">satisfacción garantizada</span>
+</div>
+</div>
+<!-- 4 Beneficios enfocados en RESULTADO -->
+<div class="flex flex-col gap-space-md">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Resultados que sientes y se notan
+        </h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex items-start gap-space-md">
+<div class="bg-primary/10 p-space-sm rounded-xl shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="water_drop">water_drop</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Piel hidratada, firme y luminosa</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Activos dermatológicos y botánicos de alta eficacia.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex items-start gap-space-md">
+<div class="bg-primary/10 p-space-sm rounded-xl shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="spa">spa</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Alivio profundo de estrés y tensión</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Técnicas terapéuticas que liberan nudos musculares.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex items-start gap-space-md">
+<div class="bg-primary/10 p-space-sm rounded-xl shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="door_front">door_front</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Ambiente privado y libre de afanes en Barranquilla</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Espacios diseñados para tu desconexión total.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex items-start gap-space-md">
+<div class="bg-primary/10 p-space-sm rounded-xl shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="favorite">favorite</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Acompañamiento cercano y profesional</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Especialistas certificadas en cada etapa de tu ritual.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- 2 Testimonios -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs text-primary">
+<span class="material-symbols-outlined text-body-md" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-body-md" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-body-md" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-body-md" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-body-md" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+            "Salí con la piel súper luminosa y una sensación de paz increíble. Se nota el cuidado en cada detalle y cero afanes."
+          </p>
+<span class="font-label-md text-label-md text-on-surface-variant">Camila R. • Alto Prado, Barranquilla</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs text-primary">
+<span class="material-symbols-outlined text-body-md" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-body-md" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-body-md" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-body-md" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-body-md" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+            "El masaje terapéutico me quitó una tensión en la espalda que llevaba meses cargando. Excelente atención desde que llegas."
+          </p>
+<span class="font-label-md text-label-md text-on-surface-variant">Andrés M. • Riomar, Barranquilla</span>
+</div>
+</div>
+</section>
+<!-- 4. A - ACCIÓN (Formulario minimalista + WhatsApp directo) -->
+<section class="py-space-xl" id="accion">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg md:p-space-xl shadow-sm flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs text-center">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Da el primer paso hacia tu bienestar
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Déjanos tus datos y nuestro equipo te contactará para agendar tu espacio ideal.
+          </p>
+</div>
+<form class="flex flex-col gap-space-md" id="lead-form">
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface" for="nombre">Nombre</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg p-space-md font-body-md text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" id="nombre" name="nombre" placeholder="Tu nombre completo" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface" for="whatsapp">WhatsApp</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg p-space-md font-body-md text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" id="whatsapp" name="whatsapp" placeholder="Ej. 316 752 2957" required="" type="tel"/>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface" for="interes">Qué te interesa</label>
+<select class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg p-space-md font-body-md text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" id="interes" name="interes">
+<option value="Limpieza e hidratación facial">Limpieza e hidratación facial</option>
+<option value="Masaje terapéutico y relajante">Masaje terapéutico y relajante</option>
+<option value="Ritual corporal completo">Ritual corporal completo</option>
+<option value="Valoración personalizada">Valoración personalizada</option>
+</select>
+</div>
+<button class="w-full bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg py-space-md px-space-lg rounded-xl shadow-sm active:scale-95 transition-all duration-200 mt-space-xs" type="submit">
+            Quiero mi valoracion
+          </button>
+</form>
+<div class="hidden bg-primary/10 text-primary rounded-xl p-space-md text-center font-body-sm text-body-sm" id="form-feedback">
+          ¡Gracias! Hemos recibido tu solicitud. Te escribiremos por WhatsApp en menos de 24 horas.
+        </div>
+<div class="flex items-center gap-space-md">
+<div class="h-px bg-outline-variant/50 flex-1"></div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">o si prefieres</span>
+<div class="h-px bg-outline-variant/50 flex-1"></div>
+</div>
+<a class="w-full bg-transparent border border-primary text-primary hover:bg-primary/10 font-label-lg text-label-lg py-space-md px-space-lg rounded-xl flex items-center justify-center gap-space-sm active:scale-95 transition-all duration-200" href="https://wa.me/573167522957" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span>Hablar por WhatsApp directo</span>
+</a>
+<p class="font-label-sm text-label-sm text-on-surface-variant text-center">
+          Tus datos están protegidos conforme a la Ley 1581 de 2012 de protección de datos en Colombia.
+        </p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface flex flex-col items-center text-center gap-space-sm w-full px-space-md py-space-lg">
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant">
+      © 2025 Leyla Barrios Spa. Todos los derechos reservados.
+    </p>
+<div class="flex flex-wrap justify-center gap-space-md">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#accion">Política de Privacidad</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#accion">Términos y Condiciones</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#accion">Tratamiento de Datos</a>
+</div>
+</footer>
+<script>
+    document.getElementById('lead-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      this.classList.add('hidden');
+      document.getElementById('form-feedback').classList.remove('hidden');
+    });
+  </script>
+</body></html>
