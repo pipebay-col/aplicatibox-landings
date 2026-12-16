@@ -242,7 +242,7 @@
 </header>
 <main class="max-w-md mx-auto">
 <!-- 1. A - ATENCIÓN (Hero) -->
-<section class="px-4 pt-6 pb-10 flex flex-col gap-6">
+<section class="px-4 pt-6 pb-10 flex flex-col gap-6" id="ab-s1">
 <div class="inline-flex items-center gap-1.5 self-start bg-primary/10 text-primary px-3 py-1.5 rounded-full">
 <span class="material-symbols-outlined text-base" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
 <span class="font-label-md text-label-md">Clínica estética certificada • Cali, Colombia</span>
@@ -268,7 +268,7 @@
 </div>
 </section>
 <!-- 2. I - INTERÉS (Problema y Proceso) -->
-<section class="px-4 py-10 bg-surface-container-low flex flex-col gap-6">
+<section class="px-4 py-10 bg-surface-container-low flex flex-col gap-6" id="ab-s2">
 <div class="flex flex-col gap-3">
 <h2 class="font-headline-md text-headline-md text-on-surface">
           ¿Cansada de irritaciones, vellos encarnados y tratamientos que no dan resultados?
@@ -308,7 +308,7 @@
 </div>
 </section>
 <!-- 3. D - DESEO (Prueba social y Beneficios) -->
-<section class="px-4 py-10 flex flex-col gap-8">
+<section class="px-4 py-10 flex flex-col gap-8" id="ab-s3">
 <!-- Métricas de confianza -->
 <div class="grid grid-cols-3 gap-3 bg-surface-container-lowest p-4 rounded-xl ambient-shadow text-center">
 <div class="flex flex-col gap-0.5">
@@ -450,4 +450,8 @@
       document.getElementById('formSuccess').classList.remove('hidden');
     });
   </script>
+
+<!-- Menú inferior tipo app (AplicatiBox) -->
+<style>#ab-menu-app{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;justify-content:space-around;align-items:center;gap:4px;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid rgba(0,0,0,.08);box-shadow:0 -4px 20px rgba(0,0,0,.08);font-family:inherit}#ab-menu-app a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;font-weight:600;color:#374151;text-decoration:none;padding:4px 0;border-radius:12px}#ab-menu-app a.ab-wa{color:#fff;background:#25D366}body{padding-bottom:76px}@media (min-width:768px){#ab-menu-app{display:none}body{padding-bottom:0}}</style>
+<nav id="ab-menu-app" aria-label="Menú"><a href="#" class=""><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Inicio</span></a><a href="#ab-s3" class=""><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16M4 12h16M4 19h10"/></svg><span>Servicios</span></a><a href="#leadForm" class=""><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><path d="M4 6l8 7 8-7"/></svg><span>Contacto</span></a><a href="https://wa.me/573012753743" target="_blank" rel="noopener" class="ab-wa"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/></svg><span>WhatsApp</span></a></nav>
 </body></html>

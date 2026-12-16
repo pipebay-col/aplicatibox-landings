@@ -174,7 +174,7 @@
 <!-- ==============================================
            FASE 1: ATENCIÓN (Hero Section)
            ============================================== -->
-<section class="px-4 pt-6 pb-6 bg-gradient-to-b from-surface via-surface-container-lowest to-surface flex flex-col">
+<section class="px-4 pt-6 pb-6 bg-gradient-to-b from-surface via-surface-container-lowest to-surface flex flex-col" id="ab-s1">
 <!-- Badge Superior -->
 <div class="inline-flex items-center gap-1.5 self-start px-3 py-1 rounded-full bg-primary-fixed/60 border border-primary/10 mb-3.5">
 <span class="w-1.5 h-1.5 rounded-full bg-brand-deep animate-pulse"></span>
@@ -236,7 +236,7 @@
 <!-- ==============================================
            FASE 2: INTERÉS (Diagnóstico + Ruta en 3 Pasos)
            ============================================== -->
-<section class="px-4 py-7 bg-surface-container-low/60 border-y border-outline-variant/25">
+<section class="px-4 py-7 bg-surface-container-low/60 border-y border-outline-variant/25" id="ab-s2">
 <!-- Pain Point Card -->
 <div class="bg-surface-container-lowest rounded-2xl p-5 border border-outline-variant/40 shadow-sm relative overflow-hidden mb-7">
 <div class="w-1.5 h-full bg-brand-arctic absolute top-0 left-0"></div>
@@ -301,7 +301,7 @@
 <!-- ==============================================
            FASE 3: DESEO (Beneficios + Métricas + Prueba Social)
            ============================================== -->
-<section class="px-4 py-7 bg-surface-container-lowest flex flex-col">
+<section class="px-4 py-7 bg-surface-container-lowest flex flex-col" id="ab-s3">
 <div class="mb-5">
 <span class="font-label-sm text-[11px] font-bold text-brand-arctic tracking-wider uppercase">ODONTOLOGÍA RECONSTRUCTIVA</span>
 <h2 class="font-headline-md text-2xl font-bold text-primary mt-1">Soluciones diseñadas para durar toda la vida</h2>
@@ -488,7 +488,7 @@
 <!-- ==============================================
            PREGUNTAS FRECUENTES (Acordeones FAQ)
            ============================================== -->
-<section class="px-4 py-7 bg-surface-container-lowest">
+<section class="px-4 py-7 bg-surface-container-lowest" id="ab-s5">
 <div class="text-center mb-4">
 <span class="font-label-sm text-[11px] font-bold text-brand-arctic uppercase tracking-wider">RESOLVEMOS TUS DUDAS</span>
 <h2 class="font-headline-md text-xl font-bold text-primary mt-1">Preguntas Frecuentes</h2>
@@ -611,4 +611,8 @@
 })();
 </script>
 <img src="https://handles-shaw-performer-shorts.trycloudflare.com/api/t/clinicaartica" width="1" height="1" style="display:none" alt="">
+
+<!-- Menú inferior tipo app (AplicatiBox) -->
+<style>#ab-menu-app{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;justify-content:space-around;align-items:center;gap:4px;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid rgba(0,0,0,.08);box-shadow:0 -4px 20px rgba(0,0,0,.08);font-family:inherit}#ab-menu-app a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;font-weight:600;color:#374151;text-decoration:none;padding:4px 0;border-radius:12px}#ab-menu-app a.ab-wa{color:#fff;background:#25D366}body{padding-bottom:76px}@media (min-width:768px){#ab-menu-app{display:none}body{padding-bottom:0}}</style>
+<nav id="ab-menu-app" aria-label="Menú"><a href="#" class=""><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Inicio</span></a><a href="#ab-s2" class=""><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16M4 12h16M4 19h10"/></svg><span>Servicios</span></a><a href="#formulario-valoracion" class=""><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><path d="M4 6l8 7 8-7"/></svg><span>Contacto</span></a><a href="https://wa.me/573216423818?text=Hola%2C%20quiero%20una%20valoraci%C3%B3n%20de%20implantes%20en%20Cl%C3%ADnica%20%C3%81rtica." target="_blank" rel="noopener" class="ab-wa"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/></svg><span>WhatsApp</span></a></nav>
 </body></html>

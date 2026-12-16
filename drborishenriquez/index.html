@@ -152,7 +152,7 @@
 </header>
 <main class="w-full max-w-7xl mx-auto overflow-hidden">
 <!-- 1. ATENCIÓN (HERO SECTION) -->
-<section class="px-margin-mobile pt-6 pb-space-lg md:pt-12 md:pb-space-xl">
+<section class="px-margin-mobile pt-6 pb-space-lg md:pt-12 md:pb-space-xl" id="ab-s1">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
 <!-- Left: Text & Pitch -->
 <div class="lg:col-span-7 flex flex-col items-start">
@@ -209,7 +209,7 @@
 </div>
 </section>
 <!-- 2. INTERÉS (CREDENCIALES Y AUTORIDAD MÉDICA) -->
-<section class="px-margin-mobile py-space-lg bg-surface-container-low border-y border-outline-variant/30">
+<section class="px-margin-mobile py-space-lg bg-surface-container-low border-y border-outline-variant/30" id="ab-s2">
 <!-- Metrics Bento Grid -->
 <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-space-lg">
 <div class="bg-surface p-5 rounded-xl border border-outline-variant/30 ambient-teal-shadow flex flex-col justify-between">
@@ -269,7 +269,7 @@
 </div>
 </section>
 <!-- 3. DESEO (PROCEDIMIENTOS QUIRÚRGICOS DE AUTOR) -->
-<section class="px-margin-mobile py-space-xl">
+<section class="px-margin-mobile py-space-xl" id="ab-s3">
 <div class="text-center max-w-2xl mx-auto mb-12">
 <span class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-widest block mb-2">Cirugía de Autor</span>
 <h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary font-medium">Procedimientos Signature</h2>
@@ -426,7 +426,7 @@
 </div>
 </section>
 <!-- 4. ACCIÓN (CIERRE DE ALTA CONVERSIÓN) -->
-<section class="px-margin-mobile py-space-lg mb-space-lg">
+<section class="px-margin-mobile py-space-lg mb-space-lg" id="ab-s4">
 <div class="bg-primary-container text-white rounded-3xl p-8 md:p-14 relative overflow-hidden shadow-2xl">
 <!-- Background subtle accent -->
 <div class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-white/5 blur-3xl pointer-events-none"></div>
@@ -452,7 +452,7 @@
 </div>
 </section>
 <!-- 5. PREGUNTAS FRECUENTES (FAQ INTERACTIVO) -->
-<section class="px-margin-mobile py-space-lg max-w-4xl mx-auto">
+<section class="px-margin-mobile py-space-lg max-w-4xl mx-auto" id="ab-s5">
 <div class="text-center mb-8">
 <span class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-widest block mb-1">Dudas Habituales</span>
 <h2 class="font-headline-md text-headline-md text-primary">Información Clara para tu Decisión</h2>
@@ -529,4 +529,8 @@
 </div>
 </aside>
 <img src="https://handles-shaw-performer-shorts.trycloudflare.com/api/t/drborishenriquez" width="1" height="1" style="display:none" alt="">
+
+<!-- Menú inferior tipo app (AplicatiBox) -->
+<style>#ab-menu-app{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;justify-content:space-around;align-items:center;gap:4px;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid rgba(0,0,0,.08);box-shadow:0 -4px 20px rgba(0,0,0,.08);font-family:inherit}#ab-menu-app a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;font-weight:600;color:#374151;text-decoration:none;padding:4px 0;border-radius:12px}#ab-menu-app a.ab-wa{color:#fff;background:#25D366}body{padding-bottom:76px}@media (min-width:768px){#ab-menu-app{display:none}body{padding-bottom:0}}</style>
+<nav id="ab-menu-app" aria-label="Menú"><a href="#" class=""><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Inicio</span></a><a href="#ab-s2" class=""><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16M4 12h16M4 19h10"/></svg><span>Servicios</span></a><a href="#ab-s4" class=""><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><path d="M4 6l8 7 8-7"/></svg><span>Contacto</span></a><a href="https://wa.me/573106304050?text=Hola%20Dr.%20Boris%20Henr%C3%ADquez%2C%20deseo%20agendar%20mi%20valoraci%C3%B3n" target="_blank" rel="noopener" class="ab-wa"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/></svg><span>WhatsApp</span></a></nav>
 </body></html>
