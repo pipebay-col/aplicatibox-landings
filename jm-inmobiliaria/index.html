@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es-CO"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>JM Inmobiliaria | Inmobiliaria en Colombia • Respaldo Patrimonial</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error-container": "#93000a",
+            "secondary-container": "#fed488",
+            "tertiary-fixed-dim": "#bdc7dc",
+            "tertiary-container": "#1a2434",
+            "on-primary-fixed": "#061d2f",
+            "on-secondary-fixed-variant": "#5d4201",
+            "surface-container-highest": "#e1e3e4",
+            "surface": "#f8f9fa",
+            "surface-dim": "#d9dadb",
+            "secondary-fixed": "#ffdea5",
+            "error-container": "#ffdad6",
+            "primary-fixed-dim": "#b3c9e0",
+            "on-secondary": "#ffffff",
+            "on-background": "#191c1d",
+            "on-tertiary-fixed-variant": "#3d4759",
+            "on-tertiary-fixed": "#121c2c",
+            "inverse-on-surface": "#f0f1f2",
+            "surface-container-high": "#e7e8e9",
+            "background": "#f8f9fa",
+            "on-primary-fixed-variant": "#34495c",
+            "primary-fixed": "#cfe5fd",
+            "secondary-fixed-dim": "#e9c176",
+            "on-tertiary": "#ffffff",
+            "surface-container-low": "#f3f4f5",
+            "outline": "#74777d",
+            "on-surface-variant": "#43474c",
+            "on-primary-container": "#788da3",
+            "secondary": "#775a19",
+            "tertiary-fixed": "#d9e3f9",
+            "primary": "#000f1d",
+            "error": "#ba1a1a",
+            "tertiary": "#040e1e",
+            "surface-variant": "#e1e3e4",
+            "on-error": "#ffffff",
+            "surface-container": "#edeeef",
+            "surface-tint": "#4c6075",
+            "on-secondary-fixed": "#261900",
+            "on-primary": "#ffffff",
+            "on-tertiary-container": "#818b9f",
+            "surface-container-lowest": "#ffffff",
+            "inverse-primary": "#b3c9e0",
+            "outline-variant": "#c3c7cd",
+            "primary-container": "#0f2537",
+            "surface-bright": "#f8f9fa",
+            "on-surface": "#191c1d",
+            "on-secondary-container": "#785a1a",
+            "inverse-surface": "#2e3132"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "margin": "1.5rem",
+            "space-xl": "2.5rem",
+            "space-lg": "1.5rem",
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "label-lg": ["Inter"],
+            "body-lg": ["Inter"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"],
+            "body-md": ["Inter"],
+            "body-sm": ["Inter"],
+            "headline-sm": ["Inter"],
+            "headline-xl-mobile": ["Playfair Display"],
+            "label-sm": ["Inter"],
+            "headline-md": ["Playfair Display"],
+            "headline-xl": ["Playfair Display"],
+            "label-md": ["Inter"]
+          },
+          "fontSize": {
+            "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "headline-xl-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "500" }],
+            "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    details summary::-webkit-details-marker {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body-md text-body-md antialiased pb-24 selection:bg-primary-container selection:text-on-primary">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 w-full bg-surface-container-lowest/95 backdrop-blur-md shadow-[0_2px_12px_rgba(15,37,55,0.05)]">
+<div class="max-w-7xl mx-auto flex justify-between items-center w-full px-6 py-3">
+<a class="flex items-center gap-2.5 group" href="#inicio">
+<span class="material-symbols-outlined text-primary-container text-[26px]" data-icon="domain">domain</span>
+<span class="font-headline-sm text-headline-sm font-bold tracking-tight text-primary">JM Inmobiliaria</span>
+</a>
+<!-- Web Navigation Cluster -->
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-lg text-label-lg text-primary font-semibold transition-colors" href="#inicio">Inicio</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#opiniones">Opiniones</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#preguntas">Preguntas</a>
+</nav>
+<a class="inline-flex items-center justify-center min-h-[40px] px-4 py-2 rounded-xl bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary active:scale-[0.98] transition-all duration-200" href="#contacto">
+        Asesoría
+      </a>
+</div>
+</header>
+<main class="w-full">
+<!-- 1. ATENCIÓN: #inicio -->
+<section class="px-margin pt-space-lg pb-space-xl max-w-7xl mx-auto" id="inicio">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<div class="lg:col-span-7 flex flex-col items-start">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant/40 mb-space-md">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Inmobiliaria en Colombia • Respaldo Patrimonial</span>
+</div>
+<h1 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-primary mb-space-md">
+            Compra, vende o arrienda tu inmueble con total respaldo
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-space-lg max-w-2xl">
+            Acompañamiento jurídico, valoración real de mercado y gestión directa de principio a fin en JM Inmobiliaria.
+          </p>
+<div class="flex flex-col sm:flex-row w-full sm:w-auto gap-space-sm">
+<a class="inline-flex items-center justify-center gap-2.5 min-h-[52px] px-space-lg rounded-xl bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary active:scale-[0.98] transition-all duration-200 shadow-[0_8px_24px_rgba(15,37,55,0.12)]" href="https://wa.me/573160878103" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]" data-icon="chat">chat</span>
+<span>Agendar por WhatsApp</span>
+</a>
+<a class="inline-flex items-center justify-center min-h-[52px] px-space-lg rounded-xl bg-transparent border border-primary-container text-primary-container font-label-lg text-label-lg hover:bg-surface-container-low active:scale-[0.98] transition-all duration-200" href="#servicios">
+              Ver servicios
+            </a>
+</div>
+</div>
+<div class="lg:col-span-5 mt-space-sm lg:mt-0">
+<div class="relative rounded-xl overflow-hidden border border-outline-variant/30 bg-surface-container-lowest shadow-[0_8px_24px_rgba(15,37,55,0.06)] aspect-[9/14] max-h-[540px] w-full">
+<img alt="Sala de estar moderna en Medellín, Colombia" class="w-full h-full object-cover" src="img/hero.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. INTERÉS: #problema -->
+<section class="bg-surface-container-lowest border-y border-outline-variant/25 py-space-xl px-margin" id="problema">
+<div class="max-w-4xl mx-auto">
+<p class="font-label-sm text-label-sm text-secondary mb-space-xs">EL RETO ACTUAL</p>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-space-md">
+          ¿Cansado de trámites complejos, visitas improductivas o falta de claridad?
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+          Sabemos que vender, comprar o arrendar una propiedad suele generar incertidumbre sobre el precio justo, el estudio de títulos y los contratos. En JM Inmobiliaria te acompañamos con transparencia, criterio técnico y trato directo para que tomes decisiones seguras sobre tu patrimonio.
+        </p>
+</div>
+</section>
+<!-- 3. INTERÉS: #servicios -->
+<section class="py-space-xl px-margin max-w-7xl mx-auto" id="servicios">
+<div class="mb-space-lg">
+<p class="font-label-sm text-label-sm text-secondary mb-space-xs">SOLUCIONES PATRIMONIALES</p>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">
+          Servicios diseñados para tu tranquilidad
+        </h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<div class="lg:col-span-5">
+<div class="rounded-xl overflow-hidden border border-outline-variant/30 bg-surface-container-lowest aspect-[9/14] max-h-[500px] w-full">
+<img alt="Asesoría inmobiliaria profesional en Colombia" class="w-full h-full object-cover" src="img/foto1.jpg"/>
+</div>
+</div>
+<div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<!-- Servicio 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-space-lg hover:border-primary-container transition-colors">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low flex items-center justify-center text-primary-container mb-space-md">
+<span class="material-symbols-outlined text-[24px]" data-icon="real_estate_agent">real_estate_agent</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Compra y Venta de Inmuebles</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Comercialización estratégica, filtros previos y acompañamiento hasta la firma en notaría.</p>
+</div>
+<!-- Servicio 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-space-lg hover:border-primary-container transition-colors">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low flex items-center justify-center text-primary-container mb-space-md">
+<span class="material-symbols-outlined text-[24px]" data-icon="verified_user">verified_user</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Arrendamiento Seguro</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Selección rigurosa de arrendatarios, contratos sólidos y respaldo continuo.</p>
+</div>
+<!-- Servicio 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-space-lg hover:border-primary-container transition-colors">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low flex items-center justify-center text-primary-container mb-space-md">
+<span class="material-symbols-outlined text-[24px]" data-icon="analytics">analytics</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Avalúos y Valoración Real</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Análisis comparativo de mercado para fijar el precio óptimo sin perder patrimonio.</p>
+</div>
+<!-- Servicio 4 -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-space-lg hover:border-primary-container transition-colors">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low flex items-center justify-center text-primary-container mb-space-md">
+<span class="material-symbols-outlined text-[24px]" data-icon="gavel">gavel</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Asesoría Jurídica Inmobiliaria</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Estudio de títulos, certificados de tradición y revisión legal completa.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. INTERÉS: #proceso -->
+<section class="bg-surface-container-lowest border-y border-outline-variant/25 py-space-xl px-margin" id="proceso">
+<div class="max-w-7xl mx-auto">
+<div class="mb-space-lg">
+<p class="font-label-sm text-label-sm text-secondary mb-space-xs">METODOLOGÍA CLARA</p>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">
+            Cómo funciona en 3 pasos
+          </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="p-space-lg rounded-xl bg-surface border border-outline-variant/25">
+<span class="font-headline-md text-headline-md text-secondary block mb-space-sm">01</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Valoración inicial</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Conversamos sobre tu inmueble o búsqueda y analizamos tus objetivos.</p>
+</div>
+<div class="p-space-lg rounded-xl bg-surface border border-outline-variant/25">
+<span class="font-headline-md text-headline-md text-secondary block mb-space-sm">02</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Estrategia a tu medida</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Preparamos la comercialización, filtramos interesados o seleccionamos opciones verificadas.</p>
+</div>
+<div class="p-space-lg rounded-xl bg-surface border border-outline-variant/25">
+<span class="font-headline-md text-headline-md text-secondary block mb-space-sm">03</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Cierre seguro</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Te acompañamos en cada trámite legal y notarial hasta la entrega oficial.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. DESEO: #beneficios -->
+<section class="py-space-xl px-margin max-w-7xl mx-auto" id="beneficios">
+<div class="mb-space-lg">
+<p class="font-label-sm text-label-sm text-secondary mb-space-xs">RESPALDO REAL</p>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">
+          Por qué elegir a JM Inmobiliaria
+        </h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center mb-space-lg">
+<div class="lg:col-span-5 order-2 lg:order-1">
+<div class="rounded-xl overflow-hidden border border-outline-variant/30 bg-surface-container-lowest aspect-[9/14] max-h-[480px] w-full">
+<img alt="Apartamento moderno en Colombia" class="w-full h-full object-cover" src="img/foto2.jpg"/>
+</div>
+</div>
+<div class="lg:col-span-7 order-1 lg:order-2 grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-space-lg">
+<span class="material-symbols-outlined text-primary-container text-[24px] mb-space-sm" data-icon="person">person</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Atención directa 1 a 1</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Un asesor dedicado que conoce tu caso de principio a fin.</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-space-lg">
+<span class="material-symbols-outlined text-primary-container text-[24px] mb-space-sm" data-icon="visibility">visibility</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Transparencia total</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Condiciones claras desde el primer día, sin letras pequeñas.</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-space-lg">
+<span class="material-symbols-outlined text-primary-container text-[24px] mb-space-sm" data-icon="balance">balance</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Respaldo jurídico</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Revisión legal previa en cada operación inmobiliaria.</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-space-lg">
+<span class="material-symbols-outlined text-primary-container text-[24px] mb-space-sm" data-icon="trending_up">trending_up</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Criterio de mercado</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Valoraciones sustentadas en cierres reales de la zona.</p>
+</div>
+</div>
+</div>
+<!-- Franja de métricas -->
+<div class="bg-primary-container text-on-primary rounded-xl p-space-lg grid grid-cols-1 sm:grid-cols-3 gap-space-md text-center sm:text-left">
+<div class="sm:border-r sm:border-on-primary/15 sm:pr-space-md">
+<p class="font-label-sm text-label-sm text-primary-fixed-dim mb-1">ATENCIÓN</p>
+<p class="font-headline-sm text-headline-sm text-on-primary">Personalizada 1 a 1</p>
+</div>
+<div class="sm:border-r sm:border-on-primary/15 sm:pr-space-md">
+<p class="font-label-sm text-label-sm text-primary-fixed-dim mb-1">HORARIO</p>
+<p class="font-headline-sm text-headline-sm text-on-primary">Lun–Sáb 8:00 a.m. – 6:00 p.m.</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-primary-fixed-dim mb-1">UBICACIÓN</p>
+<p class="font-headline-sm text-headline-sm text-on-primary">Colombia</p>
+</div>
+</div>
+</section>
+<!-- 6. DESEO/CONFIANZA: #opiniones -->
+<section class="bg-surface-container-lowest border-y border-outline-variant/25 py-space-xl px-margin" id="opiniones">
+<div class="max-w-7xl mx-auto">
+<div class="mb-space-lg">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-space-xs">
+            Lo que dicen nuestros clientes
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Ejemplo: aquí van sus reseñas reales de Google
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Reseña 1 -->
+<div class="bg-surface border border-outline-variant/25 rounded-xl p-space-lg flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-0.5 text-secondary mb-space-sm">
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-space-md">
+                "Excelente acompañamiento en la venta de nuestro apartamento. Nos explicaron cada paso notarial con total claridad."
+              </p>
+</div>
+<p class="font-label-md text-label-md text-primary">— Andrés M.</p>
+</div>
+<!-- Reseña 2 -->
+<div class="bg-surface border border-outline-variant/25 rounded-xl p-space-lg flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-0.5 text-secondary mb-space-sm">
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-space-md">
+                "Nos ayudaron a encontrar la propiedad ideal sin hacernos perder tiempo en visitas innecesarias."
+              </p>
+</div>
+<p class="font-label-md text-label-md text-primary">— Carolina R.</p>
+</div>
+<!-- Reseña 3 -->
+<div class="bg-surface border border-outline-variant/25 rounded-xl p-space-lg flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-0.5 text-secondary mb-space-sm">
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-space-md">
+                "Arrendamos nuestro inmueble rápido y con respaldo jurídico completo. La atención por WhatsApp fue muy oportuna."
+              </p>
+</div>
+<p class="font-label-md text-label-md text-primary">— Julián G.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. CONFIANZA: #preguntas -->
+<section class="py-space-xl px-margin max-w-4xl mx-auto" id="preguntas">
+<div class="mb-space-lg">
+<p class="font-label-sm text-label-sm text-secondary mb-space-xs">CLARIDAD ANTES DE DECIDIR</p>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">
+          Preguntas frecuentes
+        </h2>
+</div>
+<div class="space-y-space-sm mb-space-lg">
+<details class="group bg-surface-container-lowest border border-outline-variant/30 rounded-xl">
+<summary class="flex items-center justify-between cursor-pointer list-none p-space-md min-h-[56px] font-label-lg text-label-lg text-primary">
+<span>¿Cómo funciona la valoración de mi inmueble?</span>
+<span class="material-symbols-outlined text-on-surface-variant group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="px-space-md pb-space-md font-body-md text-body-md text-on-surface-variant border-t border-outline-variant/15 pt-space-sm">
+            Realizamos un análisis comparativo de mercado basado en propiedades similares y cierres reales en tu sector, considerando área, estado, acabados y demanda actual.
+          </div>
+</details>
+<details class="group bg-surface-container-lowest border border-outline-variant/30 rounded-xl">
+<summary class="flex items-center justify-between cursor-pointer list-none p-space-md min-h-[56px] font-label-lg text-label-lg text-primary">
+<span>¿Cuánto tarda el proceso de venta o arriendo?</span>
+<span class="material-symbols-outlined text-on-surface-variant group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="px-space-md pb-space-md font-body-md text-body-md text-on-surface-variant border-t border-outline-variant/15 pt-space-sm">
+            Depende del tipo de inmueble, ubicación y precio de salida. Al fijar un valor realista y filtrar adecuadamente a los interesados, optimizamos los tiempos sin sacrificar seguridad.
+          </div>
+</details>
+<details class="group bg-surface-container-lowest border border-outline-variant/30 rounded-xl">
+<summary class="flex items-center justify-between cursor-pointer list-none p-space-md min-h-[56px] font-label-lg text-label-lg text-primary">
+<span>¿En qué zonas de Colombia atienden?</span>
+<span class="material-symbols-outlined text-on-surface-variant group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="px-space-md pb-space-md font-body-md text-body-md text-on-surface-variant border-t border-outline-variant/15 pt-space-sm">
+            Brindamos atención en Colombia con acompañamiento directo y asesoría jurídica para operaciones de compra, venta y arrendamiento.
+          </div>
+</details>
+<details class="group bg-surface-container-lowest border border-outline-variant/30 rounded-xl">
+<summary class="flex items-center justify-between cursor-pointer list-none p-space-md min-h-[56px] font-label-lg text-label-lg text-primary">
+<span>¿Cuáles son las formas de pago y honorarios?</span>
+<span class="material-symbols-outlined text-on-surface-variant group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="px-space-md pb-space-md font-body-md text-body-md text-on-surface-variant border-t border-outline-variant/15 pt-space-sm">
+            Nuestras condiciones y honorarios se acuerdan por escrito desde el inicio, con total transparencia y sin costos ocultos antes de concretar la operación.
+          </div>
+</details>
+</div>
+<!-- Bloque de garantía -->
+<div class="bg-surface-container-low border border-outline-variant/30 rounded-xl p-space-lg flex items-start gap-space-md">
+<span class="material-symbols-outlined text-secondary text-[28px] shrink-0" data-icon="verified">verified</span>
+<div>
+<p class="font-headline-sm text-headline-sm text-primary mb-1">Valoración sin compromiso</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Recibe orientación clara sobre tu inmueble antes de tomar cualquier decisión.</p>
+</div>
+</div>
+</section>
+<!-- 8. ACCIÓN: #contacto -->
+<section class="bg-surface-container-lowest border-t border-outline-variant/25 py-space-xl px-margin" id="contacto">
+<div class="max-w-xl mx-auto">
+<div class="text-center mb-space-lg">
+<p class="font-label-sm text-label-sm text-secondary mb-space-xs">ATENCIÓN DIRECTA</p>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">
+            Solicita tu valoración
+          </h2>
+</div>
+<form class="space-y-space-md" id="lead-form">
+<div>
+<label class="block font-label-md text-label-md text-primary mb-1.5" for="nombre">Nombre</label>
+<input class="w-full min-h-[48px] px-4 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md focus:border-primary-container focus:ring-1 focus:ring-primary-container" id="nombre" name="nombre" placeholder="Tu nombre completo" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-primary mb-1.5" for="whatsapp">WhatsApp</label>
+<input class="w-full min-h-[48px] px-4 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md focus:border-primary-container focus:ring-1 focus:ring-primary-container" id="whatsapp" name="whatsapp" placeholder="Ej. 316 087 8103" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-primary mb-1.5" for="interes">¿Qué te interesa?</label>
+<select class="w-full min-h-[48px] px-4 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md focus:border-primary-container focus:ring-1 focus:ring-primary-container" id="interes" name="interes" required="">
+<option value="Vender mi inmueble">Vender mi inmueble</option>
+<option value="Comprar propiedad">Comprar propiedad</option>
+<option value="Arrendar">Arrendar</option>
+<option value="Asesoría jurídica">Asesoría jurídica</option>
+</select>
+</div>
+<button class="w-full min-h-[52px] px-space-lg rounded-xl bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary active:scale-[0.98] transition-all duration-200" type="submit">
+            Quiero mi valoración
+          </button>
+<a class="w-full min-h-[52px] px-space-lg rounded-xl bg-transparent border border-primary-container text-primary-container font-label-lg text-label-lg hover:bg-surface-container-low active:scale-[0.98] transition-all duration-200 flex items-center justify-center gap-2" href="https://wa.me/573160878103" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]" data-icon="chat">chat</span>
+<span>Hablar por WhatsApp directo</span>
+</a>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center pt-space-xs">
+            Al enviar tus datos autorizas su tratamiento conforme a nuestra política de privacidad y la Ley 1581 de 2012 en Colombia.
+          </p>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low w-full px-6 py-8 pb-24 text-center flex flex-col items-center gap-4">
+<p class="font-headline-sm text-headline-sm text-primary">JM Inmobiliaria</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+      JM Inmobiliaria · Colombia · Lun–Sáb 8:00 a.m. – 6:00 p.m.
+    </p>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#inicio">Inicio</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#opiniones">Opiniones</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#contacto">Contacto</a>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-surface-container-lowest shadow-[0_-4px_16px_rgba(15,37,55,0.08)] flex justify-around items-center px-2 py-2">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary rounded-xl px-3 py-1.5 active:scale-[0.98] transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined text-[22px]" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm mt-0.5">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-low rounded-xl active:scale-[0.98] transition-all duration-200" href="#servicios">
+<span class="material-symbols-outlined text-[22px]" data-icon="real_estate_agent">real_estate_agent</span>
+<span class="font-label-sm text-label-sm mt-0.5">Servicios</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-low rounded-xl active:scale-[0.98] transition-all duration-200" href="#opiniones">
+<span class="material-symbols-outlined text-[22px]" data-icon="reviews">reviews</span>
+<span class="font-label-sm text-label-sm mt-0.5">Opiniones</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-emerald-600 text-white rounded-xl px-3 py-1.5 active:scale-[0.98] transition-all duration-200" href="https://wa.me/573160878103" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[22px]" data-icon="chat">chat</span>
+<span class="font-label-sm text-label-sm mt-0.5">WhatsApp</span>
+</a>
+</nav>
+<script>
+    document.getElementById('lead-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const whatsapp = document.getElementById('whatsapp').value.trim();
+      const interes = document.getElementById('interes').value;
+      const mensaje = encodeURIComponent(`Hola JM Inmobiliaria, soy ${nombre} (${whatsapp}). Me interesa: ${interes}.`);
+      window.open(`https://wa.me/573160878103?text=${mensaje}`, '_blank');
+    });
+  </script>
+</body></html>

@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pássaro Moda Consciente | Moda Consciente y Lujo Artesanal en Colombia</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "secondary": "#775a19",
+            "tertiary": "#006860",
+            "surface-container": "#f4ece8",
+            "secondary-container": "#fed488",
+            "surface-container-low": "#faf2ee",
+            "on-primary-fixed": "#3b0900",
+            "inverse-on-surface": "#f7efeb",
+            "on-primary-fixed-variant": "#7a2f18",
+            "inverse-primary": "#ffb5a0",
+            "on-tertiary-fixed": "#00201d",
+            "surface-container-high": "#eee7e3",
+            "surface-container-highest": "#e9e1dd",
+            "error-container": "#ffdad6",
+            "on-secondary-container": "#785a1a",
+            "on-tertiary-container": "#f4fffc",
+            "surface-variant": "#e9e1dd",
+            "surface-container-lowest": "#ffffff",
+            "error": "#ba1a1a",
+            "outline-variant": "#dbc1ba",
+            "on-secondary-fixed": "#261900",
+            "outline": "#88726c",
+            "on-surface": "#1e1b19",
+            "secondary-fixed": "#ffdea5",
+            "background": "#fff8f5",
+            "surface": "#fff8f5",
+            "surface-tint": "#99452d",
+            "tertiary-fixed": "#8ff4e7",
+            "on-primary": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "on-primary-container": "#fffbff",
+            "on-secondary-fixed-variant": "#5d4201",
+            "secondary-fixed-dim": "#e9c176",
+            "on-tertiary-fixed-variant": "#00504a",
+            "inverse-surface": "#33302d",
+            "on-background": "#1e1b19",
+            "on-error-container": "#93000a",
+            "on-surface-variant": "#55433e",
+            "on-secondary": "#ffffff",
+            "primary": "#96432b",
+            "tertiary-container": "#008379",
+            "surface-bright": "#fff8f5",
+            "on-error": "#ffffff",
+            "primary-container": "#b55b41",
+            "primary-fixed-dim": "#ffb5a0",
+            "surface-dim": "#e0d8d5",
+            "tertiary-fixed-dim": "#72d7cb",
+            "primary-fixed": "#ffdbd1"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin": "1.25rem",
+            "gutter": "1rem",
+            "space-xl": "2.5rem",
+            "space-md": "1rem",
+            "space-lg": "1.5rem",
+            "gutter-desktop": "1.5rem",
+            "margin-desktop": "3rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "label-lg": ["Plus Jakarta Sans"],
+            "display-lg": ["Cormorant Garamond"],
+            "headline-lg-mobile": ["Cormorant Garamond"],
+            "display-lg-mobile": ["Cormorant Garamond"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-md": ["Cormorant Garamond"],
+            "headline-lg": ["Cormorant Garamond"]
+          },
+          "fontSize": {
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "42px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "500" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-md": ["28px", { "lineHeight": "34px", "fontWeight": "600" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+    .ambient-shadow {
+      box-shadow: 0 8px 24px rgba(28, 25, 23, 0.06);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased pb-24 md:pb-0 selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 w-full bg-surface/95 backdrop-blur-md">
+<div class="max-w-7xl mx-auto flex justify-between items-center w-full px-margin md:px-margin-desktop py-3.5">
+<div class="flex items-center gap-3">
+<button aria-label="Abrir menú" class="md:hidden p-2 -ml-2 rounded-lg text-on-surface hover:bg-surface-container active:scale-95 transition-all duration-200" id="menu-toggle">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<a class="font-headline-lg-mobile text-headline-lg-mobile font-bold tracking-tight text-on-surface" href="#inicio">
+          Pássaro Moda Consciente
+        </a>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-lg text-label-lg text-primary font-semibold transition-colors" href="#inicio">Inicio</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#opiniones">Opiniones</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#contacto">Contacto</a>
+</nav>
+<a class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-surface-container text-primary font-label-lg text-label-lg hover:bg-surface-container-high active:scale-95 transition-all duration-200" href="#servicios">
+        Tienda
+      </a>
+</div>
+</header>
+<!-- Mobile Drawer -->
+<div class="fixed inset-0 z-50 hidden" id="mobile-drawer">
+<div class="absolute inset-0 bg-on-surface/30 backdrop-blur-xs" id="drawer-backdrop"></div>
+<div class="relative w-72 max-w-[85vw] h-full bg-surface-container-lowest p-6 flex flex-col justify-between ambient-shadow">
+<div>
+<div class="flex items-center justify-between mb-8">
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-on-surface">Pássaro</span>
+<button aria-label="Cerrar menú" class="p-2 rounded-lg text-on-surface-variant hover:bg-surface-container" id="drawer-close">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<ul class="space-y-4">
+<li><a class="drawer-link block py-2 font-headline-sm text-headline-sm text-on-surface hover:text-primary" href="#inicio">Inicio</a></li>
+<li><a class="drawer-link block py-2 font-headline-sm text-headline-sm text-on-surface-variant hover:text-primary" href="#problema">Nuestra filosofía</a></li>
+<li><a class="drawer-link block py-2 font-headline-sm text-headline-sm text-on-surface-variant hover:text-primary" href="#servicios">Servicios y líneas</a></li>
+<li><a class="drawer-link block py-2 font-headline-sm text-headline-sm text-on-surface-variant hover:text-primary" href="#proceso">Cómo funciona</a></li>
+<li><a class="drawer-link block py-2 font-headline-sm text-headline-sm text-on-surface-variant hover:text-primary" href="#beneficios">Por qué elegirnos</a></li>
+<li><a class="drawer-link block py-2 font-headline-sm text-headline-sm text-on-surface-variant hover:text-primary" href="#opiniones">Opiniones</a></li>
+<li><a class="drawer-link block py-2 font-headline-sm text-headline-sm text-on-surface-variant hover:text-primary" href="#preguntas">Preguntas frecuentes</a></li>
+<li><a class="drawer-link block py-2 font-headline-sm text-headline-sm text-primary font-semibold" href="#contacto">Contacto</a></li>
+</ul>
+</div>
+<div class="pt-6 border-t border-outline-variant/40">
+<a class="w-full min-h-[48px] inline-flex items-center justify-center gap-2 rounded-lg bg-tertiary text-on-tertiary font-label-lg text-label-lg px-4 py-3 active:scale-95 transition-all" href="https://wa.me/573023798167" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+          Agendar por WhatsApp
+        </a>
+</div>
+</div>
+</div>
+<main>
+<!-- 1. ATENCIÓN: Hero -->
+<section class="px-margin md:px-margin-desktop pt-space-md pb-space-xl max-w-7xl mx-auto" id="inicio">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg lg:gap-gutter-desktop items-center">
+<div class="lg:col-span-6 space-y-space-md">
+<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface-container border border-outline-variant/50">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Moda Consciente • Hecho en Colombia</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface">
+            Viste con propósito, elegancia atemporal y conciencia
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+            Prendas artesanales en fibras naturales diseñadas para durar, con asesoría personalizada de talla y estilo.
+          </p>
+<div class="flex flex-col sm:flex-row gap-3 pt-2">
+<a class="min-h-[52px] inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:bg-primary active:scale-95 transition-all duration-200 ambient-shadow" href="https://wa.me/573023798167" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+              Agendar por WhatsApp
+            </a>
+<a class="min-h-[52px] inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface font-label-lg text-label-lg hover:bg-surface-container active:scale-95 transition-all duration-200" href="#servicios">
+              Ver colecciones
+              <span class="material-symbols-outlined" data-icon="arrow_downward">arrow_downward</span>
+</a>
+</div>
+</div>
+<div class="lg:col-span-6">
+<div class="relative rounded-xl overflow-hidden bg-surface-container aspect-[4/5] md:aspect-[5/6] ambient-shadow">
+<img alt="Modelo luciendo prenda artesanal de Pássaro Moda Consciente" class="w-full h-full object-cover object-center" src="img/hero.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. INTERÉS: Problema y Deseo -->
+<section class="bg-surface-container-low py-space-xl px-margin md:px-margin-desktop" id="problema">
+<div class="max-w-4xl mx-auto">
+<div class="bg-surface-container-lowest rounded-xl p-6 md:p-10 border border-outline-variant/30 ambient-shadow">
+<span class="font-label-sm text-label-sm text-primary block mb-3">El cambio que tu clóset merece</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-md md:text-headline-md text-on-surface mb-4">
+            ¿Cansada de prendas que pierden su forma tras pocas lavadas?
+          </h2>
+<div class="space-y-4 font-body-md text-body-md md:font-body-lg md:text-body-lg text-on-surface-variant">
+<p>
+              El ritmo acelerado del <span class="italic">fast fashion</span> nos llena de ropa sintética que se deforma rápido, incomoda la piel y termina desechada en meses.
+            </p>
+<p>
+              En <strong class="font-semibold text-on-surface">Pássaro Moda Consciente</strong> elegimos otro camino: prendas éticas en fibras naturales que favorecen tu silueta, respiran contigo y respetan el planeta y a las manos colombianas que las confeccionan.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. INTERÉS: Servicios y Líneas -->
+<section class="py-space-xl px-margin md:px-margin-desktop max-w-7xl mx-auto" id="servicios">
+<div class="mb-space-lg">
+<span class="font-label-sm text-label-sm text-primary block mb-2">Nuestras líneas y servicios</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Lujo artesanal pensado para tu día a día
+        </h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-stretch">
+<div class="lg:col-span-5">
+<div class="rounded-xl overflow-hidden bg-surface-container h-full min-h-[380px] aspect-[4/5] lg:aspect-auto">
+<img alt="Prenda femenina contemporánea en fibras naturales de Pássaro Moda Consciente" class="w-full h-full object-cover object-center" src="img/foto1.jpg"/>
+</div>
+</div>
+<div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter">
+<!-- Tarjeta 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/40 flex flex-col justify-between">
+<div>
+<div class="w-11 h-11 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-4">
+<span class="material-symbols-outlined" data-icon="eco">eco</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Prendas en Lino y Algodón Orgánico</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Textiles nobles, frescos y transpirables que caen con naturalidad y mantienen su estructura con el paso del tiempo.
+              </p>
+</div>
+</div>
+<!-- Tarjeta 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/40 flex flex-col justify-between">
+<div>
+<div class="w-11 h-11 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-4">
+<span class="material-symbols-outlined" data-icon="checkroom">checkroom</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Diseño Atemporal de Cápsula</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Siluetas versátiles en tonos neutros y cálidos para combinar sin esfuerzo en oficina, viajes o eventos especiales.
+              </p>
+</div>
+</div>
+<!-- Tarjeta 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/40 flex flex-col justify-between">
+<div>
+<div class="w-11 h-11 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-4">
+<span class="material-symbols-outlined" data-icon="straighten">straighten</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Asesoría Personalizada de Talla y Estilo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Te guiamos 1 a 1 por WhatsApp para elegir el corte, color y talla exacta según tus medidas y preferencias.
+              </p>
+</div>
+</div>
+<!-- Tarjeta 4 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/40 flex flex-col justify-between">
+<div>
+<div class="w-11 h-11 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-4">
+<span class="material-symbols-outlined" data-icon="local_shipping">local_shipping</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Envíos Seguros a Toda Colombia</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Empaque consciente libre de plásticos innecesarios con seguimiento directo hasta la puerta de tu casa.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. INTERÉS: Proceso en 3 pasos -->
+<section class="bg-surface-container-low py-space-xl px-margin md:px-margin-desktop" id="proceso">
+<div class="max-w-7xl mx-auto">
+<div class="mb-space-lg">
+<span class="font-label-sm text-label-sm text-primary block mb-2">Experiencia sin fricciones</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Cómo funciona
+          </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter md:gap-gutter-desktop">
+<div class="bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/30">
+<span class="font-headline-lg text-headline-lg text-primary block mb-3">01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Valoración y estilo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Escríbenos por WhatsApp o deja tus datos. Conversamos sobre lo que buscas, tu estilo y la ocasión de uso.
+            </p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/30">
+<span class="font-headline-lg text-headline-lg text-primary block mb-3">02</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Selección a tu medida</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Validamos tu talla ideal y te mostramos opciones en lino o algodón orgánico que realzan tu silueta.
+            </p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/30">
+<span class="font-headline-lg text-headline-lg text-primary block mb-3">03</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Entrega segura en tu puerta</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Despachamos tu pedido a cualquier ciudad de Colombia con acompañamiento postventa y cambios ágiles.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. DESEO: Beneficios y Taller -->
+<section class="py-space-xl px-margin md:px-margin-desktop max-w-7xl mx-auto" id="beneficios">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<div class="lg:col-span-6">
+<div class="rounded-xl overflow-hidden bg-surface-container aspect-[4/3] ambient-shadow">
+<img alt="Taller y boutique de Pássaro Moda Consciente en Colombia" class="w-full h-full object-cover object-center" src="img/foto2.jpg"/>
+</div>
+</div>
+<div class="lg:col-span-6 space-y-6">
+<div>
+<span class="font-label-sm text-label-sm text-primary block mb-2">Nuestro sello artesanal</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+              Por qué elegir a Pássaro Moda Consciente
+            </h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex items-start gap-3 p-4 rounded-xl bg-surface-container-low">
+<span class="material-symbols-outlined text-primary shrink-0" data-icon="verified">verified</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Fibras naturales certificadas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Materiales nobles amigables con tu piel y el entorno.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 p-4 rounded-xl bg-surface-container-low">
+<span class="material-symbols-outlined text-primary shrink-0" data-icon="handshake">handshake</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Confección local justa</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Apoyamos talleres colombianos con pago digno.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 p-4 rounded-xl bg-surface-container-low">
+<span class="material-symbols-outlined text-primary shrink-0" data-icon="support_agent">support_agent</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Asesoría humana 1 a 1</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Sin bots fríos: te atendemos con criterio real.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 p-4 rounded-xl bg-surface-container-low">
+<span class="material-symbols-outlined text-primary shrink-0" data-icon="autorenew">autorenew</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Cambios ágiles sin complicaciones</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Respaldamos tu compra para que te sientas segura.</p>
+</div>
+</div>
+</div>
+<!-- Franja de métricas -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-outline-variant/40">
+<div>
+<span class="font-label-sm text-label-sm text-primary block">Atención</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface">Personalizada 1 a 1</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-primary block">Horario</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface">Lun–Sáb 9:00 a.m. – 7:00 p.m.</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-primary block">Ubicación</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface">Colombia</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. DESEO/CONFIANZA: Opiniones -->
+<section class="bg-surface-container-low py-space-xl px-margin md:px-margin-desktop" id="opiniones">
+<div class="max-w-7xl mx-auto">
+<div class="mb-space-lg">
+<span class="font-label-sm text-label-sm text-primary block mb-2">Experiencias</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Lo que dicen nuestras clientas
+          </h2>
+<p class="font-body-sm text-body-sm text-outline mt-1">
+            Ejemplo: aquí van sus reseñas reales de Google
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter md:gap-gutter-desktop">
+<article class="bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/30 flex flex-col justify-between">
+<div>
+<div aria-label="5 de 5 estrellas" class="flex items-center gap-1 text-secondary mb-3">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+                “La calidad del lino es increíble. Me asesoraron por WhatsApp con mis medidas y la blusa me quedó perfecta desde el primer día.”
+              </p>
+</div>
+<div class="pt-3 border-t border-outline-variant/30">
+<p class="font-label-lg text-label-lg text-on-surface">Camila R.</p>
+<p class="font-body-sm text-body-sm text-outline">Bogotá</p>
+</div>
+</article>
+<article class="bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/30 flex flex-col justify-between">
+<div>
+<div aria-label="5 de 5 estrellas" class="flex items-center gap-1 text-secondary mb-3">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+                “Buscaba prendas duraderas para mi clóset cápsula y encontré exactamente eso. El empaque y la atención hacen toda la diferencia.”
+              </p>
+</div>
+<div class="pt-3 border-t border-outline-variant/30">
+<p class="font-label-lg text-label-lg text-on-surface">Valentina M.</p>
+<p class="font-body-sm text-body-sm text-outline">Medellín</p>
+</div>
+</article>
+<article class="bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/30 flex flex-col justify-between">
+<div>
+<div aria-label="5 de 5 estrellas" class="flex items-center gap-1 text-secondary mb-3">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+                “Me encanta saber que detrás de cada prenda hay confección justa en Colombia. La tela es fresca y muy elegante.”
+              </p>
+</div>
+<div class="pt-3 border-t border-outline-variant/30">
+<p class="font-label-lg text-label-lg text-on-surface">Laura G.</p>
+<p class="font-body-sm text-body-sm text-outline">Cali</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- 7. CONFIANZA: Preguntas frecuentes -->
+<section class="py-space-xl px-margin md:px-margin-desktop max-w-4xl mx-auto" id="preguntas">
+<div class="mb-space-lg">
+<span class="font-label-sm text-label-sm text-primary block mb-2">Resolvemos tus dudas</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Preguntas frecuentes
+        </h2>
+</div>
+<div class="space-y-3 mb-space-lg">
+<!-- FAQ 1 -->
+<details class="group bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-5" open="">
+<summary class="flex justify-between items-center cursor-pointer list-none font-label-lg text-label-lg text-on-surface">
+<span>¿Cómo funciona la valoración y cuáles son los precios?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-3 pt-3 border-t border-outline-variant/30">
+            La asesoría de talla y estilo es completamente gratuita y sin compromiso. Nuestras prendas se elaboran en lotes pequeños con fibras naturales; al escribirnos te compartimos el catálogo actualizado con precios claros en pesos colombianos.
+          </p>
+</details>
+<!-- FAQ 2 -->
+<details class="group bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-5">
+<summary class="flex justify-between items-center cursor-pointer list-none font-label-lg text-label-lg text-on-surface">
+<span>¿Cuánto tarda el envío y cuál es la cobertura?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-3 pt-3 border-t border-outline-variant/30">
+            Realizamos envíos asegurados a toda Colombia. Los despachos a ciudades principales toman entre 2 y 4 días hábiles una vez confirmada tu prenda, y compartimos tu guía de rastreo desde el primer momento.
+          </p>
+</details>
+<!-- FAQ 3 -->
+<details class="group bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-5">
+<summary class="flex justify-between items-center cursor-pointer list-none font-label-lg text-label-lg text-on-surface">
+<span>¿Dónde están ubicados?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-3 pt-3 border-t border-outline-variant/30">
+            Somos una casa de moda consciente en Colombia con atención digital personalizada de lunes a sábado de 9:00 a.m. a 7:00 p.m., y envíos a todo el país.
+          </p>
+</details>
+<!-- FAQ 4 -->
+<details class="group bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-5">
+<summary class="flex justify-between items-center cursor-pointer list-none font-label-lg text-label-lg text-on-surface">
+<span>¿Qué formas de pago aceptan?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-3 pt-3 border-t border-outline-variant/30">
+            Aceptamos transferencias bancarias (Bancolombia, Nequi, Daviplata), PSE y tarjetas de crédito o débito a través de enlace de pago seguro.
+          </p>
+</details>
+</div>
+<!-- Bloque destacado -->
+<div class="bg-surface-container rounded-xl p-6 md:p-8 border border-primary/20 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración sin compromiso</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Te ayudamos a encontrar tu talla y prenda ideal antes de comprar.
+          </p>
+</div>
+<a class="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container active:scale-95 transition-all shrink-0" href="https://wa.me/573023798167" rel="noopener noreferrer" target="_blank">
+          Hablar por WhatsApp
+        </a>
+</div>
+</section>
+<!-- 8. ACCIÓN: Contacto -->
+<section class="bg-surface-container-low py-space-xl px-margin md:px-margin-desktop" id="contacto">
+<div class="max-w-2xl mx-auto bg-surface-container-lowest rounded-xl p-6 md:p-10 border border-outline-variant/40 ambient-shadow">
+<span class="font-label-sm text-label-sm text-primary block mb-2">Da el primer paso</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-md md:text-headline-md text-on-surface mb-2">
+          Solicita tu asesoría personalizada
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">
+          Déjanos tus datos y te contactamos por WhatsApp en nuestro horario de atención.
+        </p>
+<form class="space-y-4" id="contact-form">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="nombre">Nombre</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" id="nombre" name="nombre" placeholder="Ej. María Fernanda" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="whatsapp">WhatsApp</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" id="whatsapp" name="whatsapp" placeholder="Ej. 300 123 4567" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="interes">¿Qué te interesa?</label>
+<select class="w-full h-12 px-4 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" id="interes" name="interes" required="">
+<option disabled="" selected="" value="">Selecciona una opción</option>
+<option value="Prendas en Lino y Algodón Orgánico">Prendas en Lino y Algodón Orgánico</option>
+<option value="Diseño Atemporal de Cápsula">Diseño Atemporal de Cápsula</option>
+<option value="Asesoría Personalizada de Talla y Estilo">Asesoría Personalizada de Talla y Estilo</option>
+<option value="Información de envíos y catálogo">Información de envíos y catálogo</option>
+</select>
+</div>
+<button class="w-full min-h-[52px] inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:bg-primary active:scale-95 transition-all duration-200" type="submit">
+            Quiero mi valoración
+          </button>
+</form>
+<div class="my-5 flex items-center gap-3">
+<div class="h-px flex-1 bg-outline-variant/40"></div>
+<span class="font-label-sm text-label-sm text-outline">o escríbenos directo</span>
+<div class="h-px flex-1 bg-outline-variant/40"></div>
+</div>
+<a class="w-full min-h-[52px] inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-tertiary text-on-tertiary font-label-lg text-label-lg hover:bg-tertiary-container active:scale-95 transition-all duration-200" href="https://wa.me/573023798167" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+          WhatsApp directo
+        </a>
+<p class="font-body-sm text-body-sm text-outline text-center mt-4">
+          Al enviar tus datos aceptas que te contactemos únicamente para brindarte asesoría sobre nuestras prendas. Respetamos tu privacidad.
+        </p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-high flex flex-col items-center text-center w-full px-margin py-space-xl pb-24 md:pb-space-xl">
+<div class="max-w-7xl mx-auto space-y-4">
+<p class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-on-surface">
+        Pássaro Moda Consciente
+      </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Colombia · Lun–Sáb 9:00 a.m. – 7:00 p.m.
+      </p>
+<div class="flex flex-wrap justify-center gap-6 pt-2">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#inicio">Inicio</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#opiniones">Opiniones</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#contacto">Contacto</a>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav aria-label="Navegación principal móvil" class="fixed bottom-0 left-0 w-full z-50 md:hidden bg-surface-container-lowest shadow-md flex justify-around items-center px-2 py-2">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-lg px-3 py-1.5 active:scale-95 transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined text-[20px]" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface rounded-lg px-3 py-1.5 active:scale-95 transition-all duration-200" href="#servicios">
+<span class="material-symbols-outlined text-[20px]" data-icon="design_services">design_services</span>
+<span class="font-label-sm text-label-sm">Servicios</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface rounded-lg px-3 py-1.5 active:scale-95 transition-all duration-200" href="#opiniones">
+<span class="material-symbols-outlined text-[20px]" data-icon="reviews">reviews</span>
+<span class="font-label-sm text-label-sm">Opiniones</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-tertiary text-on-tertiary rounded-lg px-3 py-1.5 active:scale-95 transition-all duration-200" href="https://wa.me/573023798167" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]" data-icon="chat">chat</span>
+<span class="font-label-sm text-label-sm">WhatsApp</span>
+</a>
+</nav>
+<script>
+    (function () {
+      const menuToggle = document.getElementById('menu-toggle');
+      const mobileDrawer = document.getElementById('mobile-drawer');
+      const drawerClose = document.getElementById('drawer-close');
+      const drawerBackdrop = document.getElementById('drawer-backdrop');
+      const drawerLinks = document.querySelectorAll('.drawer-link');
+
+      function openDrawer() {
+        mobileDrawer.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeDrawer() {
+        mobileDrawer.classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+
+      if (menuToggle) menuToggle.addEventListener('click', openDrawer);
+      if (drawerClose) drawerClose.addEventListener('click', closeDrawer);
+      if (drawerBackdrop) drawerBackdrop.addEventListener('click', closeDrawer);
+      drawerLinks.forEach(link => link.addEventListener('click', closeDrawer));
+
+      const contactForm = document.getElementById('contact-form');
+      if (contactForm) {
+        contactForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const nombre = document.getElementById('nombre').value.trim();
+          const whatsapp = document.getElementById('whatsapp').value.trim();
+          const interes = document.getElementById('interes').value;
+          const mensaje = `Hola Pássaro Moda Consciente, soy ${nombre} (WhatsApp: ${whatsapp}). Me interesa: ${interes}. Quisiera mi valoración personalizada.`;
+          const url = `https://wa.me/573023798167?text=${encodeURIComponent(mensaje)}`;
+          window.open(url, '_blank', 'noopener,noreferrer');
+        });
+      }
+    })();
+  </script>
+</body></html>

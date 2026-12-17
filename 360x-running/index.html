@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es-CO"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>360x Running | Coaching de Running en Colombia</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Playfair+Display:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary": "#496064",
+            "surface-container-highest": "#e3e2e0",
+            "tertiary-fixed-dim": "#b2cbd0",
+            "inverse-on-surface": "#f2f1ee",
+            "on-surface-variant": "#3d4947",
+            "error": "#ba1a1a",
+            "error-container": "#ffdad6",
+            "on-secondary-container": "#006077",
+            "tertiary-container": "#61797d",
+            "background": "#faf9f6",
+            "on-surface": "#1a1c1a",
+            "on-primary": "#ffffff",
+            "surface": "#faf9f6",
+            "inverse-primary": "#6bd8cb",
+            "surface-variant": "#e3e2e0",
+            "on-secondary": "#ffffff",
+            "outline": "#6d7a77",
+            "outline-variant": "#bcc9c6",
+            "secondary-fixed-dim": "#6cd3f7",
+            "on-tertiary-fixed-variant": "#344a4f",
+            "on-error-container": "#93000a",
+            "on-error": "#ffffff",
+            "surface-dim": "#dbdad7",
+            "secondary": "#006780",
+            "tertiary-fixed": "#cee7ec",
+            "on-background": "#1a1c1a",
+            "surface-container-low": "#f4f3f1",
+            "on-secondary-fixed": "#001f28",
+            "on-primary-fixed-variant": "#005049",
+            "on-tertiary-container": "#f7feff",
+            "surface-tint": "#006a61",
+            "primary-fixed-dim": "#6bd8cb",
+            "surface-bright": "#faf9f6",
+            "surface-container": "#efeeeb",
+            "primary-container": "#008378",
+            "on-tertiary": "#ffffff",
+            "surface-container-high": "#e9e8e5",
+            "on-secondary-fixed-variant": "#004e61",
+            "secondary-fixed": "#b7eaff",
+            "on-primary-container": "#f4fffc",
+            "inverse-surface": "#2f312f",
+            "on-tertiary-fixed": "#071f23",
+            "primary-fixed": "#89f5e7",
+            "on-primary-fixed": "#00201d",
+            "secondary-container": "#76dcff",
+            "surface-container-lowest": "#ffffff",
+            "primary": "#00685f"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "margin": "2rem",
+            "gutter": "1.5rem",
+            "space-xl": "2.5rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Playfair Display"],
+            "label-md": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Playfair Display"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "display-lg": ["Playfair Display"]
+          },
+          "fontSize": {
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .font-serif-fraunces {
+      font-family: 'Fraunces', 'Playfair Display', Georgia, serif;
+    }
+    details summary::-webkit-details-marker {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased pb-24 md:pb-0">
+<header class="bg-surface dark:bg-inverse-surface shadow-sm dark:shadow-none flex justify-between items-center w-full px-4 py-3 sticky top-0 z-40">
+<a class="flex items-center gap-2.5 active:scale-95 transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined text-primary dark:text-inverse-primary">directions_run</span>
+<span class="text-headline-sm font-headline-sm font-bold tracking-tight text-on-surface dark:text-inverse-on-surface">360x Running</span>
+</a>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-label-lg font-label-lg text-primary dark:text-inverse-primary font-semibold hover:bg-surface-container px-3 py-1.5 rounded-lg transition-colors" href="#inicio">Inicio</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:bg-surface-container px-3 py-1.5 rounded-lg transition-colors" href="#servicios">Servicios</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:bg-surface-container px-3 py-1.5 rounded-lg transition-colors" href="#opiniones">Opiniones</a>
+<a class="text-label-lg font-label-lg bg-primary text-on-primary px-5 py-2.5 rounded-xl hover:bg-primary-container active:scale-95 transition-all duration-200" href="#contacto">Reservar</a>
+</nav>
+<a class="md:hidden text-label-lg font-label-lg bg-primary text-on-primary px-4 py-2 rounded-xl active:scale-95 transition-all duration-200" href="#contacto">Reservar</a>
+</header>
+<main class="max-w-3xl mx-auto px-4 md:px-8 space-y-12 md:space-y-16 pt-6">
+<!-- 1. ATENCIÓN -->
+<section class="space-y-6" id="inicio">
+<div class="inline-flex items-center gap-2 bg-primary/10 text-primary px-3.5 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-base">verified</span>
+<span class="font-label-md text-label-md">Coaching de Running en Colombia • Entrenamiento Personalizado</span>
+</div>
+<h1 class="font-serif-fraunces text-display-lg-mobile md:text-display-lg text-on-surface tracking-tight">
+        Corre más fuerte, sin lesiones y a tu ritmo
+      </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+        Planificación a tu medida y acompañamiento cercano para mejorar tu marca, ganar resistencia y disfrutar cada kilómetro.
+      </p>
+<div class="flex flex-col sm:flex-row gap-3 pt-1">
+<a class="flex items-center justify-center gap-2.5 w-full sm:w-auto bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg px-6 py-4 rounded-xl shadow-sm active:scale-95 transition-all duration-200" href="https://wa.me/573124576038" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined">chat</span>
+<span>Agendar por WhatsApp</span>
+</a>
+<a class="flex items-center justify-center gap-2 w-full sm:w-auto bg-surface-container-lowest border border-primary/30 text-primary hover:bg-surface-container font-label-lg text-label-lg px-6 py-4 rounded-xl active:scale-95 transition-all duration-200" href="#servicios">
+<span>Ver programas</span>
+<span class="material-symbols-outlined text-lg">arrow_downward</span>
+</a>
+</div>
+<div class="relative rounded-xl overflow-hidden shadow-md bg-surface-container-low">
+<img alt="Corredores entrenando al amanecer en Colombia con 360x Running" class="w-full h-[440px] md:h-[520px] object-cover object-center" src="img/786da492432b.jpg"/>
+</div>
+</section>
+<!-- 2. PROBLEMA (INTERÉS) -->
+<section class="bg-surface-container-lowest rounded-xl p-6 md:p-8 shadow-sm space-y-4" id="problema">
+<h2 class="font-serif-fraunces text-headline-lg-mobile md:text-headline-lg text-on-surface">
+        ¿Sientes que corres sin avanzar o te frenan las molestias?
+      </h2>
+<div class="space-y-3 font-body-md text-body-md text-on-surface-variant">
+<p>
+          Entrenar sin un plan claro o repetir rutinas genéricas de internet suele llevar al estancamiento, fatiga acumulada y sobrecargas musculares por no corregir la técnica a tiempo.
+        </p>
+<p>
+          En <strong class="text-on-surface font-semibold">360x Running</strong> diseñamos un proceso adaptado a tu nivel y objetivos reales, cuidando tu cuerpo en cada etapa para que progreses con seguridad.
+        </p>
+</div>
+</section>
+<!-- 3. SERVICIOS (INTERÉS) -->
+<section class="space-y-6" id="servicios">
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-primary uppercase">Nuestros programas</span>
+<h2 class="font-serif-fraunces text-headline-lg-mobile md:text-headline-lg text-on-surface">
+          Programas diseñados para tu nivel
+        </h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm space-y-3">
+<div class="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">calendar_month</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Planificación Personalizada</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Sesiones semanales ajustadas a tu tiempo, nivel y meta: 5K, 10K, 21K o 42K.
+          </p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm space-y-3">
+<div class="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">directions_run</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Técnica de Carrera</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Corrección biomecánica para correr más eficiente y reducir el impacto articular.
+          </p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm space-y-3">
+<div class="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">fitness_center</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Fuerza para Corredores</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Rutinas específicas para prevenir lesiones y ganar potencia en cada zancada.
+          </p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm space-y-3">
+<div class="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">flag</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Acompañamiento a Competencias</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Estrategia de ritmo, hidratación y preparación mental para el día de la carrera.
+          </p>
+</div>
+</div>
+<div class="rounded-xl overflow-hidden shadow-md bg-surface-container-low">
+<img alt="Coach de 360x Running analizando técnica de carrera en pista atlética" class="w-full h-[420px] md:h-[480px] object-cover object-center" src="img/acc15dee1392.jpg"/>
+</div>
+</section>
+<!-- 4. PROCESO (INTERÉS) -->
+<section class="space-y-6" id="proceso">
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-primary uppercase">Metodología clara</span>
+<h2 class="font-serif-fraunces text-headline-lg-mobile md:text-headline-lg text-on-surface">
+          ¿Cómo funciona tu proceso?
+        </h2>
+</div>
+<div class="space-y-4">
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex items-start gap-4">
+<span class="font-serif-fraunces text-headline-md text-primary font-semibold shrink-0">01</span>
+<div class="space-y-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración inicial</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Conversamos sobre tu historial, nivel actual y objetivos para entender qué necesitas.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex items-start gap-4">
+<span class="font-serif-fraunces text-headline-md text-primary font-semibold shrink-0">02</span>
+<div class="space-y-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Plan a tu medida</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Recibes tu programación semanal clara, con cargas progresivas y ejercicios de técnica.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex items-start gap-4">
+<span class="font-serif-fraunces text-headline-md text-primary font-semibold shrink-0">03</span>
+<div class="space-y-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Seguimiento continuo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Ajustamos tus entrenamientos según tu evolución y sensaciones semana a semana.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. BENEFICIOS (DESEO) -->
+<section class="space-y-6" id="beneficios">
+<h2 class="font-serif-fraunces text-headline-lg-mobile md:text-headline-lg text-on-surface">
+        Por qué elegir a 360x Running
+      </h2>
+<div class="rounded-xl overflow-hidden shadow-md bg-surface-container-low">
+<img alt="Entrenamiento personalizado de running en Colombia" class="w-full h-64 md:h-80 object-cover object-center" src="img/786da492432b.jpg"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex items-start gap-3.5">
+<span class="material-symbols-outlined text-primary shrink-0 mt-0.5">person</span>
+<div class="space-y-1">
+<h3 class="font-label-lg text-label-lg text-on-surface">Atención 1 a 1</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Trato humano directo, sin planes genéricos.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex items-start gap-3.5">
+<span class="material-symbols-outlined text-primary shrink-0 mt-0.5">health_and_safety</span>
+<div class="space-y-1">
+<h3 class="font-label-lg text-label-lg text-on-surface">Prevención de lesiones</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Progresión inteligente y trabajo de fuerza.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex items-start gap-3.5">
+<span class="material-symbols-outlined text-primary shrink-0 mt-0.5">schedule</span>
+<div class="space-y-1">
+<h3 class="font-label-lg text-label-lg text-on-surface">Horarios flexibles</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Entrena en tu horario y ciudad con seguimiento cercano.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex items-start gap-3.5">
+<span class="material-symbols-outlined text-primary shrink-0 mt-0.5">track_changes</span>
+<div class="space-y-1">
+<h3 class="font-label-lg text-label-lg text-on-surface">Enfoque integral</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Resistencia, técnica, fuerza y estrategia de carrera.</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-5 grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Atención</span>
+<p class="font-label-lg text-label-lg text-primary">Personalizada 1 a 1</p>
+</div>
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Horario</span>
+<p class="font-label-lg text-label-lg text-on-surface">Lun - Sáb · 5:30 a.m. - 8:00 p.m.</p>
+</div>
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Ubicación</span>
+<p class="font-label-lg text-label-lg text-on-surface">Colombia</p>
+</div>
+</div>
+</section>
+<!-- 6. OPINIONES (DESEO / CONFIANZA) -->
+<section class="space-y-6" id="opiniones">
+<div class="space-y-1.5">
+<h2 class="font-serif-fraunces text-headline-lg-mobile md:text-headline-lg text-on-surface">
+          Lo que dicen nuestros corredores
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">
+          Ejemplo: aquí van sus reseñas reales de Google
+        </p>
+</div>
+<div class="grid grid-cols-1 gap-4">
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm space-y-3">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+            "Pasé de terminar mis 10K agotada y con dolor de rodilla a correr cómoda y mejorar mi ritmo."
+          </p>
+<p class="font-label-md text-label-md text-on-surface-variant">Camila R. · Bogotá</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm space-y-3">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+            "El seguimiento semanal hace toda la diferencia. Me ayudaron a organizar mis tiempos y llegar fuerte a mi primera media maratón."
+          </p>
+<p class="font-label-md text-label-md text-on-surface-variant">Andrés M. · Medellín</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm space-y-3">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+            "Excelente acompañamiento y corrección de técnica. Se nota el cuidado en cada detalle del plan."
+          </p>
+<p class="font-label-md text-label-md text-on-surface-variant">Laura G. · Cali</p>
+</div>
+</div>
+</section>
+<!-- 7. PREGUNTAS FRECUENTES (CONFIANZA) -->
+<section class="space-y-6" id="preguntas">
+<h2 class="font-serif-fraunces text-headline-lg-mobile md:text-headline-lg text-on-surface">
+        Preguntas frecuentes
+      </h2>
+<div class="space-y-3">
+<details class="group bg-surface-container-lowest rounded-xl shadow-sm p-5">
+<summary class="flex items-center justify-between cursor-pointer list-none font-label-lg text-label-lg text-on-surface">
+<span>¿Cómo funciona la valoración y cuánto cuesta?</span>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="mt-3 font-body-sm text-body-sm text-on-surface-variant">
+            La valoración inicial es una conversación breve por WhatsApp o videollamada para conocer tu nivel, historial y metas. Te orientamos sin compromiso sobre el plan ideal para ti.
+          </p>
+</details>
+<details class="group bg-surface-container-lowest rounded-xl shadow-sm p-5">
+<summary class="flex items-center justify-between cursor-pointer list-none font-label-lg text-label-lg text-on-surface">
+<span>¿Cuánto dura el programa y cómo se entregan las rutinas?</span>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="mt-3 font-body-sm text-body-sm text-on-surface-variant">
+            Trabajamos por ciclos mensuales adaptados a tu calendario. Recibes tu planificación semanal clara con sesiones de carrera, técnica y fuerza, además de seguimiento continuo.
+          </p>
+</details>
+<details class="group bg-surface-container-lowest rounded-xl shadow-sm p-5">
+<summary class="flex items-center justify-between cursor-pointer list-none font-label-lg text-label-lg text-on-surface">
+<span>¿Dónde están ubicados o puedo entrenar desde otra ciudad?</span>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="mt-3 font-body-sm text-body-sm text-on-surface-variant">
+            Estamos en Colombia y acompañamos corredores tanto de forma presencial como a distancia en cualquier ciudad, con seguimiento cercano y revisión de técnica.
+          </p>
+</details>
+<details class="group bg-surface-container-lowest rounded-xl shadow-sm p-5">
+<summary class="flex items-center justify-between cursor-pointer list-none font-label-lg text-label-lg text-on-surface">
+<span>¿Qué formas de pago aceptan?</span>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="mt-3 font-body-sm text-body-sm text-on-surface-variant">
+            Aceptamos transferencias bancarias en Colombia (Bancolombia, Nequi, Daviplata) y pagos electrónicos acordados directamente al iniciar tu proceso.
+          </p>
+</details>
+</div>
+<div class="bg-primary/10 rounded-xl p-5 flex items-start gap-3.5">
+<span class="material-symbols-outlined text-primary shrink-0 mt-0.5">verified_user</span>
+<p class="font-body-md text-body-md text-on-surface">
+<strong class="font-semibold">Valoración sin compromiso</strong> — Conversemos por WhatsApp sobre tus objetivos antes de iniciar.
+        </p>
+</div>
+</section>
+<!-- 8. CONTACTO (ACCIÓN) -->
+<section class="bg-surface-container-lowest rounded-xl p-6 md:p-8 shadow-sm space-y-6" id="contacto">
+<div class="space-y-2">
+<h2 class="font-serif-fraunces text-headline-lg-mobile md:text-headline-lg text-on-surface">
+          Agenda tu valoración hoy
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Déjanos tus datos o escríbenos directo por WhatsApp para empezar.
+        </p>
+</div>
+<form class="space-y-4" id="lead-form">
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-on-surface" for="nombre">Nombre</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all" id="nombre" name="nombre" placeholder="Tu nombre completo" required="" type="text"/>
+</div>
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-on-surface" for="whatsapp">WhatsApp</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all" id="whatsapp" name="whatsapp" placeholder="Ej. 312 457 6038" required="" type="tel"/>
+</div>
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-on-surface" for="interes">¿Qué te interesa?</label>
+<select class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all" id="interes" name="interes">
+<option value="Planificación Personalizada">Planificación Personalizada (5K, 10K, 21K, 42K)</option>
+<option value="Técnica de Carrera">Técnica de Carrera</option>
+<option value="Fuerza para Corredores">Fuerza para Corredores</option>
+<option value="Acompañamiento a Competencias">Acompañamiento a Competencias</option>
+</select>
+</div>
+<button class="w-full bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg px-6 py-4 rounded-xl shadow-sm active:scale-95 transition-all duration-200" type="submit">
+          Quiero mi valoración
+        </button>
+</form>
+<div class="relative flex items-center justify-center">
+<span class="font-body-sm text-body-sm text-on-surface-variant">o si prefieres atención inmediata</span>
+</div>
+<a class="flex items-center justify-center gap-2.5 w-full bg-surface-container-lowest border border-primary text-primary hover:bg-primary/5 font-label-lg text-label-lg px-6 py-4 rounded-xl active:scale-95 transition-all duration-200" href="https://wa.me/573124576038" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined">chat</span>
+<span>Escribir por WhatsApp</span>
+</a>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center">
+        Tus datos se usan únicamente para contactarte sobre tu valoración en 360x Running. No compartimos tu información con terceros.
+      </p>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface flex flex-col items-center text-center w-full px-4 py-8 pb-24 md:pb-10 gap-4 mt-12">
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#inicio">Inicio</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#opiniones">Opiniones</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#contacto">Reservar</a>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+      360x Running · Bogotá, Colombia · Lun - Sáb 5:30 AM - 8:00 PM
+    </p>
+</footer>
+<!-- MENÚ INFERIOR FIJO TIPO APP NATIVA (MÓVIL) -->
+<nav class="bg-surface-container-lowest dark:bg-inverse-surface shadow-md dark:shadow-none rounded-t-xl fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-2 md:hidden">
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary text-on-primary-container dark:text-on-primary rounded-full px-3 py-1.5 active:scale-95 transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined text-xl">home</span>
+<span class="text-label-sm font-label-sm mt-0.5">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-3 py-1.5 hover:bg-surface-container rounded-full active:scale-95 transition-all duration-200" href="#servicios">
+<span class="material-symbols-outlined text-xl">fitness_center</span>
+<span class="text-label-sm font-label-sm mt-0.5">Servicios</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-3 py-1.5 hover:bg-surface-container rounded-full active:scale-95 transition-all duration-200" href="#opiniones">
+<span class="material-symbols-outlined text-xl">reviews</span>
+<span class="text-label-sm font-label-sm mt-0.5">Opiniones</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-xl px-3 py-1.5 active:scale-95 transition-all duration-200" href="https://wa.me/573124576038" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-xl">chat</span>
+<span class="text-label-sm font-label-sm mt-0.5">WhatsApp</span>
+</a>
+</nav>
+<script>
+    document.getElementById('lead-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const whatsapp = document.getElementById('whatsapp').value.trim();
+      const interes = document.getElementById('interes').value;
+      const mensaje = encodeURIComponent(`Hola 360x Running, soy ${nombre} (${whatsapp}). Me interesa: ${interes}. Quiero agendar mi valoración.`);
+      window.open(`https://wa.me/573124576038?text=${mensaje}`, '_blank');
+    });
+  </script>
+</body></html>
