@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es-CO"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Light Blue Boutique | Moda Femenina Curada en Colombia</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-fixed-variant": "#7a2f18",
+            "tertiary-container": "#008379",
+            "inverse-primary": "#ffb5a0",
+            "surface": "#fff8f5",
+            "surface-container": "#f4ece8",
+            "tertiary-fixed": "#8ff4e7",
+            "primary-container": "#b55b41",
+            "secondary-container": "#fed488",
+            "surface-variant": "#e9e1dd",
+            "outline-variant": "#dbc1ba",
+            "tertiary-fixed-dim": "#72d7cb",
+            "secondary": "#775a19",
+            "secondary-fixed-dim": "#e9c176",
+            "on-primary-container": "#fffbff",
+            "on-tertiary-fixed": "#00201d",
+            "inverse-surface": "#33302d",
+            "tertiary": "#006860",
+            "primary-fixed-dim": "#ffb5a0",
+            "surface-container-highest": "#e9e1dd",
+            "on-secondary-container": "#785a1a",
+            "surface-container-high": "#eee7e3",
+            "on-background": "#1e1b19",
+            "on-tertiary-fixed-variant": "#00504a",
+            "on-secondary-fixed-variant": "#5d4201",
+            "surface-container-low": "#faf2ee",
+            "background": "#fff8f5",
+            "on-error": "#ffffff",
+            "error": "#ba1a1a",
+            "on-tertiary": "#ffffff",
+            "primary": "#96432b",
+            "on-secondary-fixed": "#261900",
+            "primary-fixed": "#ffdbd1",
+            "surface-container-lowest": "#ffffff",
+            "surface-dim": "#e0d8d5",
+            "outline": "#88726c",
+            "surface-tint": "#99452d",
+            "on-tertiary-container": "#f4fffc",
+            "surface-bright": "#fff8f5",
+            "on-surface-variant": "#55433e",
+            "on-surface": "#1e1b19",
+            "on-secondary": "#ffffff",
+            "on-primary": "#ffffff",
+            "secondary-fixed": "#ffdea5",
+            "error-container": "#ffdad6",
+            "on-primary-fixed": "#3b0900",
+            "inverse-on-surface": "#f7efeb",
+            "on-error-container": "#93000a"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1rem",
+            "gutter-desktop": "1.5rem",
+            "margin": "1.25rem",
+            "space-lg": "1.5rem",
+            "space-md": "1rem",
+            "margin-desktop": "3rem",
+            "space-xl": "2.5rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "display-lg": [
+              "Cormorant Garamond"
+            ],
+            "body-lg": [
+              "Plus Jakarta Sans"
+            ],
+            "headline-sm": [
+              "Plus Jakarta Sans"
+            ],
+            "label-sm": [
+              "Plus Jakarta Sans"
+            ],
+            "label-lg": [
+              "Plus Jakarta Sans"
+            ],
+            "body-md": [
+              "Plus Jakarta Sans"
+            ],
+            "headline-md": [
+              "Cormorant Garamond"
+            ],
+            "headline-lg-mobile": [
+              "Cormorant Garamond"
+            ],
+            "headline-lg": [
+              "Cormorant Garamond"
+            ],
+            "body-sm": [
+              "Plus Jakarta Sans"
+            ],
+            "display-lg-mobile": [
+              "Cormorant Garamond"
+            ]
+          },
+          "fontSize": {
+            "display-lg": [
+              "56px",
+              {
+                "lineHeight": "64px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "500"
+              }
+            ],
+            "body-lg": [
+              "18px",
+              {
+                "lineHeight": "28px",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-sm": [
+              "20px",
+              {
+                "lineHeight": "28px",
+                "fontWeight": "600"
+              }
+            ],
+            "label-sm": [
+              "12px",
+              {
+                "lineHeight": "16px",
+                "letterSpacing": "0.06em",
+                "fontWeight": "500"
+              }
+            ],
+            "label-lg": [
+              "14px",
+              {
+                "lineHeight": "20px",
+                "letterSpacing": "0.04em",
+                "fontWeight": "600"
+              }
+            ],
+            "body-md": [
+              "16px",
+              {
+                "lineHeight": "24px",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-md": [
+              "28px",
+              {
+                "lineHeight": "34px",
+                "fontWeight": "600"
+              }
+            ],
+            "headline-lg-mobile": [
+              "28px",
+              {
+                "lineHeight": "34px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "500"
+              }
+            ],
+            "headline-lg": [
+              "40px",
+              {
+                "lineHeight": "48px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "500"
+              }
+            ],
+            "body-sm": [
+              "14px",
+              {
+                "lineHeight": "20px",
+                "fontWeight": "400"
+              }
+            ],
+            "display-lg-mobile": [
+              "36px",
+              {
+                "lineHeight": "42px",
+                "letterSpacing": "-0.015em",
+                "fontWeight": "500"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased pb-24 md:pb-0">
+<header class="sticky top-0 z-40 w-full bg-surface dark:bg-inverse-surface">
+<div class="max-w-7xl mx-auto flex justify-between items-center w-full px-5 h-16">
+<div class="flex items-center gap-3">
+<button aria-label="Abrir menú" class="md:hidden p-2 -ml-2 rounded-lg text-on-surface hover:bg-surface-container-low active:scale-95 transition-all duration-200" id="menu-toggle" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<a class="text-headline-lg-mobile font-headline-lg-mobile font-bold tracking-tight text-on-surface dark:text-inverse-on-surface" href="#inicio">
+          Light Blue Boutique
+        </a>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-label-lg font-label-lg text-primary dark:text-inverse-primary font-semibold" href="#inicio">Inicio</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#opiniones">Opiniones</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#preguntas">Preguntas</a>
+</nav>
+<a class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-primary-container text-on-primary-container text-label-lg font-label-lg hover:bg-primary active:scale-95 transition-all duration-200" href="#contacto">
+        Comprar
+      </a>
+</div>
+<div class="hidden md:hidden bg-surface-container-lowest px-5 py-4 shadow-md" id="mobile-drawer">
+<div class="flex flex-col gap-3">
+<a class="py-2 text-body-md font-body-md text-primary font-semibold" href="#inicio">Inicio</a>
+<a class="py-2 text-body-md font-body-md text-on-surface-variant" href="#servicios">Servicios</a>
+<a class="py-2 text-body-md font-body-md text-on-surface-variant" href="#proceso">Cómo funciona</a>
+<a class="py-2 text-body-md font-body-md text-on-surface-variant" href="#opiniones">Opiniones</a>
+<a class="py-2 text-body-md font-body-md text-on-surface-variant" href="#preguntas">Preguntas frecuentes</a>
+<a class="py-2 text-body-md font-body-md text-on-surface-variant" href="#contacto">Contacto</a>
+</div>
+</div>
+</header>
+<main>
+<section class="px-5 pt-4 pb-10 md:px-12 md:py-16 max-w-7xl mx-auto" id="inicio">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+<div class="md:col-span-6 flex flex-col gap-5">
+<div class="inline-flex items-center gap-2 self-start px-3 py-1.5 rounded-full bg-surface-container text-secondary text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-base">verified</span>
+<span>Moda Curada • Envíos en Colombia</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface">
+            Prendas exclusivas que realzan tu estilo con asesoría real
+          </h1>
+<p class="font-body-md text-body-md md:font-body-lg md:text-body-lg text-on-surface-variant">
+            Recibe recomendación personalizada de talla, corte y combinaciones por WhatsApp para estrenar sin margen de error.
+          </p>
+<div class="flex flex-col sm:flex-row gap-3 pt-2">
+<a class="inline-flex items-center justify-center gap-2 min-h-[52px] px-6 py-3.5 rounded-lg bg-primary-container text-on-primary-container text-label-lg font-label-lg hover:bg-primary active:scale-95 transition-all duration-200 shadow-sm" href="https://wa.me/573160447641" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined">chat</span>
+<span>Agendar por WhatsApp</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 min-h-[52px] px-6 py-3.5 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface text-label-lg font-label-lg hover:bg-surface-container-low active:scale-95 transition-all duration-200" href="#servicios">
+<span>Ver colecciones</span>
+<span class="material-symbols-outlined text-lg">arrow_downward</span>
+</a>
+</div>
+</div>
+<div class="md:col-span-6">
+<div class="relative rounded-xl overflow-hidden bg-surface-container aspect-[4/5] max-h-[560px] w-full mx-auto">
+<img alt="Mujer elegante luciendo conjunto de lino marfil y azul cielo en Light Blue Boutique" class="w-full h-full object-cover" src="img/217adc3d0ab4.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<section class="px-5 py-10 md:px-12 md:py-14 bg-surface-container-low" id="problema">
+<div class="max-w-3xl mx-auto text-center flex flex-col gap-4">
+<span class="text-label-sm font-label-sm text-primary uppercase tracking-wider">Comprar en línea no debería ser una apuesta</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          ¿Cansada de pedir ropa por internet y que no te quede como esperabas?
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Sabemos lo frustrante que es esperar un paquete con ilusión y descubrir que la prenda no horma bien, que la tela es distinta a la foto o que nadie te orientó con la talla correcta. En Light Blue Boutique eliminamos esa incertidumbre con asesoría humana real antes de cada envío.
+        </p>
+</div>
+</section>
+<section class="px-5 py-12 md:px-12 md:py-16 max-w-7xl mx-auto" id="servicios">
+<div class="flex flex-col gap-3 mb-8">
+<span class="text-label-sm font-label-sm text-secondary">Nuestra propuesta</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Moda femenina curada con acompañamiento 1 a 1
+        </h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+<div class="lg:col-span-5 rounded-xl overflow-hidden bg-surface-container aspect-[4/5] lg:aspect-auto">
+<img alt="Detalle artesanal de prendas en lino y algodón en taller de moda" class="w-full h-full object-cover" src="img/hero.jpg"/>
+</div>
+<div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+<article class="p-5 rounded-xl bg-surface-container-lowest border border-outline-variant/40 flex flex-col gap-3">
+<div class="w-11 h-11 rounded-lg bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">checkroom</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Prendas de Colección Curada</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Piezas seleccionadas por su caída, confección limpia y versatilidad para tu clóset.
+            </p>
+</article>
+<article class="p-5 rounded-xl bg-surface-container-lowest border border-outline-variant/40 flex flex-col gap-3">
+<div class="w-11 h-11 rounded-lg bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">straighten</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Asesoría de Talla y Estilo 1 a 1</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Revisamos tus medidas reales y te recomendamos el corte que mejor favorece tu silueta.
+            </p>
+</article>
+<article class="p-5 rounded-xl bg-surface-container-lowest border border-outline-variant/40 flex flex-col gap-3">
+<div class="w-11 h-11 rounded-lg bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">auto_awesome</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Looks para Ocasiones Especiales</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Armamos combinaciones completas para eventos, oficina o días de descanso con estilo.
+            </p>
+</article>
+<article class="p-5 rounded-xl bg-surface-container-lowest border border-outline-variant/40 flex flex-col gap-3">
+<div class="w-11 h-11 rounded-lg bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">local_shipping</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Envíos Seguros a Toda Colombia</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Despachos protegidos y seguimiento cercano hasta que recibes tu pedido en casa.
+            </p>
+</article>
+</div>
+</div>
+</section>
+<section class="px-5 py-12 md:px-12 md:py-16 bg-surface-container-low" id="proceso">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col gap-2 mb-8">
+<span class="text-label-sm font-label-sm text-secondary">Así de simple</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Cómo funciona en 3 pasos
+          </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+<div class="p-6 rounded-xl bg-surface-container-lowest border border-outline-variant/40 flex flex-col gap-3">
+<span class="font-headline-md text-headline-md text-primary">01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración de estilo y medidas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Nos escribes por WhatsApp o dejas tus datos. Conversamos sobre lo que buscas y tus medidas.
+            </p>
+</div>
+<div class="p-6 rounded-xl bg-surface-container-lowest border border-outline-variant/40 flex flex-col gap-3">
+<span class="font-headline-md text-headline-md text-primary">02</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Selección curada a tu medida</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Te enviamos opciones reales con fotos, detalles de tela y la talla exacta recomendada para ti.
+            </p>
+</div>
+<div class="p-6 rounded-xl bg-surface-container-lowest border border-outline-variant/40 flex flex-col gap-3">
+<span class="font-headline-md text-headline-md text-primary">03</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Entrega segura en tu puerta</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Confirmas tu pedido y lo enviamos a cualquier ciudad de Colombia con respaldo y cambios ágiles.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<section class="px-5 py-12 md:px-12 md:py-16 max-w-7xl mx-auto" id="beneficios">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<div class="lg:col-span-5 rounded-xl overflow-hidden bg-surface-container aspect-[4/5] max-h-[540px] w-full">
+<img alt="Interior luminoso de Light Blue Boutique con prendas curadas" class="w-full h-full object-cover" src="img/35ea2be06b77.jpg"/>
+</div>
+<div class="lg:col-span-7 flex flex-col gap-6">
+<div class="flex flex-col gap-2">
+<span class="text-label-sm font-label-sm text-secondary">Nuestra diferencia</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+              Por qué elegir a Light Blue Boutique
+            </h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="p-4 rounded-xl bg-surface-container-low flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">texture</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Telas seleccionadas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Texturas frescas y durables que se sienten tan bien como se ven.</p>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-low flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">accessibility_new</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Horma favorecedora</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Cortes pensados para realzar la silueta con comodidad real.</p>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-low flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">support_agent</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Asesoría humana por WhatsApp</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Atención directa, sin bots, para resolver cada duda de talla.</p>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-low flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">autorenew</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Cambios ágiles</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Proceso claro y rápido si llegas a necesitar un ajuste de talla.</p>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 p-5 rounded-xl bg-surface-container text-center sm:text-left">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Atención</p>
+<p class="font-label-lg text-label-lg text-on-surface mt-0.5">Personalizada 1 a 1</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Horario</p>
+<p class="font-label-lg text-label-lg text-on-surface mt-0.5">Lun–Sáb 9:00 a.m. – 7:00 p.m.</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Ubicación</p>
+<p class="font-label-lg text-label-lg text-on-surface mt-0.5">Colombia</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="px-5 py-12 md:px-12 md:py-16 bg-surface-container-low" id="opiniones">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col gap-2 mb-8">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Lo que dicen nuestras clientas
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">
+            Ejemplo: aquí van sus reseñas reales de Google
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+<article class="p-6 rounded-xl bg-surface-container-lowest border border-outline-variant/40 flex flex-col gap-3">
+<div class="flex text-secondary">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              "Me ayudaron por WhatsApp a elegir la talla exacta del conjunto de lino. Llegó súper rápido y la tela es divina."
+            </p>
+<p class="font-label-lg text-label-lg text-on-surface mt-auto">Camila R. • Bogotá</p>
+</article>
+<article class="p-6 rounded-xl bg-surface-container-lowest border border-outline-variant/40 flex flex-col gap-3">
+<div class="flex text-secondary">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              "Tenía miedo de comprar sin medirme, pero la asesoría fue muy acertada. El vestido me quedó perfecto para mi evento."
+            </p>
+<p class="font-label-lg text-label-lg text-on-surface mt-auto">Valentina M. • Medellín</p>
+</article>
+<article class="p-6 rounded-xl bg-surface-container-lowest border border-outline-variant/40 flex flex-col gap-3">
+<div class="flex text-secondary">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              "Excelente atención y acabados impecables. Se nota que curan cada prenda con muchísimo cuidado."
+            </p>
+<p class="font-label-lg text-label-lg text-on-surface mt-auto">Laura G. • Cali</p>
+</article>
+</div>
+</div>
+</section>
+<section class="px-5 py-12 md:px-12 md:py-16 max-w-4xl mx-auto" id="preguntas">
+<div class="flex flex-col gap-2 mb-8">
+<span class="text-label-sm font-label-sm text-secondary">Resolvemos tus dudas</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Preguntas frecuentes
+        </h2>
+</div>
+<div class="flex flex-col divide-y divide-outline-variant/50 border-y border-outline-variant/50">
+<div class="faq-item py-4">
+<button class="faq-trigger w-full flex justify-between items-center text-left gap-4 py-1" type="button">
+<span class="font-label-lg text-label-lg text-on-surface">¿Cómo funciona la valoración y cuáles son los precios?</span>
+<span class="material-symbols-outlined text-primary faq-icon transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden pt-3 font-body-sm text-body-sm text-on-surface-variant">
+            La valoración de estilo y talla es completamente gratuita. Nos cuentas qué ocasión tienes o qué prenda buscas, y te enviamos opciones disponibles con precios claros antes de decidir.
+          </div>
+</div>
+<div class="faq-item py-4">
+<button class="faq-trigger w-full flex justify-between items-center text-left gap-4 py-1" type="button">
+<span class="font-label-lg text-label-lg text-on-surface">¿Cuánto tarda el envío y cuál es la cobertura?</span>
+<span class="material-symbols-outlined text-primary faq-icon transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden pt-3 font-body-sm text-body-sm text-on-surface-variant">
+            Realizamos envíos a toda Colombia. En ciudades principales el tiempo estimado es de 2 a 4 días hábiles, y en otros municipios de 3 a 6 días hábiles.
+          </div>
+</div>
+<div class="faq-item py-4">
+<button class="faq-trigger w-full flex justify-between items-center text-left gap-4 py-1" type="button">
+<span class="font-label-lg text-label-lg text-on-surface">¿Dónde están ubicados?</span>
+<span class="material-symbols-outlined text-primary faq-icon transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden pt-3 font-body-sm text-body-sm text-on-surface-variant">
+            Operamos en Colombia con atención personalizada digital y despachos nacionales de lunes a sábado de 9:00 a.m. a 7:00 p.m.
+          </div>
+</div>
+<div class="faq-item py-4">
+<button class="faq-trigger w-full flex justify-between items-center text-left gap-4 py-1" type="button">
+<span class="font-label-lg text-label-lg text-on-surface">¿Qué formas de pago aceptan?</span>
+<span class="material-symbols-outlined text-primary faq-icon transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden pt-3 font-body-sm text-body-sm text-on-surface-variant">
+            Aceptamos transferencias bancarias, Nequi, Daviplata y pagos con tarjeta débito o crédito a través de enlace seguro.
+          </div>
+</div>
+</div>
+<div class="mt-8 p-6 rounded-xl bg-primary-fixed/60 border border-primary-container/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración sin compromiso</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Recibe asesoría de talla y combinaciones antes de comprar.
+          </p>
+</div>
+<a class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-primary-container text-on-primary-container text-label-lg font-label-lg hover:bg-primary active:scale-95 transition-all duration-200 shrink-0" href="https://wa.me/573160447641" rel="noopener noreferrer" target="_blank">
+          Hablar por WhatsApp
+        </a>
+</div>
+</section>
+<section class="px-5 py-12 md:px-12 md:py-16 bg-surface-container-low" id="contacto">
+<div class="max-w-xl mx-auto p-6 sm:p-8 rounded-xl bg-surface-container-lowest border border-outline-variant/40">
+<div class="flex flex-col gap-2 mb-6 text-center">
+<span class="text-label-sm font-label-sm text-secondary">Asesoría personalizada</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Solicita tu valoración
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Déjanos tus datos y te escribimos por WhatsApp con opciones pensadas para ti.
+          </p>
+</div>
+<form class="flex flex-col gap-4" id="contact-form">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="nombre">Nombre</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-lowest border border-outline-variant text-body-md text-on-surface focus:border-primary focus:ring-0" id="nombre" name="nombre" placeholder="Tu nombre completo" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="whatsapp">WhatsApp</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-lowest border border-outline-variant text-body-md text-on-surface focus:border-primary focus:ring-0" id="whatsapp" name="whatsapp" placeholder="Ej: 316 044 7641" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="interes">¿Qué te interesa?</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-lowest border border-outline-variant text-body-md text-on-surface focus:border-primary focus:ring-0" id="interes" name="interes" placeholder="Ej: Vestido para evento, conjunto de lino, asesoría..." required="" type="text"/>
+</div>
+<button class="w-full min-h-[52px] mt-2 px-6 py-3.5 rounded-lg bg-primary-container text-on-primary-container text-label-lg font-label-lg hover:bg-primary active:scale-95 transition-all duration-200" type="submit">
+            Quiero mi valoración
+          </button>
+</form>
+<div class="hidden mt-4 p-4 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed font-body-sm text-body-sm text-center" id="form-feedback">
+          ¡Gracias! Te estamos redirigiendo a WhatsApp para atender tu valoración.
+        </div>
+<div class="mt-4 pt-4 border-t border-outline-variant/40 flex flex-col gap-3">
+<a class="w-full min-h-[48px] inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-tertiary text-on-tertiary text-label-lg font-label-lg hover:bg-tertiary-container active:scale-95 transition-all duration-200" href="https://wa.me/573160447641" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined">chat</span>
+<span>Escribir directo por WhatsApp</span>
+</a>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center">
+            Aviso de privacidad: Tus datos se usan únicamente para brindarte asesoría de estilo y talla por WhatsApp.
+          </p>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-surface-container-low dark:bg-inverse-surface flex flex-col items-center text-center w-full px-5 py-8 pb-24 md:pb-10 gap-4">
+<p class="text-headline-lg-mobile font-headline-lg-mobile text-on-surface dark:text-inverse-on-surface">
+      Light Blue Boutique
+    </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+      Colombia · Lun–Sáb 9:00 a.m. – 7:00 p.m.
+    </p>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-label-sm text-label-sm text-primary dark:text-inverse-primary font-semibold" href="#inicio">Inicio</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary" href="#servicios">Servicios</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary" href="#opiniones">Opiniones</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary" href="https://wa.me/573160447641" rel="noopener noreferrer" target="_blank">WhatsApp</a>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+      Light Blue Boutique · Bogotá, Colombia · Lun-Sáb 9:00 AM - 7:00 PM
+    </p>
+</footer>
+<nav class="fixed bottom-0 left-0 right-0 z-50 md:hidden flex justify-around items-center px-2 py-2 shadow-md dark:shadow-none bg-surface-container-lowest dark:bg-inverse-surface">
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary text-on-primary-container dark:text-on-primary rounded-lg px-3 py-1.5 active:scale-95 transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-3 py-1.5 hover:bg-surface-container-low dark:hover:bg-surface-dim rounded-lg active:scale-95 transition-all duration-200" href="#servicios">
+<span class="material-symbols-outlined">design_services</span>
+<span class="font-label-sm text-label-sm">Servicios</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-3 py-1.5 hover:bg-surface-container-low dark:hover:bg-surface-dim rounded-lg active:scale-95 transition-all duration-200" href="#opiniones">
+<span class="material-symbols-outlined">star</span>
+<span class="font-label-sm text-label-sm">Opiniones</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-tertiary text-on-tertiary rounded-lg px-3 py-1.5 active:scale-95 transition-all duration-200" href="https://wa.me/573160447641" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined">chat</span>
+<span class="font-label-sm text-label-sm">WhatsApp</span>
+</a>
+</nav>
+<script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+
+    if (menuToggle && mobileDrawer) {
+      menuToggle.addEventListener('click', () => {
+        mobileDrawer.classList.toggle('hidden');
+      });
+
+      mobileDrawer.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileDrawer.classList.add('hidden');
+        });
+      });
+    }
+
+    document.querySelectorAll('.faq-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const item = trigger.closest('.faq-item');
+        const content = item.querySelector('.faq-content');
+        const icon = item.querySelector('.faq-icon');
+        const isHidden = content.classList.contains('hidden');
+
+        content.classList.toggle('hidden');
+        icon.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
+      });
+    });
+
+    const contactForm = document.getElementById('contact-form');
+    const formFeedback = document.getElementById('form-feedback');
+
+    if (contactForm) {
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const nombre = document.getElementById('nombre').value.trim();
+        const whatsapp = document.getElementById('whatsapp').value.trim();
+        const interes = document.getElementById('interes').value.trim();
+
+        const mensaje = encodeURIComponent(
+          `Hola Light Blue Boutique, soy ${nombre} (WhatsApp: ${whatsapp}). Me interesa: ${interes}. Quisiera mi valoración personalizada.`
+        );
+
+        formFeedback.classList.remove('hidden');
+        window.open(`https://wa.me/573160447641?text=${mensaje}`, '_blank', 'noopener,noreferrer');
+      });
+    }
+  </script>
+</body></html>
