@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es-CO"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nuvoderma — Cuidado Facial Especializado en Colombia</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-on-surface": "#f7efeb",
+            "surface-container-highest": "#e9e1dd",
+            "primary-container": "#b55b41",
+            "on-tertiary-fixed-variant": "#00504a",
+            "tertiary-fixed-dim": "#72d7cb",
+            "primary": "#96432b",
+            "on-secondary-fixed-variant": "#5d4201",
+            "on-error-container": "#93000a",
+            "on-primary-container": "#fffbff",
+            "on-error": "#ffffff",
+            "outline-variant": "#dbc1ba",
+            "secondary": "#775a19",
+            "surface-container-high": "#eee7e3",
+            "surface": "#fff8f5",
+            "outline": "#88726c",
+            "secondary-container": "#fed488",
+            "on-secondary-fixed": "#261900",
+            "surface-container-low": "#faf2ee",
+            "secondary-fixed-dim": "#e9c176",
+            "tertiary-container": "#008379",
+            "background": "#fff8f5",
+            "on-tertiary-fixed": "#00201d",
+            "surface-dim": "#e0d8d5",
+            "secondary-fixed": "#ffdea5",
+            "on-primary": "#ffffff",
+            "on-secondary-container": "#785a1a",
+            "inverse-primary": "#ffb5a0",
+            "on-background": "#1e1b19",
+            "on-primary-fixed-variant": "#7a2f18",
+            "error": "#ba1a1a",
+            "surface-container-lowest": "#ffffff",
+            "primary-fixed": "#ffdbd1",
+            "error-container": "#ffdad6",
+            "surface-tint": "#99452d",
+            "surface-container": "#f4ece8",
+            "on-secondary": "#ffffff",
+            "inverse-surface": "#33302d",
+            "tertiary": "#006860",
+            "on-surface": "#1e1b19",
+            "tertiary-fixed": "#8ff4e7",
+            "on-surface-variant": "#55433e",
+            "on-tertiary": "#ffffff",
+            "on-primary-fixed": "#3b0900",
+            "on-tertiary-container": "#f4fffc",
+            "surface-variant": "#e9e1dd",
+            "surface-bright": "#fff8f5",
+            "primary-fixed-dim": "#ffb5a0"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "space-xs": "0.25rem",
+            "gutter": "1rem",
+            "space-xl": "2.5rem",
+            "margin-desktop": "3rem",
+            "gutter-desktop": "1.5rem",
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "margin": "1.25rem"
+          },
+          "fontFamily": {
+            "display-lg": [
+              "Cormorant Garamond"
+            ],
+            "headline-lg": [
+              "Cormorant Garamond"
+            ],
+            "label-lg": [
+              "Plus Jakarta Sans"
+            ],
+            "display-lg-mobile": [
+              "Cormorant Garamond"
+            ],
+            "body-lg": [
+              "Plus Jakarta Sans"
+            ],
+            "headline-sm": [
+              "Plus Jakarta Sans"
+            ],
+            "body-sm": [
+              "Plus Jakarta Sans"
+            ],
+            "headline-lg-mobile": [
+              "Cormorant Garamond"
+            ],
+            "body-md": [
+              "Plus Jakarta Sans"
+            ],
+            "headline-md": [
+              "Cormorant Garamond"
+            ],
+            "label-sm": [
+              "Plus Jakarta Sans"
+            ]
+          },
+          "fontSize": {
+            "display-lg": [
+              "56px",
+              {
+                "lineHeight": "64px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "500"
+              }
+            ],
+            "headline-lg": [
+              "40px",
+              {
+                "lineHeight": "48px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "500"
+              }
+            ],
+            "label-lg": [
+              "14px",
+              {
+                "lineHeight": "20px",
+                "letterSpacing": "0.04em",
+                "fontWeight": "600"
+              }
+            ],
+            "display-lg-mobile": [
+              "36px",
+              {
+                "lineHeight": "42px",
+                "letterSpacing": "-0.015em",
+                "fontWeight": "500"
+              }
+            ],
+            "body-lg": [
+              "18px",
+              {
+                "lineHeight": "28px",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-sm": [
+              "20px",
+              {
+                "lineHeight": "28px",
+                "fontWeight": "600"
+              }
+            ],
+            "body-sm": [
+              "14px",
+              {
+                "lineHeight": "20px",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-lg-mobile": [
+              "28px",
+              {
+                "lineHeight": "34px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "500"
+              }
+            ],
+            "body-md": [
+              "16px",
+              {
+                "lineHeight": "24px",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-md": [
+              "28px",
+              {
+                "lineHeight": "34px",
+                "fontWeight": "600"
+              }
+            ],
+            "label-sm": [
+              "12px",
+              {
+                "lineHeight": "16px",
+                "letterSpacing": "0.06em",
+                "fontWeight": "500"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 w-full bg-surface dark:bg-inverse-surface py-space-sm">
+<div class="max-w-7xl mx-auto flex justify-between items-center w-full px-margin md:px-margin-desktop">
+<a aria-label="Menú" class="p-2 rounded-lg text-on-surface-variant hover:bg-surface-container transition-all duration-200 active:scale-95 md:hidden" href="#inicio">
+<span class="material-symbols-outlined">menu</span>
+</a>
+<a class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface dark:text-inverse-on-surface" href="#inicio">
+        Nuvoderma
+      </a>
+<nav class="hidden md:flex items-center gap-space-lg">
+<a class="font-label-lg text-label-lg text-primary font-semibold" href="#inicio">Inicio</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#opiniones">Opiniones</a>
+<a class="font-label-lg text-label-lg bg-tertiary text-on-tertiary px-4 py-2 rounded-lg hover:bg-tertiary-container transition-all" href="https://wa.me/573043398600" rel="noopener noreferrer" target="_blank">WhatsApp</a>
+</nav>
+<a aria-label="Bolsa de compra" class="p-2 rounded-lg text-on-surface-variant hover:bg-surface-container transition-all duration-200 active:scale-95" href="#contacto">
+<span class="material-symbols-outlined">shopping_bag</span>
+</a>
+</div>
+</header>
+<main class="w-full">
+<!-- 1. ATENCIÓN -->
+<section class="px-margin md:px-margin-desktop pt-space-sm pb-space-xl max-w-7xl mx-auto" id="inicio">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-lg items-center">
+<div class="md:col-span-6 flex flex-col items-start gap-space-md order-2 md:order-1">
+<span class="inline-flex items-center gap-space-xs bg-surface-container-low text-primary px-3 py-1.5 rounded-full font-label-sm text-label-sm border border-outline-variant/40">
+<span class="material-symbols-outlined text-base" style="font-variation-settings: 'FILL' 1;">verified</span>
+            Cuidado Facial Especializado • Envíos en Colombia
+          </span>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface">
+            Piel luminosa, sana y equilibrada sin rutinas complicadas
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+            Fórmulas botánicas suaves y asesoría personalizada 1 a 1 para que recuperes la calma, hidratación y firmeza de tu rostro desde la primera semana.
+          </p>
+<div class="w-full md:w-auto flex flex-col sm:flex-row gap-space-sm pt-space-xs">
+<a class="w-full md:w-auto min-h-[48px] inline-flex items-center justify-center gap-2 bg-primary-container text-on-primary-container font-label-lg text-label-lg px-6 py-3.5 rounded-lg shadow-sm hover:bg-primary transition-all duration-200 active:scale-[0.98]" href="https://wa.me/573043398600" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-xl">chat</span>
+              Agendar por WhatsApp
+            </a>
+<a class="w-full md:w-auto min-h-[48px] inline-flex items-center justify-center gap-2 bg-transparent border border-on-surface/20 text-on-surface font-label-lg text-label-lg px-6 py-3.5 rounded-lg hover:bg-surface-container-low transition-all duration-200" href="#servicios">
+              Ver tratamientos
+            </a>
+</div>
+</div>
+<div class="md:col-span-6 order-1 md:order-2">
+<div class="relative rounded-xl overflow-hidden bg-surface-container-low aspect-[3/4] max-h-[540px] w-full shadow-sm">
+<img alt="Mujer colombiana con piel luminosa sosteniendo sérum facial Nuvoderma" class="w-full h-full object-cover" src="img/8aeef481954f.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. INTERÉS (PROBLEMA) -->
+<section class="bg-surface-container-low py-space-xl px-margin md:px-margin-desktop" id="problema">
+<div class="max-w-3xl mx-auto text-center flex flex-col gap-space-md">
+<span class="font-label-sm text-label-sm text-primary tracking-widest">¿TE HA PASADO?</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Invertir en cremas costosas que solo irritan o no cambian nada
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Sabemos lo frustrante que es llenar tu baño de frascos prometedores, seguir rutinas interminables de diez pasos y terminar con la piel tirante, sensible o igual que al principio.
+        </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Tu rostro no necesita más productos al azar; necesita los activos exactos para su tipo de piel, en la concentración justa y con acompañamiento real.
+        </p>
+</div>
+</section>
+<!-- 3. INTERÉS (SERVICIOS) -->
+<section class="py-space-xl px-margin md:px-margin-desktop max-w-7xl mx-auto" id="servicios">
+<div class="flex flex-col gap-space-sm mb-space-lg">
+<span class="font-label-sm text-label-sm text-primary">NUESTROS TRATAMIENTOS</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Cuidado facial diseñado para resultados reales
+        </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-lg items-stretch">
+<div class="md:col-span-5 rounded-xl overflow-hidden bg-surface-container-low aspect-[9/14] md:aspect-auto md:h-full">
+<img alt="Aplicación de sérum facial botánico Nuvoderma" class="w-full h-full object-cover" src="img/9a31f63bff95.jpg"/>
+</div>
+<div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<article class="bg-surface-container-lowest p-space-lg rounded-lg border border-on-surface/10 flex flex-col gap-space-sm justify-between">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">water_drop</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Limpieza Facial Suave</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Retira impurezas y protector solar sin resecar ni alterar la barrera natural de tu piel.
+              </p>
+</div>
+</article>
+<article class="bg-surface-container-lowest p-space-lg rounded-lg border border-on-surface/10 flex flex-col gap-space-sm justify-between">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">eco</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Sérums Botánicos Activos</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Concentrados ligeros de rápida absorción para unificar el tono, calmar rojeces e hidratar.
+              </p>
+</div>
+</article>
+<article class="bg-surface-container-lowest p-space-lg rounded-lg border border-on-surface/10 flex flex-col gap-space-sm justify-between">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">auto_awesome</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Rutina Antiedad y Firmeza</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Nutrición profunda que suaviza líneas de expresión y devuelve elasticidad al rostro.
+              </p>
+</div>
+</article>
+<article class="bg-surface-container-lowest p-space-lg rounded-lg border border-on-surface/10 flex flex-col gap-space-sm justify-between">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">face_retouching_natural</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Asesoría de Piel 1 a 1</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Evaluamos tu piel por WhatsApp para recomendarte únicamente los productos que necesitas.
+              </p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- 4. INTERÉS (PROCESO) -->
+<section class="bg-surface-container-low py-space-xl px-margin md:px-margin-desktop" id="proceso">
+<div class="max-w-7xl mx-auto">
+<div class="text-center max-w-2xl mx-auto mb-space-lg">
+<span class="font-label-sm text-label-sm text-primary">ASÍ DE FÁCIL</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mt-1">
+            Tu nueva rutina en 3 pasos
+          </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="bg-surface-container-lowest p-space-lg rounded-lg border border-on-surface/10 flex flex-col gap-space-sm">
+<span class="font-headline-md text-headline-md text-primary">01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Nos cuentas cómo sientes tu piel hoy y qué te gustaría mejorar mediante una charla breve por WhatsApp.
+            </p>
+</div>
+<div class="bg-surface-container-lowest p-space-lg rounded-lg border border-on-surface/10 flex flex-col gap-space-sm">
+<span class="font-headline-md text-headline-md text-primary">02</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Plan a tu medida</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Armamos tu rutina esencial de 2 o 3 pasos con los activos ideales para tu clima y tipo de rostro.
+            </p>
+</div>
+<div class="bg-surface-container-lowest p-space-lg rounded-lg border border-on-surface/10 flex flex-col gap-space-sm">
+<span class="font-headline-md text-headline-md text-primary">03</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Envío seguro</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Recibes tus productos en la puerta de tu casa en Bogotá o cualquier ciudad de Colombia, listos para usar.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. DESEO (BENEFICIOS) -->
+<section class="py-space-xl px-margin md:px-margin-desktop max-w-7xl mx-auto" id="beneficios">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-lg items-center">
+<div class="md:col-span-5">
+<div class="rounded-xl overflow-hidden bg-surface-container-low aspect-[3/4]">
+<img alt="Productos artesanales Nuvoderma en estudio minimalista" class="w-full h-full object-cover" src="img/aaeb7abff346.jpg"/>
+</div>
+</div>
+<div class="md:col-span-7 flex flex-col gap-space-lg">
+<div>
+<span class="font-label-sm text-label-sm text-primary">POR QUÉ ELEGIR NUVODERMA</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mt-1">
+              Calidad botánica con acompañamiento cercano
+            </h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary mt-0.5">spa</span>
+<div>
+<h3 class="font-body-md text-body-md font-semibold text-on-surface">Ingredientes nobles</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Fórmulas pensadas para respetar el pH natural sin fragancias agresivas.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary mt-0.5">support_agent</span>
+<div>
+<h3 class="font-body-md text-body-md font-semibold text-on-surface">Guía real</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Te explicamos el orden exacto de aplicación mañana y noche.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary mt-0.5">local_shipping</span>
+<div>
+<h3 class="font-body-md text-body-md font-semibold text-on-surface">Cobertura nacional</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Despachos rápidos desde Bogotá hacia todo el país.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary mt-0.5">verified_user</span>
+<div>
+<h3 class="font-body-md text-body-md font-semibold text-on-surface">Compra transparente</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sin suscripciones ocultas ni compras innecesarias.</p>
+</div>
+</div>
+</div>
+<!-- Franja de métricas -->
+<div class="bg-surface-container-low rounded-lg p-space-md border border-on-surface/10 grid grid-cols-1 sm:grid-cols-3 gap-space-md">
+<div>
+<p class="font-label-sm text-label-sm text-primary">ATENCIÓN</p>
+<p class="font-body-sm text-body-sm font-semibold text-on-surface">Personalizada 1 a 1</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-primary">HORARIO</p>
+<p class="font-body-sm text-body-sm font-semibold text-on-surface">Lun - Sáb 9:00 AM - 6:00 PM</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-primary">UBICACIÓN</p>
+<p class="font-body-sm text-body-sm font-semibold text-on-surface">Bogotá y envíos a toda Colombia</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. DESEO/CONFIANZA (OPINIONES) -->
+<section class="bg-surface-container-low py-space-xl px-margin md:px-margin-desktop" id="opiniones">
+<div class="max-w-7xl mx-auto">
+<div class="text-center max-w-2xl mx-auto mb-space-lg">
+<span class="font-label-sm text-label-sm text-primary">EXPERIENCIAS</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mt-1">
+            Lo que dicen quienes ya confían en su rutina
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+            Ejemplo: aquí van sus reseñas reales de Google
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<article class="bg-surface-container-lowest p-space-lg rounded-lg border border-on-surface/10 flex flex-col gap-space-sm">
+<div aria-label="5 de 5 estrellas" class="flex text-secondary">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              “Tenía la piel muy sensible y con la asesoría encontré una rutina corta que me dejó el rostro súper hidratado y sin rojeces.”
+            </p>
+<p class="font-label-lg text-label-lg text-on-surface mt-auto">Camila R. — Bogotá</p>
+</article>
+<article class="bg-surface-container-lowest p-space-lg rounded-lg border border-on-surface/10 flex flex-col gap-space-sm">
+<div aria-label="5 de 5 estrellas" class="flex text-secondary">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              “El envío a Medellín fue rapidísimo y el sérum botánico se absorbe delicioso sin dejar sensación grasosa.”
+            </p>
+<p class="font-label-lg text-label-lg text-on-surface mt-auto">Valentina M. — Medellín</p>
+</article>
+<article class="bg-surface-container-lowest p-space-lg rounded-lg border border-on-surface/10 flex flex-col gap-space-sm">
+<div aria-label="5 de 5 estrellas" class="flex text-secondary">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              “Me encantó que no me vendieron mil cosas. Solo dos productos puntuales que realmente necesitaba.”
+            </p>
+<p class="font-label-lg text-label-lg text-on-surface mt-auto">Andrea G. — Cali</p>
+</article>
+</div>
+</div>
+</section>
+<!-- 7. CONFIANZA (PREGUNTAS FRECUENTES) -->
+<section class="py-space-xl px-margin md:px-margin-desktop max-w-3xl mx-auto" id="preguntas">
+<div class="text-center mb-space-lg">
+<span class="font-label-sm text-label-sm text-primary">DUDAS FRECUENTES</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mt-1">
+          Preguntas frecuentes
+        </h2>
+</div>
+<div class="divide-y divide-on-surface/10 border-y border-on-surface/10">
+<div class="faq-item py-space-md">
+<button aria-expanded="false" class="faq-trigger w-full flex justify-between items-center text-left gap-4" type="button">
+<span class="font-body-md text-body-md font-semibold text-on-surface">¿La valoración tiene algún costo?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden pt-2 font-body-sm text-body-sm text-on-surface-variant">
+            No, nuestra asesoría inicial 1 a 1 por WhatsApp es completamente gratuita. Analizamos tus necesidades y te mostramos las opciones que mejor se adaptan a tu presupuesto.
+          </div>
+</div>
+<div class="faq-item py-space-md">
+<button aria-expanded="false" class="faq-trigger w-full flex justify-between items-center text-left gap-4" type="button">
+<span class="font-body-md text-body-md font-semibold text-on-surface">¿Cuánto tarda en llegar mi pedido?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden pt-2 font-body-sm text-body-sm text-on-surface-variant">
+            En Bogotá entregamos entre 1 y 2 días hábiles. Para el resto de ciudades principales en Colombia, el envío toma de 2 a 4 días hábiles.
+          </div>
+</div>
+<div class="faq-item py-space-md">
+<button aria-expanded="false" class="faq-trigger w-full flex justify-between items-center text-left gap-4" type="button">
+<span class="font-body-md text-body-md font-semibold text-on-surface">¿Dónde están ubicados?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden pt-2 font-body-sm text-body-sm text-on-surface-variant">
+            Operamos desde Bogotá, Colombia, y realizamos envíos seguros a todo el territorio nacional.
+          </div>
+</div>
+<div class="faq-item py-space-md">
+<button aria-expanded="false" class="faq-trigger w-full flex justify-between items-center text-left gap-4" type="button">
+<span class="font-body-md text-body-md font-semibold text-on-surface">¿Qué formas de pago aceptan?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden pt-2 font-body-sm text-body-sm text-on-surface-variant">
+            Aceptamos transferencias por Nequi, Daviplata, Bancolombia, tarjetas de crédito/débito y pago contraentrega en ciudades habilitadas.
+          </div>
+</div>
+</div>
+<!-- Bloque de garantía -->
+<div class="mt-space-lg bg-surface-container-low p-space-md rounded-lg border border-primary/20 flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración sin compromiso</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Resolvemos todas tus dudas antes de comprar para que elijas con total tranquilidad.
+          </p>
+</div>
+</div>
+</section>
+<!-- 8. ACCIÓN (CONTACTO) -->
+<section class="bg-surface-container-low py-space-xl px-margin md:px-margin-desktop" id="contacto">
+<div class="max-w-xl mx-auto bg-surface-container-lowest p-space-lg md:p-space-xl rounded-xl border border-on-surface/10 shadow-sm">
+<div class="text-center mb-space-lg">
+<span class="font-label-sm text-label-sm text-primary">EMPIEZA HOY</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mt-1">
+            Solicita tu valoración gratuita
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+            Déjanos tus datos y te escribimos por WhatsApp para armar tu rutina ideal.
+          </p>
+</div>
+<form class="flex flex-col gap-space-md" id="lead-form">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-1" for="nombre">Nombre</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-lowest border border-on-surface/15 text-on-surface focus:border-primary focus:ring-0" id="nombre" name="nombre" placeholder="Ej. Laura Martínez" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-1" for="whatsapp">WhatsApp</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-lowest border border-on-surface/15 text-on-surface focus:border-primary focus:ring-0" id="whatsapp" name="whatsapp" placeholder="Ej. 300 123 4567" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-1" for="interes">¿Qué te interesa?</label>
+<select class="w-full h-12 px-4 rounded-lg bg-surface-container-lowest border border-on-surface/15 text-on-surface focus:border-primary focus:ring-0" id="interes" name="interes">
+<option value="Limpieza Facial Suave">Limpieza Facial Suave</option>
+<option value="Sérums Botánicos Activos">Sérums Botánicos Activos</option>
+<option value="Rutina Antiedad y Firmeza">Rutina Antiedad y Firmeza</option>
+<option value="Asesoría de Piel 1 a 1">Asesoría de Piel 1 a 1</option>
+</select>
+</div>
+<button class="w-full min-h-[48px] bg-primary-container text-on-primary-container font-label-lg text-label-lg rounded-lg hover:bg-primary transition-all duration-200 active:scale-[0.98]" type="submit">
+            Quiero mi valoración
+          </button>
+<a class="w-full min-h-[48px] inline-flex items-center justify-center gap-2 bg-tertiary text-on-tertiary font-label-lg text-label-lg rounded-lg hover:bg-tertiary-container transition-all duration-200 active:scale-[0.98]" href="https://wa.me/573043398600" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-xl">chat</span>
+            Escribir directo por WhatsApp
+          </a>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center">
+            Tus datos están protegidos y solo se usarán para brindarte asesoría facial personalizada.
+          </p>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface flex flex-col items-center text-center w-full px-margin py-space-lg gap-space-sm">
+<p class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface">Nuvoderma</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant">
+      Nuvoderma · Bogotá, Colombia · Lun - Sáb 9:00 AM - 6:00 PM
+    </p>
+<div class="flex flex-wrap justify-center gap-space-md pt-space-xs">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#contacto">Política de privacidad</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#contacto">Términos y condiciones</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#preguntas">Envíos</a>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 md:hidden flex justify-around items-center px-space-sm py-space-xs bg-surface-container-lowest dark:bg-inverse-surface shadow-md dark:shadow-none">
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary text-on-primary-container dark:text-on-primary rounded-lg px-3 py-1.5 transition-all duration-200 active:scale-95" href="#inicio">
+<span class="material-symbols-outlined text-xl">home</span>
+<span class="font-label-sm text-label-sm">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-3 py-1.5 hover:bg-surface-container rounded-lg transition-all duration-200 active:scale-95" href="#servicios">
+<span class="material-symbols-outlined text-xl">spa</span>
+<span class="font-label-sm text-label-sm">Servicios</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-3 py-1.5 hover:bg-surface-container rounded-lg transition-all duration-200 active:scale-95" href="#opiniones">
+<span class="material-symbols-outlined text-xl">reviews</span>
+<span class="font-label-sm text-label-sm">Opiniones</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-tertiary text-on-tertiary rounded-lg px-3 py-1.5 shadow-sm transition-all duration-200 active:scale-95" href="https://wa.me/573043398600" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-xl">chat</span>
+<span class="font-label-sm text-label-sm">WhatsApp</span>
+</a>
+</nav>
+<script>
+    // Acordeón FAQ
+    document.querySelectorAll('.faq-trigger').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const content = btn.nextElementSibling;
+        const icon = btn.querySelector('.material-symbols-outlined');
+        const isOpen = !content.classList.contains('hidden');
+        content.classList.toggle('hidden');
+        btn.setAttribute('aria-expanded', String(!isOpen));
+        icon.style.transform = isOpen ? 'rotate(0deg)' : 'rotate(180deg)';
+      });
+    });
+
+    // Envío del formulario hacia WhatsApp
+    document.getElementById('lead-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const whatsapp = document.getElementById('whatsapp').value.trim();
+      const interes = document.getElementById('interes').value;
+      const mensaje = `Hola Nuvoderma, soy ${nombre} (${whatsapp}). Me interesa: ${interes}. Quiero mi valoración gratuita.`;
+      window.open(`https://wa.me/573043398600?text=${encodeURIComponent(mensaje)}`, '_blank');
+    });
+  </script>
+</body></html>

@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es-CO"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Amarelo Bienes Raíces Medellín | Inmobiliaria Patrimonial en Colombia</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary-fixed-variant": "#3d4759",
+            "primary-fixed-dim": "#b3c9e0",
+            "on-primary-container": "#788da3",
+            "tertiary-fixed": "#d9e3f9",
+            "surface": "#f8f9fa",
+            "inverse-on-surface": "#f0f1f2",
+            "error": "#ba1a1a",
+            "inverse-surface": "#2e3132",
+            "error-container": "#ffdad6",
+            "surface-dim": "#d9dadb",
+            "on-primary-fixed": "#061d2f",
+            "surface-container-lowest": "#ffffff",
+            "outline-variant": "#c3c7cd",
+            "surface-variant": "#e1e3e4",
+            "surface-bright": "#f8f9fa",
+            "outline": "#74777d",
+            "on-tertiary": "#ffffff",
+            "on-primary": "#ffffff",
+            "on-error": "#ffffff",
+            "on-tertiary-fixed": "#121c2c",
+            "on-background": "#191c1d",
+            "inverse-primary": "#b3c9e0",
+            "surface-container-low": "#f3f4f5",
+            "surface-container-high": "#e7e8e9",
+            "secondary": "#775a19",
+            "background": "#f8f9fa",
+            "primary-container": "#0f2537",
+            "secondary-container": "#fed488",
+            "surface-container-highest": "#e1e3e4",
+            "on-secondary-fixed": "#261900",
+            "tertiary": "#040e1e",
+            "secondary-fixed-dim": "#e9c176",
+            "secondary-fixed": "#ffdea5",
+            "on-error-container": "#93000a",
+            "surface-tint": "#4c6075",
+            "tertiary-container": "#1a2434",
+            "primary-fixed": "#cfe5fd",
+            "tertiary-fixed-dim": "#bdc7dc",
+            "surface-container": "#edeeef",
+            "on-primary-fixed-variant": "#34495c",
+            "on-secondary": "#ffffff",
+            "primary": "#000f1d",
+            "on-secondary-container": "#785a1a",
+            "on-surface-variant": "#43474c",
+            "on-surface": "#191c1d",
+            "on-tertiary-container": "#818b9f",
+            "on-secondary-fixed-variant": "#5d4201"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem",
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "margin": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2.5rem"
+          },
+          "fontFamily": {
+            "headline-sm": ["Inter"],
+            "headline-md": ["Playfair Display"],
+            "label-lg": ["Inter"],
+            "headline-xl-mobile": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "headline-xl": ["Playfair Display"],
+            "body-md": ["Inter"],
+            "headline-lg": ["Playfair Display"],
+            "body-lg": ["Inter"],
+            "label-md": ["Inter"],
+            "body-sm": ["Inter"],
+            "label-sm": ["Inter"]
+          },
+          "fontSize": {
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "500" }],
+            "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "headline-xl-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    details > summary {
+      list-style: none;
+    }
+    details > summary::-webkit-details-marker {
+      display: none;
+    }
+    details[open] summary .faq-chevron {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 w-full bg-surface-container-lowest/95 backdrop-blur-sm shadow-sm">
+<div class="max-w-[1280px] mx-auto flex justify-between items-center w-full px-margin py-space-sm">
+<a class="flex items-center gap-space-sm group" href="#inicio">
+<span aria-hidden="true" class="material-symbols-outlined text-primary text-[26px]">apartment</span>
+<span class="font-headline-md text-headline-md font-bold tracking-tight text-primary">Amarelo Bienes Raíces</span>
+</a>
+<!-- Desktop Navigation -->
+<nav aria-label="Navegación principal" class="hidden md:flex items-center gap-space-lg">
+<a class="font-label-lg text-label-lg text-primary font-bold transition-colors duration-200" href="#inicio">Inicio</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200" href="#servicios">Servicios</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200" href="#opiniones">Opiniones</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200" href="#contacto">Contacto</a>
+</nav>
+<a class="inline-flex items-center justify-center min-h-[40px] px-space-md rounded-xl bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary active:scale-95 transition-all duration-200" href="#contacto">
+        Asesoría
+      </a>
+</div>
+</header>
+<main>
+<!-- 1. SECCIÓN INICIO (ATENCIÓN) -->
+<section class="pt-space-lg pb-space-xl md:py-space-xl" id="inicio">
+<div class="max-w-[1280px] mx-auto px-margin grid grid-cols-1 lg:grid-cols-12 gap-space-lg lg:gap-space-xl items-center">
+<div class="lg:col-span-7 flex flex-col items-start gap-space-md">
+<span class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-lowest border border-outline-variant/40 text-secondary font-label-sm text-label-sm">
+<span aria-hidden="true" class="material-symbols-outlined text-[16px]">verified</span>
+            Inmobiliaria en Medellín • Respaldo Patrimonial
+          </span>
+<h1 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-primary">
+            Compra, vende o arrienda tu inmueble en Medellín con total respaldo
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+            Valoración real de mercado, asesoría jurídica integral y gestión directa de principio a fin en Amarelo Bienes Raíces Medellín.
+          </p>
+<div class="w-full sm:w-auto flex flex-col sm:flex-row gap-space-sm pt-space-xs">
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-space-sm min-h-[52px] px-space-lg rounded-xl bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary active:scale-95 transition-all duration-200 shadow-sm" href="https://wa.me/573016940619" rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="material-symbols-outlined text-[20px]">chat</span>
+              Agendar por WhatsApp
+            </a>
+<a class="w-full sm:w-auto inline-flex items-center justify-center min-h-[52px] px-space-lg rounded-xl border border-primary-container text-primary-container bg-transparent font-label-lg text-label-lg hover:bg-surface-container-low active:scale-95 transition-all duration-200" href="#servicios">
+              Ver servicios
+            </a>
+</div>
+</div>
+<div class="lg:col-span-5">
+<div class="relative rounded-xl overflow-hidden border border-outline-variant/30 bg-surface-container-lowest shadow-sm aspect-[9/14] max-h-[560px] w-full"><img src="img/foto1.jpg" alt="Amarelo Bienes Raices Medellin" loading="lazy" class="absolute inset-0 w-full h-full object-cover"></div>
+</div>
+</div>
+</section>
+<!-- 2. SECCIÓN PROBLEMA (INTERÉS) -->
+<section class="py-space-xl bg-surface-container-lowest border-y border-outline-variant/20" id="problema">
+<div class="max-w-[960px] mx-auto px-margin text-left md:text-center flex flex-col gap-space-md">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary">
+          Tomar decisiones inmobiliarias no debería generar incertidumbre
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Sabemos lo desgastante que resulta enfrentar trámites complejos, coordinar visitas improductivas o recibir valoraciones irreales que terminan estancando tu propiedad durante meses.
+        </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          La falta de claridad jurídica y el acompañamiento informal ponen en riesgo tu patrimonio. En <strong class="font-semibold text-primary">Amarelo Bienes Raíces Medellín</strong> asumimos cada operación con criterio técnico, filtros rigurosos y transparencia absoluta desde el primer día.
+        </p>
+</div>
+</section>
+<!-- 3. SECCIÓN SERVICIOS (INTERÉS) -->
+<section class="py-space-xl" id="servicios">
+<div class="max-w-[1280px] mx-auto px-margin">
+<div class="max-w-2xl mb-space-lg">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary">
+            Soluciones inmobiliarias pensadas para proteger tu patrimonio
+          </h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Foto real del servicio -->
+<div class="lg:col-span-5">
+<div class="rounded-xl overflow-hidden border border-outline-variant/30 bg-surface-container-lowest aspect-[9/14] max-h-[540px] w-full">
+<img alt="Asesor inmobiliario revisando planos arquitectónicos y llaves de propiedad en Medellín" class="w-full h-full object-cover" src="img/hero.jpg"/>
+</div>
+</div>
+<!-- 4 tarjetas de servicios -->
+<div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<article class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-space-lg flex flex-col gap-space-sm hover:border-primary-container transition-colors duration-200">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low flex items-center justify-center text-primary-container">
+<span aria-hidden="true" class="material-symbols-outlined text-[24px]">real_estate_agent</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Compra y Venta de Inmuebles</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Comercialización estratégica con compradores filtrados y acompañamiento hasta la firma en notaría.
+              </p>
+</article>
+<article class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-space-lg flex flex-col gap-space-sm hover:border-primary-container transition-colors duration-200">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low flex items-center justify-center text-primary-container">
+<span aria-hidden="true" class="material-symbols-outlined text-[24px]">key</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Arrendamiento Seguro</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Estudio riguroso de arrendatarios, contratos sólidos y gestión ordenada para proteger tu renta.
+              </p>
+</article>
+<article class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-space-lg flex flex-col gap-space-sm hover:border-primary-container transition-colors duration-200">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low flex items-center justify-center text-primary-container">
+<span aria-hidden="true" class="material-symbols-outlined text-[24px]">analytics</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Avalúos y Valoración Real</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Análisis comparativo de mercado basado en datos reales del sector para definir el precio justo.
+              </p>
+</article>
+<article class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-space-lg flex flex-col gap-space-sm hover:border-primary-container transition-colors duration-200">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low flex items-center justify-center text-primary-container">
+<span aria-hidden="true" class="material-symbols-outlined text-[24px]">gavel</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Asesoría Jurídica Inmobiliaria</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Revisión de títulos, certificados de tradición y elaboración de promesas de compraventa sin vacíos legales.
+              </p>
+</article>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. SECCIÓN PROCESO (INTERÉS) -->
+<section class="py-space-xl bg-surface-container-lowest border-y border-outline-variant/20" id="proceso">
+<div class="max-w-[1280px] mx-auto px-margin">
+<div class="max-w-2xl mb-space-lg">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary">
+            ¿Cómo funciona nuestro acompañamiento?
+          </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="bg-surface border border-outline-variant/30 rounded-xl p-space-lg flex flex-col gap-space-sm">
+<span class="font-headline-md text-headline-md text-secondary font-bold">01</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Valoración inicial</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Analizamos tu inmueble o tu objetivo de compra y el comportamiento real de la zona en Medellín.
+            </p>
+</div>
+<div class="bg-surface border border-outline-variant/30 rounded-xl p-space-lg flex flex-col gap-space-sm">
+<span class="font-headline-md text-headline-md text-secondary font-bold">02</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Estrategia a tu medida</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Filtramos interesados calificados, coordinamos visitas productivas y preparamos la documentación.
+            </p>
+</div>
+<div class="bg-surface border border-outline-variant/30 rounded-xl p-space-lg flex flex-col gap-space-sm">
+<span class="font-headline-md text-headline-md text-secondary font-bold">03</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Cierre seguro</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Estructuramos la negociación, validamos el respaldo jurídico y te acompañamos hasta la entrega formal.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. SECCIÓN BENEFICIOS (DESEO) -->
+<section class="py-space-xl" id="beneficios">
+<div class="max-w-[1280px] mx-auto px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<div class="lg:col-span-6 flex flex-col gap-space-md">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary">
+              Por qué elegir a Amarelo Bienes Raíces Medellín
+            </h2>
+<ul class="divide-y divide-outline-variant/30 bg-surface-container-lowest border border-outline-variant/30 rounded-xl px-space-lg">
+<li class="py-space-md flex items-center gap-space-md">
+<span aria-hidden="true" class="material-symbols-outlined text-secondary text-[24px]">person_check</span>
+<span class="font-body-md text-body-md font-medium text-primary">Atención directa 1 a 1</span>
+</li>
+<li class="py-space-md flex items-center gap-space-md">
+<span aria-hidden="true" class="material-symbols-outlined text-secondary text-[24px]">visibility</span>
+<span class="font-body-md text-body-md font-medium text-primary">Transparencia total en condiciones</span>
+</li>
+<li class="py-space-md flex items-center gap-space-md">
+<span aria-hidden="true" class="material-symbols-outlined text-secondary text-[24px]">verified_user</span>
+<span class="font-body-md text-body-md font-medium text-primary">Respaldo jurídico en cada contrato</span>
+</li>
+<li class="py-space-md flex items-center gap-space-md">
+<span aria-hidden="true" class="material-symbols-outlined text-secondary text-[24px]">location_city</span>
+<span class="font-body-md text-body-md font-medium text-primary">Criterio real de mercado en Medellín</span>
+</li>
+</ul>
+<!-- Franja de métricas institucionales -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm bg-primary-container text-on-primary rounded-xl p-space-lg">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-primary-container">Atención</span>
+<span class="font-label-lg text-label-lg">Personalizada 1 a 1</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-primary-container">Horario</span>
+<span class="font-label-lg text-label-lg">Lun - Sáb 8:00 AM - 6:00 PM</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-primary-container">Ubicación</span>
+<span class="font-label-lg text-label-lg">Medellín, Colombia</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-6">
+<div class="rounded-xl overflow-hidden border border-outline-variant/30 bg-surface-container-lowest aspect-[9/14] max-h-[540px] w-full relative"><img src="img/foto2.jpg" alt="Amarelo Bienes Raices Medellin" loading="lazy" class="absolute inset-0 w-full h-full object-cover"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. SECCIÓN OPINIONES (DESEO / CONFIANZA) -->
+<section class="py-space-xl bg-surface-container-lowest border-y border-outline-variant/20" id="opiniones">
+<div class="max-w-[1280px] mx-auto px-margin">
+<div class="mb-space-lg">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary">
+            Lo que dicen quienes confían en nosotros
+          </h2>
+<p class="font-label-md text-label-md text-on-surface-variant mt-space-xs">
+            Ejemplo: aquí van sus reseñas reales de Google
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<article class="bg-surface border border-outline-variant/30 rounded-xl p-space-lg flex flex-col justify-between gap-space-md">
+<div>
+<div aria-label="Calificación de 5 estrellas" class="flex items-center gap-1 text-secondary mb-space-sm">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                "Vendimos nuestro apartamento sin desgaste ni visitas innecesarias. Desde la valoración inicial hasta la firma en notaría todo fue muy claro y profesional."
+              </p>
+</div>
+<div class="pt-space-sm border-t border-outline-variant/20">
+<p class="font-label-lg text-label-lg text-primary">Carolina Restrepo</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">El Poblado, Medellín</p>
+</div>
+</article>
+<article class="bg-surface border border-outline-variant/30 rounded-xl p-space-lg flex flex-col justify-between gap-space-md">
+<div>
+<div aria-label="Calificación de 5 estrellas" class="flex items-center gap-1 text-secondary mb-space-sm">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                "Excelente respaldo jurídico al momento de comprar. Revisaron el certificado de tradición con lupa y nos dieron mucha tranquilidad en cada paso."
+              </p>
+</div>
+<div class="pt-space-sm border-t border-outline-variant/20">
+<p class="font-label-lg text-label-lg text-primary">Andrés Felipe Gómez</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Laureles, Medellín</p>
+</div>
+</article>
+<article class="bg-surface border border-outline-variant/30 rounded-xl p-space-lg flex flex-col justify-between gap-space-md">
+<div>
+<div aria-label="Calificación de 5 estrellas" class="flex items-center gap-1 text-secondary mb-space-sm">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                "Confié el arriendo de mi propiedad a Amarelo y el proceso de selección del inquilino fue muy serio. Cumplimiento y comunicación directa siempre."
+              </p>
+</div>
+<div class="pt-space-sm border-t border-outline-variant/20">
+<p class="font-label-lg text-label-lg text-primary">Marta Lucía Vélez</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Envigado, Valle de Aburrá</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- 7. SECCIÓN PREGUNTAS FRECUENTES (CONFIANZA) -->
+<section class="py-space-xl" id="preguntas">
+<div class="max-w-[960px] mx-auto px-margin flex flex-col gap-space-lg">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary">
+          Preguntas frecuentes
+        </h2>
+<div class="flex flex-col gap-space-sm">
+<details class="group bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-space-lg">
+<summary class="flex justify-between items-center cursor-pointer font-headline-sm text-headline-sm text-primary">
+<span>¿Cómo funciona la valoración de mi inmueble?</span>
+<span aria-hidden="true" class="material-symbols-outlined faq-chevron transition-transform duration-200 text-on-surface-variant">expand_more</span>
+</summary>
+<p class="mt-space-sm font-body-sm text-body-sm text-on-surface-variant">
+              Realizamos un análisis comparativo de mercado con propiedades similares vendidas o arrendadas recientemente en tu sector, considerando estado, área, piso y demanda actual en Medellín.
+            </p>
+</details>
+<details class="group bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-space-lg">
+<summary class="flex justify-between items-center cursor-pointer font-headline-sm text-headline-sm text-primary">
+<span>¿Cuánto tarda el proceso de venta o arriendo?</span>
+<span aria-hidden="true" class="material-symbols-outlined faq-chevron transition-transform duration-200 text-on-surface-variant">expand_more</span>
+</summary>
+<p class="mt-space-sm font-body-sm text-body-sm text-on-surface-variant">
+              El tiempo depende del precio de salida, la ubicación y las condiciones del mercado. Una valoración realista desde el inicio acelera el cierre y evita que el inmueble pierda atractivo.
+            </p>
+</details>
+<details class="group bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-space-lg">
+<summary class="flex justify-between items-center cursor-pointer font-headline-sm text-headline-sm text-primary">
+<span>¿En qué zonas de Medellín y el Valle de Aburrá atienden?</span>
+<span aria-hidden="true" class="material-symbols-outlined faq-chevron transition-transform duration-200 text-on-surface-variant">expand_more</span>
+</summary>
+<p class="mt-space-sm font-body-sm text-body-sm text-on-surface-variant">
+              Atendemos propiedades en Medellín (El Poblado, Laureles, Belén, Estadio, Robledo) y municipios del Valle de Aburrá como Envigado, Sabaneta, Itagüí y Bello.
+            </p>
+</details>
+<details class="group bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-space-lg">
+<summary class="flex justify-between items-center cursor-pointer font-headline-sm text-headline-sm text-primary">
+<span>¿Cuáles son las formas de pago y honorarios?</span>
+<span aria-hidden="true" class="material-symbols-outlined faq-chevron transition-transform duration-200 text-on-surface-variant">expand_more</span>
+</summary>
+<p class="mt-space-sm font-body-sm text-body-sm text-on-surface-variant">
+              Nuestros honorarios se acuerdan con total transparencia por escrito antes de iniciar la gestión y se ajustan a las tarifas estándar del mercado inmobiliario en Colombia.
+            </p>
+</details>
+</div>
+<!-- Bloque destacado de garantía / Valoración sin compromiso -->
+<div class="bg-primary-container text-on-primary rounded-xl p-space-lg md:p-space-xl flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs max-w-xl">
+<span class="font-label-sm text-label-sm text-secondary-fixed">Valoración sin compromiso</span>
+<p class="font-body-md text-body-md text-on-primary">
+              Conversa directamente con un asesor de Amarelo Bienes Raíces Medellín y recibe orientación inicial clara antes de tomar cualquier decisión.
+            </p>
+</div>
+<a class="inline-flex items-center justify-center min-h-[48px] px-space-lg rounded-xl bg-surface-container-lowest text-primary font-label-lg text-label-lg hover:bg-surface-container-low active:scale-95 transition-all duration-200 shrink-0" href="#contacto">
+            Solicitar orientación
+          </a>
+</div>
+</div>
+</section>
+<!-- 8. SECCIÓN CONTACTO (ACCIÓN) -->
+<section class="py-space-xl bg-surface-container-lowest border-t border-outline-variant/20" id="contacto">
+<div class="max-w-[720px] mx-auto px-margin">
+<div class="text-left md:text-center mb-space-lg">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary">
+            Da el primer paso con respaldo profesional
+          </h2>
+</div>
+<form class="bg-surface border border-outline-variant/30 rounded-xl p-space-lg flex flex-col gap-space-md" id="contact-form">
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-primary" for="nombre">Nombre</label>
+<input class="min-h-[48px] px-space-md rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md focus:border-primary-container focus:ring-1 focus:ring-primary-container outline-none" id="nombre" name="nombre" placeholder="Tu nombre completo" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-primary" for="whatsapp">WhatsApp</label>
+<input class="min-h-[48px] px-space-md rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md focus:border-primary-container focus:ring-1 focus:ring-primary-container outline-none" id="whatsapp" name="whatsapp" placeholder="Ej. 301 694 0619" required="" type="tel"/>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-primary" for="interes">¿Qué te interesa?</label>
+<select class="min-h-[48px] px-space-md rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md focus:border-primary-container focus:ring-1 focus:ring-primary-container outline-none" id="interes" name="interes" required="">
+<option value="Comprar inmueble">Comprar inmueble</option>
+<option value="Vender mi inmueble">Vender mi inmueble</option>
+<option value="Arrendar">Arrendar</option>
+<option value="Avalúo / Asesoría jurídica">Avalúo / Asesoría jurídica</option>
+</select>
+</div>
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<button class="w-full min-h-[52px] px-space-lg rounded-xl bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary active:scale-95 transition-all duration-200" type="submit">
+              Quiero mi valoración
+            </button>
+<a class="w-full inline-flex items-center justify-center gap-space-sm min-h-[52px] px-space-lg rounded-xl border border-primary-container text-primary-container bg-transparent font-label-lg text-label-lg hover:bg-surface-container-low active:scale-95 transition-all duration-200" href="https://wa.me/573016940619" rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="material-symbols-outlined text-[20px]">chat</span>
+              Hablar por WhatsApp directo
+            </a>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Al enviar tus datos autorizas el tratamiento de tu información personal por parte de Amarelo Bienes Raíces Medellín conforme a la Ley 1581 de 2012 de protección de datos en Colombia.
+          </p>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer institucional -->
+<footer class="w-full px-margin py-space-xl mb-space-xl md:mb-0 flex flex-col gap-space-md bg-surface-container-low border-t border-outline-variant">
+<div class="max-w-[1280px] mx-auto w-full flex flex-col md:flex-row justify-between items-start md:items-center gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-primary">Amarelo Bienes Raíces Medellín</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Amarelo Bienes Raíces · Medellín, Colombia · Lun - Sáb 8:00 AM - 6:00 PM
+        </p>
+</div>
+<nav aria-label="Enlaces del pie de página" class="flex flex-wrap gap-space-lg">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#inicio">Inicio</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#opiniones">Opiniones</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#contacto">Contacto</a>
+</nav>
+</div>
+</footer>
+<!-- Menú inferior FIJO tipo app nativa (BottomNavBar) -->
+<nav aria-label="Navegación móvil" class="fixed bottom-0 left-0 w-full z-50 md:hidden flex justify-around items-center px-space-sm py-space-xs bg-surface-container-lowest border-t border-outline-variant shadow-md">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary rounded-xl px-space-md py-space-xs active:scale-95 transition-all duration-200" href="#inicio">
+<span aria-hidden="true" class="material-symbols-outlined text-[22px]">home</span>
+<span class="font-label-sm text-label-sm">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-space-md py-space-xs hover:bg-surface-container-low hover:text-on-surface rounded-xl active:scale-95 transition-all duration-200" href="#servicios">
+<span aria-hidden="true" class="material-symbols-outlined text-[22px]">real_estate_agent</span>
+<span class="font-label-sm text-label-sm">Servicios</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-space-md py-space-xs hover:bg-surface-container-low hover:text-on-surface rounded-xl active:scale-95 transition-all duration-200" href="#opiniones">
+<span aria-hidden="true" class="material-symbols-outlined text-[22px]">star</span>
+<span class="font-label-sm text-label-sm">Opiniones</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-emerald-600 text-white rounded-xl px-space-md py-space-xs active:scale-95 transition-all duration-200" href="https://wa.me/573016940619" rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="material-symbols-outlined text-[22px]">chat</span>
+<span class="font-label-sm text-label-sm">WhatsApp</span>
+</a>
+</nav>
+<script>
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const whatsapp = document.getElementById('whatsapp').value.trim();
+      const interes = document.getElementById('interes').value;
+      const mensaje = encodeURIComponent(
+        `Hola Amarelo Bienes Raíces Medellín, soy ${nombre}. Mi WhatsApp es ${whatsapp} y me interesa: ${interes}.`
+      );
+      window.open(`https://wa.me/573016940619?text=${mensaje}`, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body></html>
