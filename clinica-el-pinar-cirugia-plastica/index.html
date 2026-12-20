@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Clínica El Pinar Cirugía Plástica | Colombia</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary-container": "#f7feff",
+            "surface-dim": "#dbdad7",
+            "inverse-primary": "#6bd8cb",
+            "on-tertiary-fixed": "#071f23",
+            "on-primary-fixed": "#00201d",
+            "primary": "#00685f",
+            "background": "#faf9f6",
+            "surface-bright": "#faf9f6",
+            "inverse-surface": "#2f312f",
+            "on-primary-container": "#f4fffc",
+            "surface-variant": "#e3e2e0",
+            "secondary-container": "#76dcff",
+            "secondary-fixed-dim": "#6cd3f7",
+            "on-secondary": "#ffffff",
+            "tertiary-container": "#61797d",
+            "primary-fixed-dim": "#6bd8cb",
+            "on-tertiary-fixed-variant": "#344a4f",
+            "on-surface-variant": "#3d4947",
+            "tertiary-fixed-dim": "#b2cbd0",
+            "surface": "#faf9f6",
+            "tertiary": "#496064",
+            "tertiary-fixed": "#cee7ec",
+            "surface-container-low": "#f4f3f1",
+            "on-tertiary": "#ffffff",
+            "surface-tint": "#006a61",
+            "error-container": "#ffdad6",
+            "inverse-on-surface": "#f2f1ee",
+            "on-error": "#ffffff",
+            "error": "#ba1a1a",
+            "secondary": "#006780",
+            "surface-container-lowest": "#ffffff",
+            "outline-variant": "#bcc9c6",
+            "primary-fixed": "#89f5e7",
+            "primary-container": "#008378",
+            "surface-container-highest": "#e3e2e0",
+            "surface-container": "#efeeeb",
+            "on-surface": "#1a1c1a",
+            "on-primary-fixed-variant": "#005049",
+            "on-secondary-fixed": "#001f28",
+            "surface-container-high": "#e9e8e5",
+            "outline": "#6d7a77",
+            "on-error-container": "#93000a",
+            "on-primary": "#ffffff",
+            "on-secondary-container": "#006077",
+            "secondary-fixed": "#b7eaff",
+            "on-secondary-fixed-variant": "#004e61",
+            "on-background": "#1a1c1a"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "gutter": "1.5rem",
+            "margin": "2rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2.5rem"
+          },
+          "fontFamily": {
+            "display-lg": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"],
+            "headline-md": ["Playfair Display"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Playfair Display"],
+            "label-md": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "headline-sm": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .accordion-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.3s ease-out;
+    }
+    .accordion-item.active .accordion-content {
+      grid-template-rows: 1fr;
+    }
+    .accordion-inner {
+      overflow: hidden;
+    }
+    .accordion-item.active .accordion-icon {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 bg-surface dark:bg-inverse-surface shadow-sm dark:shadow-none">
+<div class="max-w-5xl mx-auto flex justify-between items-center w-full px-4 py-3">
+<a class="flex items-center gap-2.5 group" href="#inicio">
+<span class="material-symbols-outlined text-primary dark:text-inverse-primary text-2xl" data-icon="spa">spa</span>
+<span class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface dark:text-inverse-on-surface">Clínica El Pinar</span>
+</a>
+<nav class="hidden md:flex items-center gap-6">
+<a class="font-label-lg text-label-lg text-primary dark:text-inverse-primary font-semibold" href="#inicio">Inicio</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#opiniones">Opiniones</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#contacto">Contacto</a>
+</nav>
+<a class="bg-primary text-on-primary font-label-lg text-label-lg px-4 py-2 rounded-full hover:bg-primary-container active:scale-95 transition-all duration-200" href="#contacto">
+        Reservar
+      </a>
+</div>
+</header>
+<main class="max-w-5xl mx-auto">
+<!-- 1. ATENCIÓN: #inicio -->
+<section class="px-4 pt-6 pb-12 md:py-16" id="inicio">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+<div class="md:col-span-7 flex flex-col items-start gap-5">
+<div class="inline-flex items-center gap-2 bg-primary/10 text-primary px-3.5 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-base" data-icon="verified">verified</span>
+<span class="font-label-md text-label-md">Cirugía Plástica en Colombia • Atención Personalizada</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface">
+            Resultados naturales y seguros que realzan tu armonía
+          </h1>
+<p class="font-body-md text-body-md md:font-body-lg md:text-body-lg text-on-surface-variant">
+            Acompañamiento médico cercano de principio a fin en Clínica El Pinar Cirugía Plástica, priorizando tu seguridad y proporciones armónicas.
+          </p>
+<div class="w-full flex flex-col sm:flex-row gap-3 pt-2">
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-primary text-on-primary font-label-lg text-label-lg px-6 py-4 rounded-xl shadow-sm hover:bg-primary-container active:scale-95 transition-all duration-200" href="https://wa.me/573185077449" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-xl" data-icon="chat">chat</span>
+<span>Agendar por WhatsApp</span>
+</a>
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-surface-container-lowest text-primary border border-primary/30 font-label-lg text-label-lg px-6 py-4 rounded-xl hover:bg-surface-container-low active:scale-95 transition-all duration-200" href="#servicios">
+<span>Ver procedimientos</span>
+<span class="material-symbols-outlined text-xl" data-icon="arrow_downward">arrow_downward</span>
+</a>
+</div>
+</div>
+<div class="md:col-span-5">
+<div class="relative rounded-xl overflow-hidden shadow-md bg-surface-container-low aspect-[9/16] max-h-[540px] w-full mx-auto">
+<img alt="Consulta médica en Clínica El Pinar Cirugía Plástica" class="w-full h-full object-cover" src="img/d9d45862f36b.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. INTERÉS: #problema -->
+<section class="px-4 py-12 bg-surface-container-low rounded-xl mx-4 md:mx-0" id="problema">
+<div class="max-w-2xl mx-auto text-center flex flex-col gap-4">
+<span class="font-label-md text-label-md text-primary">Tu tranquilidad es lo primero</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          ¿Sientes dudas antes de dar el paso?
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Es natural sentir temor ante resultados que se vean artificiales, recibir información médica poco clara o sentir que no te escuchan con el tiempo que mereces.
+        </p>
+<p class="font-body-md text-body-md text-on-surface font-medium leading-relaxed">
+          En <span class="text-primary">Clínica El Pinar Cirugía Plástica</span> encuentras escucha honesta, explicaciones transparentes y un plan quirúrgico adaptado exclusivamente a tu anatomía y objetivos reales.
+        </p>
+</div>
+</section>
+<!-- 3. INTERÉS: #servicios -->
+<section class="px-4 py-14" id="servicios">
+<div class="flex flex-col gap-3 mb-8">
+<span class="font-label-md text-label-md text-primary">Procedimientos</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Cuidado especializado para cada etapa
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Técnicas modernas enfocadas en la naturalidad, la proporción y una recuperación acompañada.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+<div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col gap-3">
+<div class="w-11 h-11 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="accessibility_new">accessibility_new</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Contorno Corporal / Lipoescultura</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Moldeamiento armónico de tu silueta respetando tus curvas naturales y proporciones.
+            </p>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col gap-3">
+<div class="w-11 h-11 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Cirugía Mamaria</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Aumento, reducción o levantamiento diseñado para brindar equilibrio, confort y naturalidad.
+            </p>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col gap-3">
+<div class="w-11 h-11 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="face">face</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Cirugía Facial</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Rejuvenecimiento y armonización sutil que preserva tu expresión y frescura natural.
+            </p>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col gap-3">
+<div class="w-11 h-11 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="medical_information">medical_information</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración Integral</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Evaluación médica completa para resolver tus dudas y definir el camino más seguro para ti.
+            </p>
+</div>
+</div>
+<div class="md:col-span-5">
+<div class="rounded-xl overflow-hidden shadow-md bg-surface-container-low aspect-[9/16] max-h-[500px] w-full">
+<img alt="Valoración médica estética en Clínica El Pinar" class="w-full h-full object-cover" src="img/d4fee3d40d39.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. INTERÉS: #proceso -->
+<section class="px-4 py-12 bg-surface-container-low rounded-xl mx-4 md:mx-0" id="proceso">
+<div class="flex flex-col gap-3 mb-8 text-center md:text-left">
+<span class="font-label-md text-label-md text-primary">Cómo funciona</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Tu proceso en 3 pasos claros
+        </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col gap-3">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-primary">01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración inicial</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Conversamos sobre tus expectativas, revisamos tu historia clínica y resolvemos cada inquietud sin afanes.
+          </p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col gap-3">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-primary">02</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Plan quirúrgico a medida</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Definimos la técnica más segura y adecuada para tu anatomía, con total claridad sobre tiempos y cuidados.
+          </p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col gap-3">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-primary">03</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Acompañamiento continuo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Seguimiento médico cercano durante tu recuperación para asegurar tu bienestar y evolución óptima.
+          </p>
+</div>
+</div>
+</section>
+<!-- 5. DESEO: #beneficios -->
+<section class="px-4 py-14" id="beneficios">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+<div class="md:col-span-5 order-2 md:order-1">
+<div class="rounded-xl overflow-hidden shadow-md bg-surface-container-low aspect-[9/16] max-h-[500px] w-full">
+<img alt="Instalaciones de Clínica El Pinar Cirugía Plástica" class="w-full h-full object-cover" src="img/add02eae74ac.jpg"/>
+</div>
+</div>
+<div class="md:col-span-7 order-1 md:order-2 flex flex-col gap-6">
+<div class="flex flex-col gap-2">
+<span class="font-label-md text-label-md text-primary">Por qué elegirnos</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+              Confianza, calidez y criterio médico
+            </h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex items-start gap-3 p-4 bg-surface-container-lowest rounded-xl shadow-sm">
+<span class="material-symbols-outlined text-primary mt-0.5" data-icon="eco">eco</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Enfoque natural</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Resultados armónicos que respetan tu esencia.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 p-4 bg-surface-container-lowest rounded-xl shadow-sm">
+<span class="material-symbols-outlined text-primary mt-0.5" data-icon="shield_with_heart">shield_with_heart</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Seguridad clínica</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Protocolos rigurosos en cada etapa médica.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 p-4 bg-surface-container-lowest rounded-xl shadow-sm">
+<span class="material-symbols-outlined text-primary mt-0.5" data-icon="handshake">handshake</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Trato humano directo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Comunicación honesta y cercana con tu cirujano.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 p-4 bg-surface-container-lowest rounded-xl shadow-sm">
+<span class="material-symbols-outlined text-primary mt-0.5" data-icon="monitoring">monitoring</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Seguimiento cercano</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Acompañamiento constante en tu postoperatorio.</p>
+</div>
+</div>
+</div>
+<!-- Franja de métricas claras -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3 bg-primary/5 border border-primary/15 p-4 rounded-xl">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-primary">Atención</span>
+<span class="font-label-lg text-label-lg text-on-surface">Personalizada 1 a 1</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-primary">Horario</span>
+<span class="font-label-lg text-label-lg text-on-surface">Lun - Sáb: 8:00 AM - 6:00 PM</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-primary">Ubicación</span>
+<span class="font-label-lg text-label-lg text-on-surface">Colombia</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. DESEO/CONFIANZA: #opiniones -->
+<section class="px-4 py-12 bg-surface-container-low rounded-xl mx-4 md:mx-0" id="opiniones">
+<div class="flex flex-col gap-2 mb-8 text-center">
+<span class="font-label-md text-label-md text-primary">Testimonios</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Experiencias de nuestros pacientes
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">
+          Ejemplo: aquí van sus reseñas reales de Google
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col gap-3">
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            "Desde la primera consulta sentí mucha tranquilidad. Me explicaron todo con paciencia y el resultado superó mis expectativas por lo natural."
+          </p>
+<span class="font-label-md text-label-md text-on-surface pt-1">Camila R.</span>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col gap-3">
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            "Excelente atención humana y seguimiento en todo el postoperatorio. Siempre estuvieron pendientes de mi recuperación."
+          </p>
+<span class="font-label-md text-label-md text-on-surface pt-1">Laura M.</span>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col gap-3">
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            "Un equipo médico muy profesional y honesto. Me sentí escuchada y segura en cada paso del proceso."
+          </p>
+<span class="font-label-md text-label-md text-on-surface pt-1">Valentina G.</span>
+</div>
+</div>
+</section>
+<!-- 7. CONFIANZA: #preguntas -->
+<section class="px-4 py-14" id="preguntas">
+<div class="max-w-3xl mx-auto">
+<div class="flex flex-col gap-2 mb-8 text-center">
+<span class="font-label-md text-label-md text-primary">Preguntas frecuentes</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Resolvemos tus inquietudes
+          </h2>
+</div>
+<div class="flex flex-col gap-3" id="faq-accordion">
+<!-- FAQ 1 -->
+<div class="accordion-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<button aria-expanded="false" class="accordion-trigger w-full flex justify-between items-center p-5 text-left gap-4" type="button">
+<span class="font-label-lg text-label-lg text-on-surface">¿Cómo se define el precio y qué incluye la valoración?</span>
+<span class="material-symbols-outlined text-primary accordion-icon transition-transform duration-300" data-icon="expand_more">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="accordion-inner px-5 pb-5 font-body-sm text-body-sm text-on-surface-variant">
+                El valor se define de manera personalizada tras evaluar tu anatomía y objetivos en la consulta de valoración. Allí te entregamos un presupuesto claro con todo lo incluido: honorarios médicos, clínica, controles y seguimiento.
+              </div>
+</div>
+</div>
+<!-- FAQ 2 -->
+<div class="accordion-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<button aria-expanded="false" class="accordion-trigger w-full flex justify-between items-center p-5 text-left gap-4" type="button">
+<span class="font-label-lg text-label-lg text-on-surface">¿Cuánto dura el procedimiento y la recuperación?</span>
+<span class="material-symbols-outlined text-primary accordion-icon transition-transform duration-300" data-icon="expand_more">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="accordion-inner px-5 pb-5 font-body-sm text-body-sm text-on-surface-variant">
+                Depende del procedimiento elegido. En tu valoración te explicamos el tiempo exacto en quirófano, los días recomendados de incapacidad y el cronograma de controles postoperatorios.
+              </div>
+</div>
+</div>
+<!-- FAQ 3 -->
+<div class="accordion-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<button aria-expanded="false" class="accordion-trigger w-full flex justify-between items-center p-5 text-left gap-4" type="button">
+<span class="font-label-lg text-label-lg text-on-surface">¿Dónde están ubicados y atienden pacientes de otras ciudades?</span>
+<span class="material-symbols-outlined text-primary accordion-icon transition-transform duration-300" data-icon="expand_more">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="accordion-inner px-5 pb-5 font-body-sm text-body-sm text-on-surface-variant">
+                Atendemos en Colombia y recibimos con frecuencia pacientes de otras ciudades y del exterior, coordinando su valoración inicial y agenda quirúrgica con anticipación.
+              </div>
+</div>
+</div>
+<!-- FAQ 4 -->
+<div class="accordion-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<button aria-expanded="false" class="accordion-trigger w-full flex justify-between items-center p-5 text-left gap-4" type="button">
+<span class="font-label-lg text-label-lg text-on-surface">¿Qué formas de pago aceptan?</span>
+<span class="material-symbols-outlined text-primary accordion-icon transition-transform duration-300" data-icon="expand_more">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="accordion-inner px-5 pb-5 font-body-sm text-body-sm text-on-surface-variant">
+                Aceptamos transferencias bancarias, tarjetas débito y crédito, y te orientamos sobre opciones de programación para tu comodidad.
+              </div>
+</div>
+</div>
+</div>
+<!-- Bloque destacado -->
+<div class="mt-8 bg-primary/10 border border-primary/20 rounded-xl p-6 text-center flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="event_available">event_available</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración sin compromiso</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+            Da el primer paso con total tranquilidad. Agenda tu espacio para recibir orientación médica honesta y resolver todas tus dudas.
+          </p>
+</div>
+</div>
+</section>
+<!-- 8. ACCIÓN: #contacto -->
+<section class="px-4 py-12 bg-surface-container-low rounded-xl mx-4 md:mx-0 mb-8" id="contacto">
+<div class="max-w-xl mx-auto">
+<div class="flex flex-col gap-2 mb-6 text-center">
+<span class="font-label-md text-label-md text-primary">Agenda tu cita</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Solicita tu valoración
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Déjanos tus datos y te contactaremos por WhatsApp para coordinar tu horario.
+          </p>
+</div>
+<form class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col gap-4" id="contact-form">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface" for="nombre">Nombre</label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none" id="nombre" name="nombre" placeholder="Tu nombre completo" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface" for="whatsapp">WhatsApp</label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none" id="whatsapp" name="whatsapp" placeholder="Ej: 318 507 7449" required="" type="tel"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface" for="interes">¿Qué te interesa?</label>
+<select class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none" id="interes" name="interes" required="">
+<option disabled="" selected="" value="">Selecciona un procedimiento</option>
+<option value="Contorno Corporal / Lipoescultura">Contorno Corporal / Lipoescultura</option>
+<option value="Cirugía Mamaria">Cirugía Mamaria</option>
+<option value="Cirugía Facial">Cirugía Facial</option>
+<option value="Valoración Integral">Valoración Integral</option>
+</select>
+</div>
+<button class="w-full bg-primary text-on-primary font-label-lg text-label-lg py-4 rounded-xl shadow-sm hover:bg-primary-container active:scale-95 transition-all duration-200 mt-2" type="submit">
+            Quiero mi valoración
+          </button>
+<div class="hidden text-center p-3 rounded-lg bg-primary/10 text-primary font-label-md text-label-md" id="form-feedback">
+            ¡Gracias! Redirigiendo a WhatsApp para confirmar tu valoración...
+          </div>
+<div class="relative flex py-2 items-center">
+<div class="flex-grow border-t border-outline-variant/50"></div>
+<span class="flex-shrink mx-3 font-label-sm text-label-sm text-on-surface-variant">o escríbenos directo</span>
+<div class="flex-grow border-t border-outline-variant/50"></div>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 bg-surface-container-lowest text-primary border border-primary/40 font-label-lg text-label-lg py-3.5 rounded-xl hover:bg-surface-container-low active:scale-95 transition-all duration-200" href="https://wa.me/573185077449" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-xl" data-icon="chat">chat</span>
+<span>Hablar por WhatsApp ahora</span>
+</a>
+<p class="font-label-sm text-label-sm text-on-surface-variant text-center pt-2 leading-relaxed">
+            Al enviar tus datos autorizas el tratamiento de tu información personal conforme a la Ley 1581 de 2012 en Colombia, únicamente para gestionar tu solicitud de valoración médica.
+          </p>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface w-full px-4 py-8 pb-24 md:pb-10 flex flex-col items-center text-center gap-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary dark:text-inverse-primary" data-icon="spa">spa</span>
+<span class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface">Clínica El Pinar Cirugía Plástica</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+      Colombia · Lun - Sáb: 8:00 AM - 6:00 PM
+    </p>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-label-md text-label-md text-primary dark:text-inverse-primary font-semibold hover:text-primary" href="#inicio">Inicio</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary" href="#servicios">Servicios</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary" href="#opiniones">Opiniones</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary" href="#contacto">Reservar</a>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Fixed Native-App Style) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 md:hidden flex justify-around items-center px-2 py-2 bg-surface-container-lowest dark:bg-inverse-surface rounded-t-xl shadow-lg dark:shadow-none">
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary text-on-primary-container dark:text-on-primary rounded-full px-3 py-1.5 active:scale-95 transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined text-xl" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-3 py-1.5 hover:bg-surface-container-low hover:text-primary active:scale-95 transition-all duration-200" href="#servicios">
+<span class="material-symbols-outlined text-xl" data-icon="medical_services">medical_services</span>
+<span class="font-label-sm text-label-sm">Servicios</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-3 py-1.5 hover:bg-surface-container-low hover:text-primary active:scale-95 transition-all duration-200" href="#opiniones">
+<span class="material-symbols-outlined text-xl" data-icon="reviews">reviews</span>
+<span class="font-label-sm text-label-sm">Opiniones</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-full px-3.5 py-1.5 shadow-sm active:scale-95 transition-all duration-200" href="https://wa.me/573185077449" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-xl" data-icon="chat">chat</span>
+<span class="font-label-sm text-label-sm">WhatsApp</span>
+</a>
+</nav>
+<script>
+    // FAQ Accordion
+    document.querySelectorAll('.accordion-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const item = trigger.closest('.accordion-item');
+        const isActive = item.classList.contains('active');
+        document.querySelectorAll('.accordion-item').forEach(el => {
+          el.classList.remove('active');
+          el.querySelector('.accordion-trigger').setAttribute('aria-expanded', 'false');
+        });
+        if (!isActive) {
+          item.classList.add('active');
+          trigger.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // Form to WhatsApp
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const whatsapp = document.getElementById('whatsapp').value.trim();
+      const interes = document.getElementById('interes').value;
+      const feedback = document.getElementById('form-feedback');
+
+      feedback.classList.remove('hidden');
+      const mensaje = encodeURIComponent(`Hola Clínica El Pinar, soy ${nombre} (WhatsApp: ${whatsapp}). Me interesa agendar una valoración para: ${interes}.`);
+      setTimeout(() => {
+        window.open(`https://wa.me/573185077449?text=${mensaje}`, '_blank', 'noopener,noreferrer');
+      }, 600);
+    });
+  </script>
+</body></html>

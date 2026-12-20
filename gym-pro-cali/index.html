@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gym Pro Cali — Entrenamiento Personalizado en Cali, Colombia</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "background": "#121315",
+            "on-tertiary-container": "#734b80",
+            "tertiary-fixed": "#fad7ff",
+            "tertiary-container": "#f3c1ff",
+            "primary": "#ccff80",
+            "on-primary-container": "#416400",
+            "surface-container": "#1f2022",
+            "secondary-fixed": "#e2e2e8",
+            "surface-variant": "#343537",
+            "on-tertiary-fixed-variant": "#5e376b",
+            "on-secondary": "#2f3035",
+            "error": "#ffb4ab",
+            "error-container": "#93000a",
+            "inverse-primary": "#446900",
+            "on-surface": "#e3e2e4",
+            "on-surface-variant": "#c2cab0",
+            "tertiary-fixed-dim": "#e7b6f3",
+            "surface-container-high": "#292a2c",
+            "on-primary": "#213600",
+            "on-error-container": "#ffdad6",
+            "outline-variant": "#424936",
+            "on-tertiary-fixed": "#2f093d",
+            "secondary-container": "#47494e",
+            "surface-container-highest": "#343537",
+            "on-secondary-fixed": "#1a1c20",
+            "on-primary-fixed-variant": "#334f00",
+            "tertiary": "#fee7ff",
+            "on-primary-fixed": "#121f00",
+            "primary-fixed-dim": "#98da27",
+            "surface-container-low": "#1b1c1e",
+            "primary-fixed": "#b2f746",
+            "on-secondary-fixed-variant": "#45474b",
+            "surface-dim": "#121315",
+            "on-secondary-container": "#b7b8bd",
+            "surface-container-lowest": "#0d0e10",
+            "surface-tint": "#98da27",
+            "inverse-surface": "#e3e2e4",
+            "on-tertiary": "#462153",
+            "surface-bright": "#38393b",
+            "on-error": "#690005",
+            "secondary": "#c6c6cc",
+            "outline": "#8c947c",
+            "primary-container": "#a3e635",
+            "surface": "#121315",
+            "secondary-fixed-dim": "#c6c6cc",
+            "inverse-on-surface": "#303033",
+            "on-background": "#e3e2e4"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "margin": "1.25rem",
+            "space-lg": "1.5rem",
+            "space-xs": "0.25rem",
+            "space-xl": "2.5rem",
+            "gutter": "1rem"
+          },
+          "fontFamily": {
+            "label-lg": ["Inter"],
+            "label-sm": ["Inter"],
+            "label-md": ["Inter"],
+            "body-sm": ["Inter"],
+            "headline-lg": ["Archivo Black"],
+            "headline-lg-mobile": ["Archivo Black"],
+            "body-lg": ["Inter"],
+            "body-md": ["Inter"],
+            "headline-xl": ["Archivo Black"],
+            "headline-sm": ["Inter"],
+            "headline-xl-mobile": ["Archivo Black"],
+            "headline-md": ["Archivo Black"]
+          },
+          "fontSize": {
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-lg": ["40px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-xl": ["56px", { "lineHeight": "60px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "700" }],
+            "headline-xl-mobile": ["36px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "headline-md": ["28px", { "lineHeight": "34px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    html { scroll-behavior: smooth; }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .lime-glow {
+      box-shadow: 0 8px 24px rgba(163, 230, 53, 0.22);
+    }
+    details summary::-webkit-details-marker {
+      display: none;
+    }
+    details[open] summary .faq-chevron {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 w-full bg-surface-container/95 backdrop-blur-md">
+<div class="flex justify-between items-center w-full max-w-[1200px] mx-auto px-margin py-3.5">
+<a class="flex items-center gap-2.5 active:scale-95 transition-all duration-150" href="#inicio">
+<span class="material-symbols-outlined text-primary text-[26px]" data-icon="fitness_center">fitness_center</span>
+<span class="text-headline-sm font-headline-sm font-bold text-on-surface tracking-tight">Gym Pro Cali</span>
+</a>
+<!-- Desktop Navigation -->
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-primary font-bold text-label-lg font-label-lg active:scale-95 transition-all duration-150" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant hover:text-primary text-label-lg font-label-lg active:scale-95 transition-all duration-150" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant hover:text-primary text-label-lg font-label-lg active:scale-95 transition-all duration-150" href="#opiniones">Opiniones</a>
+<a class="text-on-surface-variant hover:text-primary text-label-lg font-label-lg active:scale-95 transition-all duration-150" href="#contacto">Contacto</a>
+</nav>
+<a class="inline-flex items-center justify-center bg-primary-container text-on-primary font-label-lg text-label-lg px-4 py-2 rounded-lg hover:bg-primary active:scale-95 transition-all duration-150 lime-glow" href="#contacto">
+        Reservar
+      </a>
+</div>
+</header>
+<main class="w-full max-w-[1200px] mx-auto">
+<!-- 1. ATENCIÓN -->
+<section class="px-margin pt-6 pb-space-xl md:py-12" id="inicio">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-lg items-center">
+<div class="md:col-span-7 flex flex-col items-start gap-space-md">
+<span class="inline-flex items-center gap-2 bg-surface-container-high border border-outline-variant/40 text-primary font-label-sm text-label-sm px-3 py-1.5 rounded-full">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+            Entrenamiento Personalizado • Cali, Colombia
+          </span>
+<h1 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-on-surface tracking-tight">
+            TRANSFORMA TU CUERPO CON ENTRENAMIENTO REAL Y RESULTADOS VISIBLES
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+            Planes de fuerza, recomposición corporal y acompañamiento técnico en Gym Pro Cali para que entrenes con método y constancia.
+          </p>
+<div class="flex flex-col sm:flex-row w-full sm:w-auto gap-3 pt-2">
+<a class="inline-flex items-center justify-center gap-2 bg-primary-container text-on-primary font-label-lg text-label-lg min-h-[52px] px-6 rounded-lg hover:bg-primary active:scale-95 transition-all duration-150 lime-glow w-full sm:w-auto" href="https://wa.me/573041158662" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]" data-icon="chat">chat</span>
+              Agendar por WhatsApp
+            </a>
+<a class="inline-flex items-center justify-center gap-2 bg-surface-container-high border border-outline-variant/50 text-on-surface font-label-lg text-label-lg min-h-[52px] px-6 rounded-lg hover:bg-surface-variant active:scale-95 transition-all duration-150 w-full sm:w-auto" href="#servicios">
+              Ver servicios
+            </a>
+</div>
+</div>
+<div class="md:col-span-5">
+<div class="relative rounded-xl overflow-hidden border border-outline-variant/30 bg-surface-container aspect-[9/14] max-h-[520px] w-full">
+<img alt="Entrenamiento personalizado en Gym Pro Cali" class="w-full h-full object-cover" src="img/d603f0f876cf.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. PROBLEMA -->
+<section class="px-margin py-space-xl" id="problema">
+<div class="bg-surface-container-low border border-outline-variant/30 rounded-xl p-space-lg md:p-space-xl">
+<div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-space-md">
+<span class="material-symbols-outlined text-primary text-[32px]" data-icon="bolt">bolt</span>
+<p class="font-body-lg text-body-lg md:text-[20px] md:leading-[30px] text-on-surface">
+            ¿Cansado de pagar mensualidades sin ver cambios reales? Entrenar sin un plan claro ni corrección técnica solo genera estancamiento, fatiga y frustración. En <span class="text-primary font-semibold">Gym Pro Cali</span> te damos estructura, técnica y acompañamiento real desde el primer día.
+          </p>
+</div>
+</div>
+</section>
+<!-- 3. SERVICIOS -->
+<section class="px-margin py-space-xl" id="servicios">
+<div class="flex flex-col gap-space-sm mb-space-lg">
+<span class="font-label-md text-label-md text-primary">Nuestros programas</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Programas diseñados para tu objetivo
+        </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-lg items-stretch">
+<div class="md:col-span-5 rounded-xl overflow-hidden border border-outline-variant/30 bg-surface-container min-h-[320px] md:min-h-full">
+<img alt="Programas de entrenamiento en Gym Pro Cali" class="w-full h-full object-cover" src="img/950dafc10a99.jpg"/>
+</div>
+<div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter">
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl p-space-lg flex flex-col gap-3 hover:border-primary/50 transition-colors">
+<div class="w-11 h-11 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="fitness_center">fitness_center</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Entrenamiento Funcional y Fuerza</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Gana masa muscular, potencia y resistencia con técnica segura.</p>
+</div>
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl p-space-lg flex flex-col gap-3 hover:border-primary/50 transition-colors">
+<div class="w-11 h-11 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="local_fire_department">local_fire_department</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Recomposición Corporal</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Reduce porcentaje de grasa mientras tonificas sin dietas extremas.</p>
+</div>
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl p-space-lg flex flex-col gap-3 hover:border-primary/50 transition-colors">
+<div class="w-11 h-11 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Acompañamiento Personalizado 1 a 1</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Corrección postural, progresión de cargas y seguimiento continuo.</p>
+</div>
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl p-space-lg flex flex-col gap-3 hover:border-primary/50 transition-colors">
+<div class="w-11 h-11 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="schedule">schedule</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Rutinas Híbridas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Planes adaptados a tu horario para entrenar en sede o complementar en casa.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. PROCESO -->
+<section class="px-margin py-space-xl" id="proceso">
+<div class="flex flex-col gap-space-sm mb-space-lg">
+<span class="font-label-md text-label-md text-primary">Paso a paso</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          ¿Cómo funciona tu proceso?
+        </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl p-space-lg flex flex-col gap-3">
+<span class="font-headline-md text-headline-md text-primary">01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración inicial</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Evaluamos tu condición física actual, movilidad y objetivos reales sin compromisos.</p>
+</div>
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl p-space-lg flex flex-col gap-3">
+<span class="font-headline-md text-headline-md text-primary">02</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Plan a tu medida</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Diseñamos tu rutina semanal y progresión de cargas según tu nivel y disponibilidad.</p>
+</div>
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl p-space-lg flex flex-col gap-3">
+<span class="font-headline-md text-headline-md text-primary">03</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Resultado sostenible</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Entrenas con seguimiento técnico constante para lograr cambios medibles y duraderos.</p>
+</div>
+</div>
+</section>
+<!-- 5. BENEFICIOS -->
+<section class="px-margin py-space-xl" id="beneficios">
+<div class="flex flex-col gap-space-sm mb-space-lg">
+<span class="font-label-md text-label-md text-primary">Diferenciales</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Por qué elegir Gym Pro Cali
+        </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-lg items-center">
+<div class="md:col-span-5 rounded-xl overflow-hidden border border-outline-variant/30 bg-surface-container aspect-[9/14] max-h-[440px] w-full">
+<img alt="Instalaciones de Gym Pro Cali" class="w-full h-full object-cover" src="img/827ebcf17df3.jpg"/>
+</div>
+<div class="md:col-span-7 flex flex-col gap-space-md">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter">
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl p-space-md flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[26px]" data-icon="groups">groups</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface">Atención 1 a 1 y grupos reducidos</span>
+</div>
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl p-space-md flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[26px]" data-icon="exercise">exercise</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface">Equipamiento de alto rendimiento</span>
+</div>
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl p-space-md flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[26px]" data-icon="verified">verified</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface">Corrección técnica en cada serie</span>
+</div>
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl p-space-md flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[26px]" data-icon="chat">chat</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface">Seguimiento cercano por WhatsApp</span>
+</div>
+</div>
+<!-- Franja de métricas operativas reales -->
+<div class="bg-surface-container-high border border-primary/30 rounded-xl p-space-md grid grid-cols-1 sm:grid-cols-3 gap-3 text-center sm:text-left">
+<div>
+<span class="block font-label-sm text-label-sm text-primary">Atención</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface">Personalizada</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm text-primary">Horario</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface">Lun - Sáb 5:00 AM - 9:00 PM</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm text-primary">Ubicación</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface">Cali, Colombia</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. OPINIONES -->
+<section class="px-margin py-space-xl" id="opiniones">
+<div class="flex flex-col gap-space-xs mb-space-lg">
+<span class="font-label-md text-label-md text-primary">Testimonios</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Lo que dicen quienes entrenan aquí
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ejemplo: aquí van sus reseñas reales de Google</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl p-space-lg flex flex-col justify-between gap-4">
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-0.5 text-primary">
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+              "Llegué sin saber cómo organizar mis rutinas y en pocas semanas mejoré mi técnica y fuerza sin dolores de espalda."
+            </p>
+</div>
+<span class="font-label-lg text-label-lg text-primary">Andrés F. (Cali)</span>
+</div>
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl p-space-lg flex flex-col justify-between gap-4">
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-0.5 text-primary">
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+              "El ambiente es súper enfocado, las máquinas están impecables y siempre hay un entrenador pendiente de cada movimiento."
+            </p>
+</div>
+<span class="font-label-lg text-label-lg text-primary">Camila R. (Cali)</span>
+</div>
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl p-space-lg flex flex-col justify-between gap-4">
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-0.5 text-primary">
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+              "Me ayudaron a ser constante. La valoración inicial fue muy clara y el seguimiento por WhatsApp marca la diferencia."
+            </p>
+</div>
+<span class="font-label-lg text-label-lg text-primary">Sebastián M. (Cali)</span>
+</div>
+</div>
+</section>
+<!-- 7. PREGUNTAS FRECUENTES -->
+<section class="px-margin py-space-xl" id="preguntas">
+<div class="flex flex-col gap-space-sm mb-space-lg">
+<span class="font-label-md text-label-md text-primary">Resolvemos tus dudas</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Preguntas frecuentes
+        </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-lg items-start">
+<div class="md:col-span-7 flex flex-col gap-3">
+<details class="bg-surface-container border border-outline-variant/30 rounded-xl p-space-md group">
+<summary class="flex justify-between items-center cursor-pointer list-none font-body-md text-body-md font-semibold text-on-surface">
+<span>1. ¿Cómo funciona la valoración inicial y qué incluye?</span>
+<span class="material-symbols-outlined text-primary faq-chevron transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="mt-3 font-body-sm text-body-sm text-on-surface-variant">
+              Evaluamos tu movilidad, nivel actual de fuerza y objetivos personales para recomendarte el programa ideal antes de iniciar.
+            </p>
+</details>
+<details class="bg-surface-container border border-outline-variant/30 rounded-xl p-space-md group">
+<summary class="flex justify-between items-center cursor-pointer list-none font-body-md text-body-md font-semibold text-on-surface">
+<span>2. ¿Cuánto duran las sesiones de entrenamiento?</span>
+<span class="material-symbols-outlined text-primary faq-chevron transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="mt-3 font-body-sm text-body-sm text-on-surface-variant">
+              Las sesiones tienen una duración aproximada de 50 a 60 minutos, incluyendo calentamiento, bloque principal y vuelta a la calma.
+            </p>
+</details>
+<details class="bg-surface-container border border-outline-variant/30 rounded-xl p-space-md group">
+<summary class="flex justify-between items-center cursor-pointer list-none font-body-md text-body-md font-semibold text-on-surface">
+<span>3. ¿Dónde están ubicados en Cali y cuál es el horario?</span>
+<span class="material-symbols-outlined text-primary faq-chevron transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="mt-3 font-body-sm text-body-sm text-on-surface-variant">
+              Estamos en Cali, Colombia. Atendemos de lunes a sábado de 5:00 AM a 9:00 PM con agenda previa.
+            </p>
+</details>
+<details class="bg-surface-container border border-outline-variant/30 rounded-xl p-space-md group">
+<summary class="flex justify-between items-center cursor-pointer list-none font-body-md text-body-md font-semibold text-on-surface">
+<span>4. ¿Qué formas de pago aceptan?</span>
+<span class="material-symbols-outlined text-primary faq-chevron transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="mt-3 font-body-sm text-body-sm text-on-surface-variant">
+              Aceptamos transferencias bancarias, Nequi, Daviplata, tarjetas débito/crédito y efectivo directamente en sede.
+            </p>
+</details>
+</div>
+<div class="md:col-span-5 bg-surface-container-high border border-primary/40 rounded-xl p-space-lg flex flex-col gap-4">
+<span class="inline-flex items-center gap-1.5 text-primary font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]" data-icon="verified">verified</span>
+            Valoración sin compromiso
+          </span>
+<p class="font-body-md text-body-md text-on-surface">
+            Agenda tu espacio para conocer la sede, evaluar tus objetivos y recibir orientación clara antes de tomar cualquier decisión.
+          </p>
+<a class="inline-flex items-center justify-center bg-primary-container text-on-primary font-label-lg text-label-lg min-h-[48px] px-5 rounded-lg hover:bg-primary active:scale-95 transition-all duration-150" href="#contacto">
+            Solicitar valoración
+          </a>
+</div>
+</div>
+</section>
+<!-- 8. CONTACTO (ACCIÓN) -->
+<section class="px-margin py-space-xl" id="contacto">
+<div class="bg-surface-container border border-outline-variant/40 rounded-xl p-space-lg md:p-space-xl max-w-2xl mx-auto">
+<div class="flex flex-col gap-2 mb-space-lg text-center">
+<span class="font-label-md text-label-md text-primary">Empieza hoy</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Da el primer paso hoy
+          </h2>
+</div>
+<form class="flex flex-col gap-space-md" id="lead-form">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="nombre">Nombre</label>
+<input class="w-full bg-surface-container-high border border-outline-variant/50 rounded-lg px-4 py-3 text-on-surface placeholder-on-surface-variant/60 focus:border-primary focus:ring-0" id="nombre" name="nombre" placeholder="Tu nombre completo" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="whatsapp">WhatsApp</label>
+<input class="w-full bg-surface-container-high border border-outline-variant/50 rounded-lg px-4 py-3 text-on-surface placeholder-on-surface-variant/60 focus:border-primary focus:ring-0" id="whatsapp" name="whatsapp" placeholder="Ej: 304 115 8662" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="interes">¿Qué te interesa?</label>
+<select class="w-full bg-surface-container-high border border-outline-variant/50 rounded-lg px-4 py-3 text-on-surface focus:border-primary focus:ring-0" id="interes" name="interes">
+<option value="Entrenamiento Funcional">Entrenamiento Funcional</option>
+<option value="Recomposición Corporal">Recomposición Corporal</option>
+<option value="Acompañamiento 1 a 1">Acompañamiento 1 a 1</option>
+<option value="Valoración General">Valoración General</option>
+</select>
+</div>
+<button class="w-full bg-primary-container text-on-primary font-label-lg text-label-lg min-h-[52px] rounded-lg hover:bg-primary active:scale-95 transition-all duration-150 lime-glow mt-2" type="submit">
+            Quiero mi valoración
+          </button>
+<a class="w-full inline-flex items-center justify-center gap-2 bg-surface-container-high border border-outline-variant/50 text-on-surface font-label-lg text-label-lg min-h-[52px] rounded-lg hover:bg-surface-variant active:scale-95 transition-all duration-150" href="https://wa.me/573041158662" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="chat">chat</span>
+            Hablar por WhatsApp ahora
+          </a>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center pt-1">
+            Tus datos están protegidos y se usan únicamente para coordinar tu valoración en Gym Pro Cali.
+          </p>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low w-full px-margin py-space-xl">
+<div class="max-w-[1200px] mx-auto flex flex-col items-center text-center gap-space-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[24px]" data-icon="fitness_center">fitness_center</span>
+<span class="text-headline-sm font-headline-sm font-bold text-on-surface">Gym Pro Cali</span>
+</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-on-surface-variant hover:text-primary font-label-md text-label-md" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant hover:text-primary font-label-md text-label-md" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant hover:text-primary font-label-md text-label-md" href="#opiniones">Opiniones</a>
+<a class="text-on-surface-variant hover:text-primary font-label-md text-label-md" href="#contacto">Reservar</a>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Gym Pro Cali • Cali, Colombia • Lun - Sáb: 5:00 AM - 9:00 PM
+      </p>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Fixed Native-style Menu) -->
+<nav class="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-surface-container flex justify-around items-center px-2 py-2">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl px-3 py-1.5 active:scale-95 transition-all duration-150" href="#inicio">
+<span class="material-symbols-outlined text-[22px]" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-on-surface px-3 py-1.5 active:scale-95 transition-all duration-150" href="#servicios">
+<span class="material-symbols-outlined text-[22px]" data-icon="fitness_center">fitness_center</span>
+<span class="font-label-sm text-label-sm">Servicios</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-on-surface px-3 py-1.5 active:scale-95 transition-all duration-150" href="#opiniones">
+<span class="material-symbols-outlined text-[22px]" data-icon="star">star</span>
+<span class="font-label-sm text-label-sm">Opiniones</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary rounded-xl px-3.5 py-1.5 active:scale-95 transition-all duration-150 lime-glow" href="https://wa.me/573041158662" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[22px]" data-icon="chat">chat</span>
+<span class="font-label-sm text-label-sm font-bold">WhatsApp</span>
+</a>
+</nav>
+<script>
+    document.getElementById('lead-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const whatsapp = document.getElementById('whatsapp').value.trim();
+      const interes = document.getElementById('interes').value;
+      const mensaje = encodeURIComponent(`Hola Gym Pro Cali, soy ${nombre}. Mi WhatsApp es ${whatsapp} y me interesa: ${interes}. Quiero agendar mi valoración.`);
+      window.open(`https://wa.me/573041158662?text=${mensaje}`, '_blank');
+    });
+  </script>
+</body></html>
