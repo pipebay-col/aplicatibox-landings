@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Parlemos Café &amp; Restaurante | Gastronomía de Autor &amp; Café de Especialidad</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-surface": "#e7e2dd",
+            "error-container": "#93000a",
+            "on-tertiary-fixed-variant": "#574500",
+            "on-surface": "#e7e2dd",
+            "surface-container-low": "#1d1b19",
+            "secondary-container": "#61400d",
+            "on-primary-fixed-variant": "#5a4312",
+            "on-primary": "#412d00",
+            "on-error-container": "#ffdad6",
+            "secondary-fixed": "#ffddb4",
+            "inverse-primary": "#745a27",
+            "background": "#141311",
+            "on-primary-container": "#543d0c",
+            "primary-fixed": "#ffdea4",
+            "surface-container-lowest": "#0f0e0c",
+            "on-secondary": "#452b00",
+            "on-tertiary-container": "#513f00",
+            "primary": "#e6c487",
+            "on-error": "#690005",
+            "on-tertiary-fixed": "#241a00",
+            "on-secondary-fixed-variant": "#61400d",
+            "surface-container": "#211f1d",
+            "primary-container": "#c9a96e",
+            "outline": "#998f81",
+            "on-primary-fixed": "#261900",
+            "surface-variant": "#363432",
+            "tertiary-container": "#ceaa32",
+            "surface": "#141311",
+            "surface-container-high": "#2b2a27",
+            "surface-bright": "#3b3936",
+            "secondary": "#eebe80",
+            "on-background": "#e7e2dd",
+            "inverse-on-surface": "#32302e",
+            "surface-container-highest": "#363432",
+            "error": "#ffb4ab",
+            "outline-variant": "#4d463a",
+            "surface-tint": "#e4c285",
+            "on-secondary-container": "#dbad71",
+            "on-surface-variant": "#d0c5b5",
+            "tertiary-fixed": "#ffe088",
+            "primary-fixed-dim": "#e4c285",
+            "tertiary": "#ecc54c",
+            "surface-dim": "#141311",
+            "on-secondary-fixed": "#291800",
+            "tertiary-fixed-dim": "#e9c349",
+            "on-tertiary": "#3c2f00",
+            "secondary-fixed-dim": "#eebe80"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "margin": "2rem",
+            "space-lg": "1.5rem",
+            "space-sm": "0.5rem",
+            "gutter": "1.5rem",
+            "space-xl": "2.5rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "display-lg": ["Cormorant Garamond"],
+            "label-sm": ["Manrope"],
+            "headline-md": ["Cormorant Garamond"],
+            "headline-lg": ["Cormorant Garamond"],
+            "title-md": ["Manrope"],
+            "headline-lg-mobile": ["Cormorant Garamond"],
+            "display-lg-mobile": ["Cormorant Garamond"],
+            "headline-sm": ["Cormorant Garamond"],
+            "title-lg": ["Manrope"],
+            "body-lg": ["Manrope"],
+            "body-md": ["Manrope"],
+            "label-lg": ["Manrope"],
+            "body-sm": ["Manrope"]
+          },
+          "fontSize": {
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500" }],
+            "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "34px", "fontWeight": "500" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "42px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+            "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    details > summary {
+      list-style: none;
+    }
+    details > summary::-webkit-details-marker {
+      display: none;
+    }
+    details[open] summary .faq-chevron {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased pb-24 selection:bg-primary-container selection:text-on-primary-container">
+<header class="sticky top-0 z-40 bg-surface dark:bg-surface w-full">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-5xl mx-auto">
+<a class="flex items-center gap-2.5 group" href="#inicio">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="local_cafe">local_cafe</span>
+<span class="font-headline-sm text-headline-sm text-primary dark:text-primary font-bold tracking-tight">Parlemos Café &amp; Restaurante</span>
+</a>
+<a class="px-4 py-2 rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg active:scale-95 transition-all duration-200" href="#contacto">
+        Reservar
+      </a>
+</div>
+</header>
+<main class="max-w-3xl mx-auto">
+<!-- 1. ATENCIÓN -->
+<section class="px-6 pt-6 pb-space-xl" id="inicio">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-surface-container-low border border-outline-variant/40 mb-5">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm text-primary">Gastronomía de Autor &amp; Café de Especialidad • Colombia</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-on-surface mb-4">
+        Vive una experiencia gastronómica y de café inolvidable
+      </h1>
+<p class="font-body-md text-body-md text-on-surface-variant mb-7">
+        Cocina colombiana de autor, café de origen y atención cálida para tus cenas especiales, almuerzos ejecutivos o encuentros privados.
+      </p>
+<div class="flex flex-col gap-3 mb-8">
+<a class="w-full py-4 px-6 rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg flex items-center justify-center gap-2.5 shadow-sm active:scale-95 transition-all duration-200" href="https://wa.me/573052748328" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-xl" data-icon="chat">chat</span>
+<span>Agendar por WhatsApp</span>
+</a>
+<a class="w-full py-3.5 px-6 rounded-lg bg-transparent border border-primary-container/60 text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-2 hover:bg-surface-container-low active:scale-95 transition-all duration-200" href="#servicios">
+<span>Ver servicios</span>
+<span class="material-symbols-outlined text-lg" data-icon="arrow_downward">arrow_downward</span>
+</a>
+</div>
+<div class="relative rounded-xl overflow-hidden border border-outline-variant/30 bg-surface-container-low aspect-[9/14]">
+<img alt="Plato gourmet colombiano de alta cocina y café de especialidad en Parlemos Café &amp; Restaurante" class="w-full h-full object-cover" src="img/7e03314403a6.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent pointer-events-none"></div>
+</div>
+</section>
+<!-- 2. PROBLEMA / INTERÉS -->
+<section class="px-6 py-space-xl bg-surface-container-low border-y border-outline-variant/20" id="problema">
+<div class="max-w-xl mx-auto">
+<span class="font-label-sm text-label-sm text-primary block mb-2">Tu momento merece calma</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-4">
+          ¿Cansado de lugares ruidosos y servicio apresurado?
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Sabemos lo difícil que es encontrar un lugar con verdadera calidez, café de especialidad y platos memorables sin caer en sitios impersonales donde te apuran la mesa. En <strong class="text-on-surface font-medium">Parlemos Café &amp; Restaurante</strong> cuidamos cada detalle para que tú solo disfrutes la compañía.
+        </p>
+</div>
+</section>
+<!-- 3. SERVICIOS / INTERÉS -->
+<section class="px-6 py-space-xl" id="servicios">
+<div class="mb-6">
+<span class="font-label-sm text-label-sm text-primary block mb-2">Nuestras experiencias</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
+          Diseñado para cada ocasión especial
+        </h2>
+</div>
+<div class="grid grid-cols-1 gap-4 mb-8">
+<div class="p-6 rounded-xl bg-surface-container-low border border-outline-variant/30 flex items-start gap-4">
+<div class="w-11 h-11 rounded-lg bg-surface-container-high flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined" data-icon="restaurant">restaurant</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Cocina de Autor Colombiana</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ingredientes locales seleccionados y técnica contemporánea para sorprender tu paladar en cada bocado.</p>
+</div>
+</div>
+<div class="p-6 rounded-xl bg-surface-container-low border border-outline-variant/30 flex items-start gap-4">
+<div class="w-11 h-11 rounded-lg bg-surface-container-high flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined" data-icon="coffee">coffee</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Café de Especialidad &amp; Barismo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Granos de origen colombiano preparados al momento con métodos filtrados y espresso de alta precisión.</p>
+</div>
+</div>
+<div class="p-6 rounded-xl bg-surface-container-low border border-outline-variant/30 flex items-start gap-4">
+<div class="w-11 h-11 rounded-lg bg-surface-container-high flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined" data-icon="wine_bar">wine_bar</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Cenas Privadas &amp; Celebraciones</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Mesas íntimas con iluminación cálida y atención dedicada para aniversarios, cumpleaños o citas inolvidables.</p>
+</div>
+</div>
+<div class="p-6 rounded-xl bg-surface-container-low border border-outline-variant/30 flex items-start gap-4">
+<div class="w-11 h-11 rounded-lg bg-surface-container-high flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Eventos Corporativos &amp; Reservas de Grupo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Almuerzos ejecutivos y encuentros privados con menús a la medida y cero afanes logísticos.</p>
+</div>
+</div>
+</div>
+<div class="relative rounded-xl overflow-hidden border border-outline-variant/30 bg-surface-container-low aspect-[9/14]">
+<img alt="Chef emplatando un plato gourmet de autor en Parlemos Café &amp; Restaurante" class="w-full h-full object-cover" src="img/6db723c94aef.jpg"/>
+</div>
+</section>
+<!-- 4. PROCESO / INTERÉS -->
+<section class="px-6 py-space-xl bg-surface-container-low border-y border-outline-variant/20" id="proceso">
+<div class="mb-7">
+<span class="font-label-sm text-label-sm text-primary block mb-2">Sin complicaciones</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
+          Cómo funciona tu reserva
+        </h2>
+</div>
+<div class="space-y-4">
+<div class="p-6 rounded-xl bg-surface border border-outline-variant/30">
+<div class="flex items-center gap-3 mb-2">
+<span class="font-headline-sm text-headline-sm text-primary">01.</span>
+<h3 class="font-title-md text-title-md text-on-surface">Valoración de tu reserva</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Nos escribes por WhatsApp o dejas tus datos con fecha, hora y número de personas.
+          </p>
+</div>
+<div class="p-6 rounded-xl bg-surface border border-outline-variant/30">
+<div class="flex items-center gap-3 mb-2">
+<span class="font-headline-sm text-headline-sm text-primary">02.</span>
+<h3 class="font-title-md text-title-md text-on-surface">Propuesta a tu medida</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Te confirmamos disponibilidad, opciones de menú y la mesa ideal para tu ocasión.
+          </p>
+</div>
+<div class="p-6 rounded-xl bg-surface border border-outline-variant/30">
+<div class="flex items-center gap-3 mb-2">
+<span class="font-headline-sm text-headline-sm text-primary">03.</span>
+<h3 class="font-title-md text-title-md text-on-surface">Disfruta la experiencia</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Llegas y todo está listo: ambiente cálido, sabor auténtico y cero afanes.
+          </p>
+</div>
+</div>
+</section>
+<!-- 5. BENEFICIOS / DESEO -->
+<section class="px-6 py-space-xl" id="beneficios">
+<div class="mb-6">
+<span class="font-label-sm text-label-sm text-primary block mb-2">Nuestro sello</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
+          Por qué elegir a Parlemos Café &amp; Restaurante
+        </h2>
+</div>
+<div class="relative rounded-xl overflow-hidden border border-outline-variant/30 bg-surface-container-low aspect-[9/14] mb-7">
+<img alt="Interior íntimo, elegante y acogedor de Parlemos Café &amp; Restaurante de noche" class="w-full h-full object-cover" src="img/a3feaee7cb0a.jpg"/>
+</div>
+<div class="grid grid-cols-1 gap-3 mb-8">
+<div class="p-4 rounded-xl bg-surface-container-low border border-outline-variant/25 flex items-center gap-3.5">
+<span class="material-symbols-outlined text-primary" data-icon="eco">eco</span>
+<span class="font-body-md text-body-md text-on-surface">Ingredientes locales seleccionados</span>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-low border border-outline-variant/25 flex items-center gap-3.5">
+<span class="material-symbols-outlined text-primary" data-icon="local_cafe">local_cafe</span>
+<span class="font-body-md text-body-md text-on-surface">Café de origen preparado al momento</span>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-low border border-outline-variant/25 flex items-center gap-3.5">
+<span class="material-symbols-outlined text-primary" data-icon="candle">candle</span>
+<span class="font-body-md text-body-md text-on-surface">Ambiente íntimo y sofisticado</span>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-low border border-outline-variant/25 flex items-center gap-3.5">
+<span class="material-symbols-outlined text-primary" data-icon="verified">verified</span>
+<span class="font-body-md text-body-md text-on-surface">Reserva directa y sin intermediarios</span>
+</div>
+</div>
+<!-- Franja de métricas -->
+<div class="grid grid-cols-1 gap-3 p-5 rounded-xl bg-surface-container border border-primary-container/30">
+<div class="flex justify-between items-center py-2 border-b border-outline-variant/20">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Atención</span>
+<span class="font-title-md text-title-md text-primary">Personalizada 1 a 1</span>
+</div>
+<div class="flex justify-between items-center py-2 border-b border-outline-variant/20">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Horario</span>
+<span class="font-title-md text-title-md text-on-surface">Lun - Dom: 8:00 AM - 10:00 PM</span>
+</div>
+<div class="flex justify-between items-center py-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Ubicación</span>
+<span class="font-title-md text-title-md text-on-surface">Colombia</span>
+</div>
+</div>
+</section>
+<!-- 6. OPINIONES / DESEO & CONFIANZA -->
+<section class="px-6 py-space-xl bg-surface-container-low border-y border-outline-variant/20" id="opiniones">
+<div class="mb-6">
+<span class="font-label-sm text-label-sm text-primary block mb-2">Experiencias reales</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-1">
+          Lo que dicen nuestros visitantes
+        </h2>
+<p class="font-body-sm text-body-sm text-outline italic">
+          Ejemplo: aquí van sus reseñas reales de Google
+        </p>
+</div>
+<div class="space-y-4">
+<article class="p-6 rounded-xl bg-surface border border-outline-variant/30">
+<div class="flex items-center gap-1 text-primary mb-3">
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+            "El ambiente es súper acogedor y tranquilo, perfecto para conversar sin ruido excesivo. El café filtrado y los platos de autor nos encantaron."
+          </p>
+<div class="font-label-lg text-label-lg text-on-surface">Camila Restrepo • Medellín, Colombia</div>
+</article>
+<article class="p-6 rounded-xl bg-surface border border-outline-variant/30">
+<div class="flex items-center gap-1 text-primary mb-3">
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+            "Reservamos por WhatsApp para un almuerzo ejecutivo y todo estuvo impecable desde que llegamos. Atención cálida y comida memorable."
+          </p>
+<div class="font-label-lg text-label-lg text-on-surface">Andrés Felipe Gómez • Bogotá, Colombia</div>
+</article>
+<article class="p-6 rounded-xl bg-surface border border-outline-variant/30">
+<div class="flex items-center gap-1 text-primary mb-3">
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+            "Celebramos nuestro aniversario aquí y cuidaron cada detalle de la mesa. Definitivamente nuestro lugar favorito para una cena especial."
+          </p>
+<div class="font-label-lg text-label-lg text-on-surface">Valentina &amp; Mateo • Cali, Colombia</div>
+</article>
+</div>
+</section>
+<!-- 7. PREGUNTAS FRECUENTES / CONFIANZA -->
+<section class="px-6 py-space-xl" id="preguntas">
+<div class="mb-6">
+<span class="font-label-sm text-label-sm text-primary block mb-2">Resolvemos tus dudas</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
+          Preguntas frecuentes
+        </h2>
+</div>
+<div class="space-y-3 mb-8">
+<details class="group rounded-xl bg-surface-container-low border border-outline-variant/30 p-5">
+<summary class="flex justify-between items-center cursor-pointer font-title-md text-title-md text-on-surface">
+<span>¿Cómo funciona la valoración y reserva?</span>
+<span class="material-symbols-outlined text-primary faq-chevron transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="mt-3 font-body-sm text-body-sm text-on-surface-variant">
+            Nos envías tu fecha, hora y número de personas por WhatsApp o en el formulario. Te confirmamos disponibilidad y te asesoramos con las opciones de menú sin ningún costo.
+          </p>
+</details>
+<details class="group rounded-xl bg-surface-container-low border border-outline-variant/30 p-5">
+<summary class="flex justify-between items-center cursor-pointer font-title-md text-title-md text-on-surface">
+<span>¿Cuánto dura la experiencia o reserva de mesa?</span>
+<span class="material-symbols-outlined text-primary faq-chevron transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="mt-3 font-body-sm text-body-sm text-on-surface-variant">
+            No te apuramos. Puedes disfrutar tu mesa con total tranquilidad; para grupos o eventos privados coordinamos contigo el tiempo ideal según tu agenda.
+          </p>
+</details>
+<details class="group rounded-xl bg-surface-container-low border border-outline-variant/30 p-5">
+<summary class="flex justify-between items-center cursor-pointer font-title-md text-title-md text-on-surface">
+<span>¿Dónde están ubicados y tienen parqueadero?</span>
+<span class="material-symbols-outlined text-primary faq-chevron transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="mt-3 font-body-sm text-body-sm text-on-surface-variant">
+            Estamos ubicados en Colombia. Al confirmar tu reserva por WhatsApp te compartimos nuestra ubicación exacta en Google Maps y las opciones de parqueadero cercano.
+          </p>
+</details>
+<details class="group rounded-xl bg-surface-container-low border border-outline-variant/30 p-5">
+<summary class="flex justify-between items-center cursor-pointer font-title-md text-title-md text-on-surface">
+<span>¿Qué formas de pago aceptan?</span>
+<span class="material-symbols-outlined text-primary faq-chevron transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="mt-3 font-body-sm text-body-sm text-on-surface-variant">
+            Aceptamos efectivo, tarjetas débito y crédito, transferencias bancarias y pagos digitales en Colombia.
+          </p>
+</details>
+</div>
+<div class="p-6 rounded-xl bg-surface-container border border-primary-container/40 text-center">
+<span class="material-symbols-outlined text-primary text-3xl mb-2" data-icon="event_available">event_available</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Valoración sin compromiso</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+          Consulta disponibilidad, menú del día y opciones para tu evento sin ningún costo ni compromiso.
+        </p>
+<a class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-primary-container/20 border border-primary-container text-primary font-label-lg text-label-lg active:scale-95 transition-all duration-200" href="#contacto">
+          Consultar ahora
+        </a>
+</div>
+</section>
+<!-- 8. CONTACTO / ACCIÓN -->
+<section class="px-6 py-space-xl bg-surface-container-low border-t border-outline-variant/20" id="contacto">
+<div class="mb-6">
+<span class="font-label-sm text-label-sm text-primary block mb-2">Reserva directa</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-2">
+          Solicita tu valoración hoy
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Déjanos tus datos y te respondemos en minutos para confirmar tu mesa o evento.
+        </p>
+</div>
+<form class="space-y-4 mb-5" id="reserva-form">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1.5" for="nombre">Nombre</label>
+<input class="w-full px-4 py-3.5 rounded-lg bg-surface border border-outline-variant text-on-surface placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" id="nombre" name="nombre" placeholder="Tu nombre completo" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1.5" for="whatsapp">WhatsApp</label>
+<input class="w-full px-4 py-3.5 rounded-lg bg-surface border border-outline-variant text-on-surface placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" id="whatsapp" name="whatsapp" placeholder="Ej. 305 274 8328" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1.5" for="servicio">¿Qué te interesa?</label>
+<select class="w-full px-4 py-3.5 rounded-lg bg-surface border border-outline-variant text-on-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" id="servicio" name="servicio">
+<option value="Cocina de Autor Colombiana">Cocina de Autor Colombiana</option>
+<option value="Café de Especialidad &amp; Barismo">Café de Especialidad &amp; Barismo</option>
+<option value="Cenas Privadas &amp; Celebraciones">Cenas Privadas &amp; Celebraciones</option>
+<option value="Eventos Corporativos &amp; Reservas de Grupo">Eventos Corporativos &amp; Reservas de Grupo</option>
+</select>
+</div>
+<button class="w-full py-4 px-6 rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg active:scale-95 transition-all duration-200" type="submit">
+          Quiero mi valoración
+        </button>
+</form>
+<a class="w-full py-4 px-6 rounded-lg bg-transparent border border-primary-container text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-2 hover:bg-surface-container active:scale-95 transition-all duration-200 mb-4" href="https://wa.me/573052748328" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-primary" data-icon="chat">chat</span>
+<span>Hablar por WhatsApp</span>
+</a>
+<p class="font-body-sm text-body-sm text-outline text-center">
+        Tus datos se usan únicamente para coordinar tu reserva en Parlemos Café &amp; Restaurante. No enviamos spam.
+      </p>
+</section>
+</main>
+<footer class="bg-surface-container-low dark:bg-surface-container-low flex flex-col items-center justify-center w-full px-6 py-8 pb-24 border-t border-outline-variant/20">
+<div class="font-headline-sm text-headline-sm text-primary dark:text-primary mb-2 text-center">
+      Parlemos Café &amp; Restaurante
+    </div>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center mb-5">
+      Parlemos Café &amp; Restaurante • Colombia • Lun - Dom: 8:00 AM - 10:00 PM
+    </p>
+<div class="flex flex-wrap justify-center gap-5 font-label-sm text-label-sm text-on-surface-variant">
+<a class="hover:text-primary transition-colors" href="#inicio">Inicio</a>
+<a class="hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="hover:text-primary transition-colors" href="#opiniones">Opiniones</a>
+<a class="hover:text-primary transition-colors" href="#contacto">Reservar</a>
+</div>
+</footer>
+<!-- Menú inferior FIJO tipo app nativa -->
+<nav class="fixed bottom-0 left-0 w-full z-50 md:hidden flex justify-around items-center px-2 py-2 bg-surface-container dark:bg-surface-container">
+<a class="nav-item flex flex-col items-center justify-center bg-primary-container dark:bg-primary-container text-on-primary-container dark:text-on-primary-container rounded-lg p-2 active:scale-95 transition-all duration-200" data-nav="inicio" href="#inicio">
+<span class="material-symbols-outlined text-xl" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm">Inicio</span>
+</a>
+<a class="nav-item flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant p-2 active:scale-95 transition-all duration-200" data-nav="servicios" href="#servicios">
+<span class="material-symbols-outlined text-xl" data-icon="restaurant_menu">restaurant_menu</span>
+<span class="font-label-sm text-label-sm">Servicios</span>
+</a>
+<a class="nav-item flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant p-2 active:scale-95 transition-all duration-200" data-nav="opiniones" href="#opiniones">
+<span class="material-symbols-outlined text-xl" data-icon="reviews">reviews</span>
+<span class="font-label-sm text-label-sm">Opiniones</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-emerald-600 text-white rounded-lg p-2 active:scale-95 transition-all duration-200" href="https://wa.me/573052748328" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-xl" data-icon="chat">chat</span>
+<span class="font-label-sm text-label-sm">WhatsApp</span>
+</a>
+</nav>
+<script>
+    document.getElementById('reserva-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const whatsapp = document.getElementById('whatsapp').value.trim();
+      const servicio = document.getElementById('servicio').value;
+      const mensaje = encodeURIComponent(
+        `Hola Parlemos Café & Restaurante, soy ${nombre} (WhatsApp: ${whatsapp}). Me interesa: ${servicio}. Quisiera solicitar una valoración de reserva.`
+      );
+      window.open(`https://wa.me/573052748328?text=${mensaje}`, '_blank');
+    });
+  </script>
+</body></html>

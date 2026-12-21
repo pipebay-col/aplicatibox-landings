@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es-CO"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bucalis Dental Group | Odontología Especializada en Colombia</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-primary": "#6bd8cb",
+            "inverse-on-surface": "#f2f1ee",
+            "surface": "#faf9f6",
+            "tertiary-fixed-dim": "#b2cbd0",
+            "on-surface-variant": "#3d4947",
+            "on-primary-fixed": "#00201d",
+            "on-secondary-container": "#006077",
+            "surface-container-low": "#f4f3f1",
+            "error-container": "#ffdad6",
+            "on-error-container": "#93000a",
+            "surface-tint": "#006a61",
+            "outline": "#6d7a77",
+            "secondary": "#006780",
+            "secondary-container": "#76dcff",
+            "primary": "#00685f",
+            "tertiary": "#496064",
+            "surface-bright": "#faf9f6",
+            "surface-container-lowest": "#ffffff",
+            "inverse-surface": "#2f312f",
+            "on-secondary-fixed": "#001f28",
+            "on-tertiary-fixed": "#071f23",
+            "primary-fixed": "#89f5e7",
+            "on-background": "#1a1c1a",
+            "on-surface": "#1a1c1a",
+            "surface-container-high": "#e9e8e5",
+            "outline-variant": "#bcc9c6",
+            "on-primary-container": "#f4fffc",
+            "surface-container": "#efeeeb",
+            "on-secondary-fixed-variant": "#004e61",
+            "primary-fixed-dim": "#6bd8cb",
+            "tertiary-fixed": "#cee7ec",
+            "on-error": "#ffffff",
+            "on-primary-fixed-variant": "#005049",
+            "background": "#faf9f6",
+            "tertiary-container": "#61797d",
+            "secondary-fixed": "#b7eaff",
+            "on-tertiary-container": "#f7feff",
+            "surface-dim": "#dbdad7",
+            "surface-variant": "#e3e2e0",
+            "on-primary": "#ffffff",
+            "error": "#ba1a1a",
+            "on-tertiary-fixed-variant": "#344a4f",
+            "secondary-fixed-dim": "#6cd3f7",
+            "on-secondary": "#ffffff",
+            "primary-container": "#008378",
+            "on-tertiary": "#ffffff",
+            "surface-container-highest": "#e3e2e0"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1.5rem",
+            "space-md": "1rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2.5rem",
+            "margin": "2rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Playfair Display"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "display-lg": ["Playfair Display"]
+          },
+          "fontSize": {
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    details summary::-webkit-details-marker {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased pb-24">
+<!-- TopAppBar -->
+<header class="sticky top-0 bg-surface shadow-sm flex justify-between items-center w-full px-4 py-3 z-40">
+<a class="flex items-center gap-2.5" href="#inicio">
+<span class="material-symbols-outlined text-primary" data-icon="dentistry">dentistry</span>
+<span class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface">Bucalis Dental Group</span>
+</a>
+<a class="font-label-lg text-label-lg text-primary bg-primary/10 px-4 py-2 rounded-full active:scale-95 transition-all duration-200 hover:bg-surface-container" href="#contacto">
+      Reservar
+    </a>
+</header>
+<main class="max-w-lg mx-auto px-4 space-y-16 pt-6">
+<!-- 1. ATENCIÓN -->
+<section class="space-y-6" id="inicio">
+<div class="inline-flex items-center gap-2 bg-primary/10 text-primary px-3.5 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-base" data-icon="verified">verified</span>
+<span class="font-label-md text-label-md">Odontología Especializada • Colombia</span>
+</div>
+<div class="space-y-4">
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-on-surface">
+          Sonríe con naturalidad, seguridad y sin dolor
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Diseño de sonrisa, implantes y rehabilitación oral conservadora en Bucalis Dental Group, cuidando la salud real de tus dientes.
+        </p>
+</div>
+<div class="flex flex-col gap-3">
+<a class="w-full bg-primary text-on-primary font-label-lg text-label-lg py-4 px-6 rounded-full flex items-center justify-center gap-2.5 shadow-sm active:scale-95 transition-all duration-200" href="https://wa.me/573132935500" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span>Agendar por WhatsApp</span>
+</a>
+<a class="w-full bg-transparent text-primary border border-primary/30 font-label-lg text-label-lg py-3.5 px-6 rounded-full flex items-center justify-center gap-2 active:scale-95 transition-all duration-200 hover:bg-surface-container" href="#servicios">
+<span>Ver tratamientos</span>
+<span class="material-symbols-outlined text-lg" data-icon="arrow_downward">arrow_downward</span>
+</a>
+</div>
+<div class="rounded-xl overflow-hidden bg-surface-container-lowest shadow-sm">
+<img alt="Odontólogo especialista de Bucalis Dental Group conversando con una paciente" class="w-full aspect-[9/16] max-h-[460px] object-cover object-top" src="img/hero.jpg"/>
+</div>
+</section>
+<!-- 2. INTERÉS: PROBLEMA -->
+<section id="problema">
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm space-y-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
+          ¿Postergas ir al odontólogo por miedo al dolor o a resultados artificiales?
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Muchas personas evitan cuidar su sonrisa por experiencias pasadas frías, afán en la consulta o el temor de terminar con dientes falsos y desgastados. En Bucalis Dental Group te escuchamos primero, explicamos cada paso con calma y priorizamos técnicas conservadoras para que te sientas tranquilo desde el primer minuto.
+        </p>
+</div>
+</section>
+<!-- 3. INTERÉS: SERVICIOS -->
+<section class="space-y-6" id="servicios">
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-primary">Especialidades</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
+          Tratamientos pensados para tu salud y estética
+        </h2>
+</div>
+<div class="rounded-xl overflow-hidden bg-surface-container-lowest shadow-sm">
+<img alt="Atención odontológica de precisión en Bucalis Dental Group" class="w-full aspect-[9/16] max-h-[380px] object-cover" src="img/foto1.jpg"/>
+</div>
+<div class="grid grid-cols-1 gap-4">
+<article class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex items-start gap-4">
+<div class="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Diseño de Sonrisa</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Armonía facial y dental respetando tus facciones y estructura natural.</p>
+</div>
+</article>
+<article class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex items-start gap-4">
+<div class="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" data-icon="medical_services">medical_services</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Implantes Dentales</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Recupera piezas perdidas con fijación segura, funcional y apariencia natural.</p>
+</div>
+</article>
+<article class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex items-start gap-4">
+<div class="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" data-icon="diamond">diamond</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Carillas Estéticas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Láminas ultrafinas que corrigen color y forma con mínimo desgaste.</p>
+</div>
+</article>
+<article class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex items-start gap-4">
+<div class="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" data-icon="health_and_safety">health_and_safety</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Rehabilitación Oral</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Devuelve la función masticatoria y estética integral con materiales duraderos.</p>
+</div>
+</article>
+</div>
+</section>
+<!-- 4. INTERÉS: PROCESO -->
+<section class="space-y-6" id="proceso">
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-primary">Tu experiencia</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
+          ¿Cómo funciona tu atención en 3 pasos?
+        </h2>
+</div>
+<div class="space-y-4">
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex gap-4 items-start">
+<span class="font-headline-md text-headline-md text-primary shrink-0">01</span>
+<div class="space-y-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Conversamos sobre lo que deseas mejorar y revisamos tu salud bucal con calma.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex gap-4 items-start">
+<span class="font-headline-md text-headline-md text-primary shrink-0">02</span>
+<div class="space-y-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Plan personalizado</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Te presentamos opciones claras, tiempos reales y presupuesto transparente antes de iniciar.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex gap-4 items-start">
+<span class="font-headline-md text-headline-md text-primary shrink-0">03</span>
+<div class="space-y-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Resultado</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ejecutamos tu tratamiento con precisión y suavidad para una sonrisa sana y natural.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. DESEO: BENEFICIOS -->
+<section class="space-y-6" id="beneficios">
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-primary">Diferenciales</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
+          ¿Por qué elegir Bucalis Dental Group?
+        </h2>
+</div>
+<div class="rounded-xl overflow-hidden bg-surface-container-lowest shadow-sm">
+<img alt="Sala de espera luminosa y serena de Bucalis Dental Group" class="w-full aspect-[9/16] max-h-[380px] object-cover" src="img/foto2.jpg"/>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm space-y-2">
+<span class="material-symbols-outlined text-primary" data-icon="spa">spa</span>
+<p class="font-label-lg text-label-lg text-on-surface">Resultados naturales</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm space-y-2">
+<span class="material-symbols-outlined text-primary" data-icon="biotech">biotech</span>
+<p class="font-label-lg text-label-lg text-on-surface">Tecnología digital</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm space-y-2">
+<span class="material-symbols-outlined text-primary" data-icon="sentiment_satisfied">sentiment_satisfied</span>
+<p class="font-label-lg text-label-lg text-on-surface">Procedimientos cómodos</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm space-y-2">
+<span class="material-symbols-outlined text-primary" data-icon="support_agent">support_agent</span>
+<p class="font-label-lg text-label-lg text-on-surface">Acompañamiento directo</p>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-5 space-y-3">
+<div class="flex justify-between items-center text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Atención</span>
+<span class="font-semibold text-on-surface">Personalizada 1 a 1</span>
+</div>
+<div class="flex justify-between items-center text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Horario</span>
+<span class="font-semibold text-on-surface">Lun - Sáb: 8:00 AM - 6:00 PM</span>
+</div>
+<div class="flex justify-between items-center text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Ubicación</span>
+<span class="font-semibold text-on-surface">Colombia</span>
+</div>
+</div>
+</section>
+<!-- 6. DESEO / CONFIANZA: OPINIONES -->
+<section class="space-y-6" id="opiniones">
+<div class="space-y-1">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
+          Lo que dicen nuestros pacientes
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Ejemplo: aquí van sus reseñas reales de Google
+        </p>
+</div>
+<div class="space-y-4">
+<article class="bg-surface-container-lowest rounded-xl p-5 shadow-sm space-y-3">
+<div class="flex items-center gap-0.5 text-primary">
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            "Me daba muchísimo miedo ir al odontólogo y aquí me tuvieron toda la paciencia del mundo. Mi diseño de sonrisa quedó súper natural, nada exagerado."
+          </p>
+<p class="font-label-md text-label-md text-on-surface">Camila R.</p>
+</article>
+<article class="bg-surface-container-lowest rounded-xl p-5 shadow-sm space-y-3">
+<div class="flex items-center gap-0.5 text-primary">
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            "Excelente atención desde que uno llega. Me explicaron el plan paso a paso y el presupuesto claro desde el inicio. Muy recomendados."
+          </p>
+<p class="font-label-md text-label-md text-on-surface">Andrés F.</p>
+</article>
+<article class="bg-surface-container-lowest rounded-xl p-5 shadow-sm space-y-3">
+<div class="flex items-center gap-0.5 text-primary">
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            "Me hice un implante dental y no sentí dolor. El consultorio es muy tranquilo y el seguimiento por WhatsApp me dio mucha confianza."
+          </p>
+<p class="font-label-md text-label-md text-on-surface">Laura G.</p>
+</article>
+</div>
+</section>
+<!-- 7. CONFIANZA: PREGUNTAS FRECUENTES -->
+<section class="space-y-6" id="preguntas">
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-primary">Resolvemos tus dudas</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
+          Preguntas frecuentes
+        </h2>
+</div>
+<div class="space-y-3">
+<details class="bg-surface-container-lowest rounded-xl p-5 shadow-sm group">
+<summary class="flex justify-between items-center cursor-pointer list-none font-label-lg text-label-lg text-on-surface">
+<span>¿Cómo funciona el precio y la valoración?</span>
+<span class="material-symbols-outlined text-primary transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-3">
+            En tu cita de valoración revisamos tu caso de forma personalizada y te entregamos un presupuesto claro y transparente antes de iniciar cualquier procedimiento.
+          </p>
+</details>
+<details class="bg-surface-container-lowest rounded-xl p-5 shadow-sm group">
+<summary class="flex justify-between items-center cursor-pointer list-none font-label-lg text-label-lg text-on-surface">
+<span>¿Cuánto dura el tratamiento?</span>
+<span class="material-symbols-outlined text-primary transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-3">
+            Depende de cada tratamiento. Algunos procedimientos estéticos se realizan en pocas citas, mientras que los implantes o rehabilitaciones integrales tienen tiempos definidos que te explicamos desde el día uno.
+          </p>
+</details>
+<details class="bg-surface-container-lowest rounded-xl p-5 shadow-sm group">
+<summary class="flex justify-between items-center cursor-pointer list-none font-label-lg text-label-lg text-on-surface">
+<span>¿Dónde están ubicados y cuál es el horario?</span>
+<span class="material-symbols-outlined text-primary transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-3">
+            Estamos ubicados en Bogotá, Colombia. Atendemos de lunes a sábado de 8:00 a.m. a 6:00 p.m. con cita previa.
+          </p>
+</details>
+<details class="bg-surface-container-lowest rounded-xl p-5 shadow-sm group">
+<summary class="flex justify-between items-center cursor-pointer list-none font-label-lg text-label-lg text-on-surface">
+<span>¿Qué formas de pago aceptan?</span>
+<span class="material-symbols-outlined text-primary transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-3">
+            Aceptamos efectivo, transferencias bancarias, tarjetas débito y crédito. También contamos con opciones de pago por etapas según tu plan de tratamiento.
+          </p>
+</details>
+</div>
+<div class="bg-primary/10 rounded-xl p-6 space-y-4 text-center">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración sin compromiso</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Escríbenos directamente y resuelve tus dudas con nuestro equipo antes de agendar.
+        </p>
+<a class="inline-flex items-center justify-center gap-2 bg-primary text-on-primary font-label-lg text-label-lg py-3 px-6 rounded-full active:scale-95 transition-all duration-200" href="https://wa.me/573132935500" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-lg" data-icon="chat">chat</span>
+<span>Consultar por WhatsApp</span>
+</a>
+</div>
+</section>
+<!-- 8. ACCIÓN: CONTACTO -->
+<section class="space-y-6" id="contacto">
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-primary">Agenda tu cita</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
+          Da el primer paso hacia tu nueva sonrisa
+        </h2>
+</div>
+<form class="bg-surface-container-lowest rounded-xl p-6 shadow-sm space-y-4" id="lead-form">
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-on-surface" for="nombre">Nombre</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none" id="nombre" name="nombre" placeholder="Tu nombre completo" required="" type="text"/>
+</div>
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-on-surface" for="whatsapp">WhatsApp</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none" id="whatsapp" name="whatsapp" placeholder="Ej. 313 293 5500" required="" type="tel"/>
+</div>
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-on-surface" for="interes">¿Qué te interesa?</label>
+<select class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none" id="interes" name="interes" required="">
+<option value="Diseño de Sonrisa">Diseño de Sonrisa</option>
+<option value="Implantes Dentales">Implantes Dentales</option>
+<option value="Carillas Estéticas">Carillas Estéticas</option>
+<option value="Rehabilitación Oral">Rehabilitación Oral</option>
+</select>
+</div>
+<button class="w-full bg-primary text-on-primary font-label-lg text-label-lg py-4 px-6 rounded-full active:scale-95 transition-all duration-200" type="submit">
+          Quiero mi valoración
+        </button>
+<a class="w-full bg-transparent text-primary border border-primary/30 font-label-lg text-label-lg py-3.5 px-6 rounded-full flex items-center justify-center gap-2 active:scale-95 transition-all duration-200 hover:bg-surface-container" href="https://wa.me/573132935500" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-lg" data-icon="chat">chat</span>
+<span>Escribir directo por WhatsApp</span>
+</a>
+<p class="hidden font-body-sm text-body-sm text-primary text-center pt-1" id="form-feedback"></p>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center pt-2">
+          Tus datos se utilizan únicamente para coordinar tu cita de valoración en Bucalis Dental Group.
+        </p>
+</form>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low w-full px-4 py-8 pb-24 flex flex-col gap-4 mt-16">
+<div class="max-w-lg mx-auto w-full flex flex-col gap-4">
+<div class="space-y-1">
+<p class="font-headline-sm text-headline-sm text-on-surface">Bucalis Dental Group</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Bogotá, Colombia · Lun - Sáb: 8:00 a.m. - 6:00 p.m.</p>
+</div>
+<div class="flex flex-wrap gap-4 font-label-md text-label-md">
+<a class="text-primary font-semibold hover:text-primary" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant hover:text-primary" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant hover:text-primary" href="#opiniones">Opiniones</a>
+<a class="text-on-surface-variant hover:text-primary" href="#contacto">Reservar cita</a>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Bucalis Dental Group · Bogotá, Colombia · Lun - Sáb 8:00 a.m. - 6:00 p.m.
+      </p>
+</div>
+</footer>
+<!-- BottomNavBar -->
+<nav aria-label="Navegación principal" class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-2 bg-surface-container-lowest shadow-md md:hidden">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1.5 active:scale-95 transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined text-xl" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1.5 active:scale-95 transition-all duration-200 hover:bg-surface-container rounded-full" href="#servicios">
+<span class="material-symbols-outlined text-xl" data-icon="medical_services">medical_services</span>
+<span class="font-label-sm text-label-sm">Servicios</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1.5 active:scale-95 transition-all duration-200 hover:bg-surface-container rounded-full" href="#opiniones">
+<span class="material-symbols-outlined text-xl" data-icon="reviews">reviews</span>
+<span class="font-label-sm text-label-sm">Opiniones</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-full px-4 py-1.5 active:scale-95 transition-all duration-200" href="https://wa.me/573132935500" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-xl" data-icon="chat">chat</span>
+<span class="font-label-sm text-label-sm">WhatsApp</span>
+</a>
+</nav>
+<script>
+    document.getElementById('lead-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const interes = document.getElementById('interes').value;
+      const feedback = document.getElementById('form-feedback');
+      feedback.textContent = `¡Gracias, ${nombre}! Hemos recibido tu solicitud para ${interes}. Pronto te contactaremos por WhatsApp.`;
+      feedback.classList.remove('hidden');
+      this.reset();
+    });
+  </script>
+</body></html>

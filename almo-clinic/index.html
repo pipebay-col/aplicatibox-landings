@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es-CO"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ALMO Clinic | Cirugía Plástica y Estética en Colombia</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-fixed-dim": "#b2cbd0",
+            "inverse-surface": "#2f312f",
+            "surface-variant": "#e3e2e0",
+            "primary-fixed-dim": "#6bd8cb",
+            "on-primary-fixed": "#00201d",
+            "surface-container-high": "#e9e8e5",
+            "on-secondary-fixed-variant": "#004e61",
+            "surface": "#faf9f6",
+            "on-surface": "#1a1c1a",
+            "tertiary": "#496064",
+            "error-container": "#ffdad6",
+            "primary-container": "#008378",
+            "secondary-container": "#76dcff",
+            "on-primary": "#ffffff",
+            "outline": "#6d7a77",
+            "inverse-on-surface": "#f2f1ee",
+            "on-secondary": "#ffffff",
+            "on-primary-fixed-variant": "#005049",
+            "primary-fixed": "#89f5e7",
+            "on-secondary-fixed": "#001f28",
+            "on-secondary-container": "#006077",
+            "surface-dim": "#dbdad7",
+            "on-error-container": "#93000a",
+            "secondary-fixed-dim": "#6cd3f7",
+            "on-tertiary-fixed-variant": "#344a4f",
+            "secondary-fixed": "#b7eaff",
+            "on-background": "#1a1c1a",
+            "background": "#faf9f6",
+            "on-tertiary": "#ffffff",
+            "surface-container": "#efeeeb",
+            "primary": "#00685f",
+            "tertiary-container": "#61797d",
+            "on-error": "#ffffff",
+            "inverse-primary": "#6bd8cb",
+            "outline-variant": "#bcc9c6",
+            "secondary": "#006780",
+            "on-tertiary-container": "#f7feff",
+            "on-surface-variant": "#3d4947",
+            "surface-container-highest": "#e3e2e0",
+            "tertiary-fixed": "#cee7ec",
+            "surface-container-low": "#f4f3f1",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary-fixed": "#071f23",
+            "on-primary-container": "#f4fffc",
+            "surface-bright": "#faf9f6",
+            "surface-tint": "#006a61",
+            "error": "#ba1a1a"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin": "2rem",
+            "space-md": "1rem",
+            "gutter": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2.5rem"
+          },
+          "fontFamily": {
+            "body-md": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Playfair Display"],
+            "display-lg": ["Playfair Display"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Playfair Display"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "headline-md": ["Playfair Display"],
+            "label-sm": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    details > summary {
+      list-style: none;
+    }
+    details > summary::-webkit-details-marker {
+      display: none;
+    }
+    details[open] .accordion-icon {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 docked full-width bg-surface-container-low/95 backdrop-blur-md shadow-sm">
+<div class="max-w-6xl mx-auto flex justify-between items-center w-full px-space-md py-space-sm">
+<a class="flex items-center gap-space-sm active:scale-95 transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="spa">spa</span>
+<span class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface">ALMO Clinic</span>
+</a>
+<!-- Desktop Navigation -->
+<nav class="hidden md:flex items-center gap-space-lg">
+<a class="font-label-lg text-label-lg text-primary hover:text-primary-container transition-colors" href="#inicio">Inicio</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#opiniones">Opiniones</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#contacto">Contacto</a>
+</nav>
+<a class="bg-primary text-on-primary font-label-lg text-label-lg px-space-md py-space-sm rounded-full shadow-sm hover:bg-primary-container active:scale-95 transition-all duration-200" href="#contacto">
+        Reservar
+      </a>
+</div>
+</header>
+<main class="max-w-6xl mx-auto px-space-md md:px-margin">
+<!-- 1. SECCIÓN INICIO (ATENCIÓN) -->
+<section class="pt-space-lg pb-space-xl md:py-space-xl" id="inicio">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-lg items-center">
+<div class="md:col-span-7 flex flex-col items-start gap-space-md">
+<span class="inline-flex items-center gap-space-xs bg-primary/10 text-primary font-label-md text-label-md px-space-md py-space-xs rounded-full">
+            Cirugía Plástica en Colombia • Atención Personalizada
+          </span>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface">
+            Resultados naturales y seguros que realzan tu armonía
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+            Acompañamiento médico cercano de principio a fin en ALMO Clinic, con protocolos clínicos seguros y un plan diseñado para tu anatomía.
+          </p>
+<div class="flex flex-col sm:flex-row w-full sm:w-auto gap-space-sm pt-space-xs">
+<a class="inline-flex items-center justify-center gap-space-sm bg-primary text-on-primary font-label-lg text-label-lg px-space-lg py-space-md rounded-2xl shadow-md hover:bg-primary-container active:scale-95 transition-all duration-200" href="https://wa.me/573105653836" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-xl" data-icon="chat">chat</span>
+              Agendar por WhatsApp
+            </a>
+<a class="inline-flex items-center justify-center gap-space-sm bg-surface-container-lowest text-primary border border-primary/30 font-label-lg text-label-lg px-space-lg py-space-md rounded-2xl hover:bg-surface-container-low active:scale-95 transition-all duration-200" href="#servicios">
+              Ver procedimientos
+            </a>
+</div>
+</div>
+<div class="md:col-span-5">
+<div class="relative rounded-3xl overflow-hidden shadow-lg bg-surface-container-low aspect-[9/14] md:aspect-[4/5]">
+<img alt="Consulta médica en ALMO Clinic" class="w-full h-full object-cover" src="img/8d1c8372dc14.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. SECCIÓN PROBLEMA (INTERÉS) -->
+<section class="py-space-xl" id="problema">
+<div class="bg-surface-container-lowest rounded-3xl p-space-lg md:p-space-xl shadow-sm">
+<div class="max-w-3xl mx-auto text-center flex flex-col gap-space-md">
+<span class="material-symbols-outlined text-primary text-3xl mx-auto" data-icon="favorite">favorite</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            ¿Temes resultados artificiales o falta de claridad antes de dar el paso?
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Es completamente normal sentir incertidumbre al elegir un procedimiento estético. Muchas personas postergan su decisión por miedo a verse poco naturales o por recibir respuestas apresuradas que no resuelven sus dudas reales.
+          </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            En ALMO Clinic escuchamos primero tus expectativas con criterio médico honesto, explicándote cada detalle con transparencia para que tomes una decisión tranquila y segura.
+          </p>
+</div>
+</div>
+</section>
+<!-- 3. SECCIÓN SERVICIOS (INTERÉS) -->
+<section class="py-space-xl" id="servicios">
+<div class="flex flex-col gap-space-lg">
+<div class="text-center max-w-2xl mx-auto">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Procedimientos diseñados para tu armonía
+          </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-lg items-stretch">
+<div class="md:col-span-5">
+<div class="rounded-3xl overflow-hidden shadow-md h-full min-h-[320px] bg-surface-container-low">
+<img alt="Valoración médica personalizada en ALMO Clinic" class="w-full h-full object-cover" src="img/c495a3d28b73.jpg"/>
+</div>
+</div>
+<div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<!-- Servicio 1 -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm flex flex-col gap-space-sm">
+<div class="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="accessibility_new">accessibility_new</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Contorno Corporal / Lipoescultura</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Moldeamiento armónico respetando tus proporciones naturales.</p>
+</div>
+<!-- Servicio 2 -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm flex flex-col gap-space-sm">
+<div class="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="volunteer_activism">volunteer_activism</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Cirugía Mamaria</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Aumento, reducción o levantamiento adaptado a tu contextura.</p>
+</div>
+<!-- Servicio 3 -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm flex flex-col gap-space-sm">
+<div class="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="face">face</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Cirugía Facial</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Rejuvenecimiento sutil que preserva tu expresión natural.</p>
+</div>
+<!-- Servicio 4 -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm flex flex-col gap-space-sm">
+<div class="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="medical_information">medical_information</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración Integral</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Diagnóstico médico honesto presencial o virtual para definir tu plan.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. SECCIÓN PROCESO (INTERÉS) -->
+<section class="py-space-xl" id="proceso">
+<div class="text-center max-w-2xl mx-auto mb-space-lg">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          ¿Cómo funciona tu proceso?
+        </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm flex flex-col gap-space-sm">
+<span class="font-headline-md text-headline-md text-primary font-bold">01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración inicial</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Conversamos sobre tus expectativas, revisamos tu historia clínica y resolvemos cada duda.
+          </p>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm flex flex-col gap-space-sm">
+<span class="font-headline-md text-headline-md text-primary font-bold">02</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Plan quirúrgico a medida</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Definimos el procedimiento ideal con exámenes previos y protocolos clínicos seguros.
+          </p>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm flex flex-col gap-space-sm">
+<span class="font-headline-md text-headline-md text-primary font-bold">03</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Acompañamiento continuo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Seguimiento cercano en tu postoperatorio para cuidar tu recuperación.
+          </p>
+</div>
+</div>
+</section>
+<!-- 5. SECCIÓN BENEFICIOS (DESEO) -->
+<section class="py-space-xl" id="beneficios">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-lg items-center">
+<div class="md:col-span-5 order-2 md:order-1">
+<div class="rounded-3xl overflow-hidden shadow-md aspect-[9/14] md:aspect-[4/5] bg-surface-container-low">
+<img alt="Instalaciones de ALMO Clinic en Colombia" class="w-full h-full object-cover" src="img/139dcb921df8.jpg"/>
+</div>
+</div>
+<div class="md:col-span-7 order-1 md:order-2 flex flex-col gap-space-lg">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Por qué elegir ALMO Clinic
+          </h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm flex items-center gap-space-md">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="eco">eco</span>
+<span class="font-label-lg text-label-lg text-on-surface">Enfoque natural</span>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm flex items-center gap-space-md">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="verified_user">verified_user</span>
+<span class="font-label-lg text-label-lg text-on-surface">Seguridad clínica</span>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm flex items-center gap-space-md">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="handshake">handshake</span>
+<span class="font-label-lg text-label-lg text-on-surface">Trato humano directo</span>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm flex items-center gap-space-md">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="support_agent">support_agent</span>
+<span class="font-label-lg text-label-lg text-on-surface">Seguimiento cercano</span>
+</div>
+</div>
+<!-- Franja de métricas -->
+<div class="bg-surface-container-low rounded-2xl p-space-lg grid grid-cols-1 sm:grid-cols-3 gap-space-md text-center">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Atención</p>
+<p class="font-headline-sm text-headline-sm text-primary mt-space-xs">Personalizada 1 a 1</p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Horario</p>
+<p class="font-headline-sm text-headline-sm text-primary mt-space-xs">Lun–Sáb 8:00 AM – 6:00 PM</p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Ubicación</p>
+<p class="font-headline-sm text-headline-sm text-primary mt-space-xs">Colombia</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. SECCIÓN OPINIONES (DESEO/CONFIANZA) -->
+<section class="py-space-xl" id="opiniones">
+<div class="text-center max-w-2xl mx-auto mb-space-lg">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Lo que valoran nuestros pacientes
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">
+          Ejemplo: aquí van sus reseñas reales de Google
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<div>
+<div class="flex text-primary mb-space-sm">
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              "Desde la primera valoración me sentí escuchada y tranquila. Me explicaron todo con mucha claridad y el resultado se ve súper natural."
+            </p>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface">Camila R.</p>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<div>
+<div class="flex text-primary mb-space-sm">
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              "El acompañamiento en el postoperatorio fue increíble. Siempre estuvieron pendientes de mi recuperación y de cada detalle."
+            </p>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface">Valentina M.</p>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<div>
+<div class="flex text-primary mb-space-sm">
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              "Instalaciones impecables y un trato humano excepcional. Valoro muchísimo la honestidad médica antes de tomar la decisión."
+            </p>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface">Laura G.</p>
+</div>
+</div>
+</section>
+<!-- 7. SECCIÓN PREGUNTAS FRECUENTES (CONFIANZA) -->
+<section class="py-space-xl" id="preguntas">
+<div class="max-w-3xl mx-auto flex flex-col gap-space-lg">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface text-center">
+          Preguntas frecuentes
+        </h2>
+<div class="flex flex-col gap-space-sm">
+<details class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm group">
+<summary class="flex justify-between items-center cursor-pointer font-label-lg text-label-lg text-on-surface">
+<span>¿Cómo se define el precio y qué incluye la valoración?</span>
+<span class="material-symbols-outlined accordion-icon text-primary transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-sm">
+              Cada paciente tiene una anatomía y objetivos únicos. En la valoración evaluamos tu caso, definimos el plan quirúrgico seguro y te entregamos un presupuesto claro y detallado sin costos ocultos.
+            </p>
+</details>
+<details class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm group">
+<summary class="flex justify-between items-center cursor-pointer font-label-lg text-label-lg text-on-surface">
+<span>¿Cuánto dura el procedimiento y la recuperación?</span>
+<span class="material-symbols-outlined accordion-icon text-primary transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-sm">
+              La duración depende del procedimiento elegido, generalmente entre 1 y 3 horas. Te entregamos una guía clara de cuidados y te acompañamos paso a paso durante tu recuperación.
+            </p>
+</details>
+<details class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm group">
+<summary class="flex justify-between items-center cursor-pointer font-label-lg text-label-lg text-on-surface">
+<span>¿Dónde están ubicados y atienden pacientes de otras ciudades?</span>
+<span class="material-symbols-outlined accordion-icon text-primary transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-sm">
+              Nuestra clínica está ubicada en Bogotá, Colombia. Atendemos pacientes de todo el país y del exterior, ofreciendo valoración inicial virtual para coordinar tu viaje con tranquilidad.
+            </p>
+</details>
+<details class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm group">
+<summary class="flex justify-between items-center cursor-pointer font-label-lg text-label-lg text-on-surface">
+<span>¿Qué formas de pago aceptan?</span>
+<span class="material-symbols-outlined accordion-icon text-primary transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-sm">
+              Aceptamos transferencias bancarias, tarjetas débito y crédito, y te orientamos sobre las opciones disponibles durante tu consulta de valoración.
+            </p>
+</details>
+</div>
+<!-- Bloque destacado -->
+<div class="bg-primary/10 rounded-3xl p-space-lg text-center flex flex-col items-center gap-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración sin compromiso</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+            Resuelve tus dudas directamente con nuestro equipo médico por WhatsApp.
+          </p>
+<a class="inline-flex items-center gap-space-sm bg-primary text-on-primary font-label-lg text-label-lg px-space-lg py-space-sm rounded-full shadow-sm hover:bg-primary-container active:scale-95 transition-all duration-200 mt-space-xs" href="https://wa.me/573105653836" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-lg" data-icon="chat">chat</span>
+            Escribir por WhatsApp
+          </a>
+</div>
+</div>
+</section>
+<!-- 8. SECCIÓN CONTACTO (ACCIÓN) -->
+<section class="py-space-xl" id="contacto">
+<div class="max-w-xl mx-auto bg-surface-container-lowest rounded-3xl p-space-lg md:p-space-xl shadow-md">
+<div class="text-center mb-space-lg">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Agenda tu valoración
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">
+            Déjanos tus datos y te contactaremos para coordinar tu cita.
+          </p>
+</div>
+<form class="flex flex-col gap-space-md" id="contact-form" onsubmit="event.preventDefault(); alert('¡Gracias! Hemos recibido tu solicitud. Pronto nos pondremos en contacto contigo.');">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-space-xs" for="nombre">Nombre</label>
+<input class="w-full rounded-xl border border-outline-variant bg-surface-container-lowest px-space-md py-space-sm font-body-md text-body-md text-on-surface focus:border-primary focus:ring-primary" id="nombre" name="nombre" placeholder="Tu nombre completo" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-space-xs" for="whatsapp">WhatsApp</label>
+<input class="w-full rounded-xl border border-outline-variant bg-surface-container-lowest px-space-md py-space-sm font-body-md text-body-md text-on-surface focus:border-primary focus:ring-primary" id="whatsapp" name="whatsapp" placeholder="+57 300 000 0000" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-space-xs" for="interes">¿Qué te interesa?</label>
+<select class="w-full rounded-xl border border-outline-variant bg-surface-container-lowest px-space-md py-space-sm font-body-md text-body-md text-on-surface focus:border-primary focus:ring-primary" id="interes" name="interes" required="">
+<option value="">Selecciona un procedimiento</option>
+<option value="Contorno Corporal / Lipoescultura">Contorno Corporal / Lipoescultura</option>
+<option value="Cirugía Mamaria">Cirugía Mamaria</option>
+<option value="Cirugía Facial">Cirugía Facial</option>
+<option value="Valoración Integral">Valoración Integral</option>
+</select>
+</div>
+<button class="w-full bg-primary text-on-primary font-label-lg text-label-lg py-space-md rounded-2xl shadow-sm hover:bg-primary-container active:scale-95 transition-all duration-200" type="submit">
+            Quiero mi valoración
+          </button>
+<a class="w-full inline-flex items-center justify-center gap-space-sm bg-surface-container-low text-primary border border-primary/30 font-label-lg text-label-lg py-space-md rounded-2xl hover:bg-surface-container active:scale-95 transition-all duration-200" href="https://wa.me/573105653836" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-xl" data-icon="chat">chat</span>
+            Hablar por WhatsApp
+          </a>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center mt-space-xs">
+            Tus datos son confidenciales y se utilizan únicamente para coordinar tu valoración médica en ALMO Clinic.
+          </p>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="docked full-width bg-surface-container-low flat no shadows">
+<div class="flex flex-col items-center text-center w-full px-space-md py-space-xl mb-space-xl md:mb-0 gap-space-md max-w-6xl mx-auto">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary" data-icon="spa">spa</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">ALMO Clinic</span>
+</div>
+<div class="flex flex-wrap justify-center gap-space-md">
+<a class="font-label-md text-label-md text-primary hover:text-primary-container transition-colors" href="#inicio">Inicio</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#opiniones">Opiniones</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#contacto">Contacto</a>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        ALMO Clinic · Bogotá, Colombia · Lun–Sáb 8:00 AM – 6:00 PM
+      </p>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Fixed) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 md:hidden flex justify-around items-center px-space-sm py-space-xs bg-surface-container-lowest rounded-t-xl shadow-md">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl px-space-md py-space-xs active:scale-95 transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined text-xl" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-space-md py-space-xs hover:text-primary active:scale-95 transition-all duration-200" href="#servicios">
+<span class="material-symbols-outlined text-xl" data-icon="medical_services">medical_services</span>
+<span class="font-label-sm text-label-sm">Servicios</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-space-md py-space-xs hover:text-primary active:scale-95 transition-all duration-200" href="#opiniones">
+<span class="material-symbols-outlined text-xl" data-icon="reviews">reviews</span>
+<span class="font-label-sm text-label-sm">Opiniones</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-xl px-space-md py-space-xs shadow-sm active:scale-95 transition-all duration-200" href="https://wa.me/573105653836" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-xl" data-icon="chat">chat</span>
+<span class="font-label-sm text-label-sm">WhatsApp</span>
+</a>
+</nav>
+</body></html>

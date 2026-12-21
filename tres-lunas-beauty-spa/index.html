@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es-CO"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tres Lunas Beauty Spa | Spa y Bienestar en Colombia</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-tint": "#006a61",
+            "secondary": "#006780",
+            "background": "#faf9f6",
+            "outline-variant": "#bcc9c6",
+            "outline": "#6d7a77",
+            "surface-bright": "#faf9f6",
+            "on-surface-variant": "#3d4947",
+            "on-tertiary-container": "#f7feff",
+            "on-error": "#ffffff",
+            "primary": "#00685f",
+            "surface-container": "#efeeeb",
+            "surface": "#faf9f6",
+            "on-secondary-fixed-variant": "#004e61",
+            "primary-fixed": "#89f5e7",
+            "tertiary-fixed-dim": "#b2cbd0",
+            "on-primary": "#ffffff",
+            "surface-container-high": "#e9e8e5",
+            "primary-fixed-dim": "#6bd8cb",
+            "secondary-fixed": "#b7eaff",
+            "error": "#ba1a1a",
+            "surface-container-low": "#f4f3f1",
+            "on-secondary-container": "#006077",
+            "inverse-on-surface": "#f2f1ee",
+            "inverse-surface": "#2f312f",
+            "on-primary-container": "#f4fffc",
+            "surface-dim": "#dbdad7",
+            "tertiary-container": "#61797d",
+            "on-secondary-fixed": "#001f28",
+            "on-surface": "#1a1c1a",
+            "tertiary": "#496064",
+            "on-error-container": "#93000a",
+            "on-tertiary": "#ffffff",
+            "secondary-container": "#76dcff",
+            "error-container": "#ffdad6",
+            "on-tertiary-fixed": "#071f23",
+            "on-background": "#1a1c1a",
+            "on-tertiary-fixed-variant": "#344a4f",
+            "surface-container-highest": "#e3e2e0",
+            "on-primary-fixed-variant": "#005049",
+            "secondary-fixed-dim": "#6cd3f7",
+            "surface-container-lowest": "#ffffff",
+            "inverse-primary": "#6bd8cb",
+            "on-secondary": "#ffffff",
+            "surface-variant": "#e3e2e0",
+            "tertiary-fixed": "#cee7ec",
+            "on-primary-fixed": "#00201d",
+            "primary-container": "#008378"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin": "2rem",
+            "space-xl": "2.5rem",
+            "space-lg": "1.5rem",
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "gutter": "1.5rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-md": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"],
+            "display-lg": ["Playfair Display"]
+          },
+          "fontSize": {
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .ambient-shadow {
+      box-shadow: 0 12px 32px -8px rgba(0, 32, 29, 0.06);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 w-full bg-surface-container-lowest/95 backdrop-blur-md shadow-sm">
+<div class="max-w-6xl mx-auto flex justify-between items-center w-full px-space-md py-space-sm">
+<a class="flex items-center gap-space-sm active:scale-95 transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined text-primary" data-icon="spa">spa</span>
+<span class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface">Tres Lunas Beauty Spa</span>
+</a>
+<nav class="hidden md:flex items-center gap-space-lg">
+<a class="font-label-lg text-label-lg text-primary font-semibold" href="#inicio">Inicio</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#opiniones">Opiniones</a>
+<a class="font-label-lg text-label-lg bg-primary text-on-primary px-space-lg py-space-sm rounded-full hover:bg-primary-container transition-colors" href="#contacto">Reservar</a>
+</nav>
+<a class="md:hidden font-label-lg text-label-lg bg-primary/10 text-primary px-space-md py-space-xs rounded-full active:scale-95 transition-all duration-200" href="#contacto">
+        Reservar
+      </a>
+</div>
+</header>
+<main class="max-w-6xl mx-auto px-space-md md:px-margin space-y-space-xl pt-space-lg">
+<!-- 1. ATENCIÓN: Hero -->
+<section class="space-y-space-lg" id="inicio">
+<div class="space-y-space-md">
+<div class="inline-flex items-center gap-space-xs bg-primary/10 text-primary px-space-md py-space-xs rounded-full">
+<span class="material-symbols-outlined text-base" data-icon="verified">verified</span>
+<span class="font-label-md text-label-md">Spa en Colombia • Atención Personalizada</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface">
+          Recupera tu calma, luminosidad y bienestar en un solo lugar
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Rituales faciales, corporales y de relajación diseñados a tu medida en Tres Lunas Beauty Spa, sin afanes y con resultados visibles desde la primera sesión.
+        </p>
+<div class="flex flex-col sm:flex-row gap-space-sm pt-space-xs">
+<a class="inline-flex items-center justify-center gap-space-sm bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg px-space-lg py-space-md rounded-2xl shadow-md active:scale-95 transition-all duration-200" href="https://wa.me/573213325009" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span>Agendar por WhatsApp</span>
+</a>
+<a class="inline-flex items-center justify-center gap-space-sm bg-surface-container-lowest border border-outline-variant text-primary font-label-lg text-label-lg px-space-lg py-space-md rounded-2xl hover:bg-surface-container-low active:scale-95 transition-all duration-200" href="#servicios">
+<span>Ver servicios</span>
+<span class="material-symbols-outlined" data-icon="arrow_downward">arrow_downward</span>
+</a>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-3xl ambient-shadow bg-surface-container">
+<img alt="Interior de Tres Lunas Beauty Spa en Colombia" class="w-full h-[460px] md:h-[540px] object-cover" src="img/08585c340e07.jpg"/>
+</div>
+</section>
+<!-- 2. INTERÉS: Problema -->
+<section id="problema">
+<div class="bg-surface-container-lowest rounded-3xl p-space-lg md:p-space-xl ambient-shadow border border-outline-variant/40">
+<div class="flex items-start gap-space-md">
+<div class="w-11 h-11 rounded-2xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" data-icon="self_improvement">self_improvement</span>
+</div>
+<div class="space-y-space-sm">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-md md:text-headline-md text-on-surface">
+              ¿Sientes que el ritmo diario te pasa factura?
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              El estrés acumulado, la tensión en espalda y cuello, o una piel apagada son señales de que necesitas desconectarte y regalarte un momento de cuidado real. En Tres Lunas Beauty Spa te escuchamos primero para diseñar un ritual a tu medida, sin afanes.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. INTERÉS: Servicios -->
+<section class="space-y-space-lg" id="servicios">
+<div class="space-y-space-xs">
+<span class="font-label-md text-label-md text-primary">Nuestros Rituales</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Rituales pensados para tu cuerpo y tu piel
+        </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg ambient-shadow flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-2xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" data-icon="face_retouching_natural">face_retouching_natural</span>
+</div>
+<div class="space-y-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Limpieza Facial Profunda</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Renueva tu piel, elimina impurezas y devuelve la frescura natural con técnicas suaves y personalizadas.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg ambient-shadow flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-2xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" data-icon="spa">spa</span>
+</div>
+<div class="space-y-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Masaje Terapéutico Descontracturante</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Libera nudos musculares y alivia la carga acumulada en espalda, cuello y hombros.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg ambient-shadow flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-2xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" data-icon="water_drop">water_drop</span>
+</div>
+<div class="space-y-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Ritual de Hidratación y Luminosidad</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Nutrición profunda para recuperar la suavidad, elasticidad y brillo saludable de tu rostro.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg ambient-shadow flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-2xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" data-icon="air">air</span>
+</div>
+<div class="space-y-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Drenaje Linfático</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Estimula la circulación, reduce la retención de líquidos y brinda una sensación inmediata de ligereza.
+            </p>
+</div>
+</div>
+</div>
+<div class="overflow-hidden rounded-3xl ambient-shadow bg-surface-container">
+<img alt="Especialista realizando tratamiento en Tres Lunas Beauty Spa" class="w-full h-[420px] md:h-[480px] object-cover" src="img/d603f0f876cf.jpg"/>
+</div>
+</section>
+<!-- 4. INTERÉS: Proceso -->
+<section class="space-y-space-lg" id="proceso">
+<div class="space-y-space-xs">
+<span class="font-label-md text-label-md text-primary">Tu Experiencia</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Cómo funciona tu visita
+        </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="bg-surface-container-low rounded-2xl p-space-lg space-y-space-sm">
+<span class="inline-block font-headline-md text-headline-md text-primary">01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración inicial</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Conversamos sobre cómo te sientes, qué necesita tu piel o cuerpo y tus objetivos de bienestar.
+          </p>
+</div>
+<div class="bg-surface-container-low rounded-2xl p-space-lg space-y-space-sm">
+<span class="inline-block font-headline-md text-headline-md text-primary">02</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Plan a tu medida</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Elegimos juntos el ritual, la intensidad y los activos ideales para ti, con total claridad.
+          </p>
+</div>
+<div class="bg-surface-container-low rounded-2xl p-space-lg space-y-space-sm">
+<span class="inline-block font-headline-md text-headline-md text-primary">03</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Tu sesión de bienestar</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Disfrutas de un espacio privado y silencioso, diseñado para que salgas renovada y tranquila.
+          </p>
+</div>
+</div>
+</section>
+<!-- 5. DESEO: Beneficios -->
+<section class="space-y-space-lg" id="beneficios">
+<div class="space-y-space-xs">
+<span class="font-label-md text-label-md text-primary">Por qué elegirnos</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          El cuidado que mereces, sin afanes
+        </h2>
+</div>
+<div class="overflow-hidden rounded-3xl ambient-shadow bg-surface-container">
+<img alt="Ambiente sereno y privado en Tres Lunas Beauty Spa" class="w-full h-[400px] md:h-[460px] object-cover" src="img/827ebcf17df3.jpg"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg ambient-shadow flex items-center gap-space-md">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="person_heart">person_heart</span>
+<span class="font-label-lg text-label-lg text-on-surface">Atención 1 a 1 sin afanes</span>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg ambient-shadow flex items-center gap-space-md">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="health_and_safety">health_and_safety</span>
+<span class="font-label-lg text-label-lg text-on-surface">Protocolos seguros e higiene rigurosa</span>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg ambient-shadow flex items-center gap-space-md">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="nights_stay">nights_stay</span>
+<span class="font-label-lg text-label-lg text-on-surface">Ambiente privado y silencioso</span>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg ambient-shadow flex items-center gap-space-md">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="support_agent">support_agent</span>
+<span class="font-label-lg text-label-lg text-on-surface">Seguimiento cercano por WhatsApp</span>
+</div>
+</div>
+<div class="bg-primary text-on-primary rounded-3xl p-space-lg grid grid-cols-1 md:grid-cols-3 gap-space-md text-center">
+<div>
+<p class="font-label-sm text-label-sm opacity-80">Atención</p>
+<p class="font-label-lg text-label-lg">Personalizada 1 a 1</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm opacity-80">Horario</p>
+<p class="font-label-lg text-label-lg">Lun–Sáb 9:00 a.m. – 7:00 p.m.</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm opacity-80">Ubicación</p>
+<p class="font-label-lg text-label-lg">Colombia</p>
+</div>
+</div>
+</section>
+<!-- 6. DESEO / CONFIANZA: Opiniones -->
+<section class="space-y-space-lg" id="opiniones">
+<div class="space-y-space-xs">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Lo que dicen quienes nos visitan
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">
+          Ejemplo: aquí van sus reseñas reales de Google
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<article class="bg-surface-container-lowest rounded-2xl p-space-lg ambient-shadow space-y-space-sm">
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            “Un espacio hermoso y tranquilo. Me hicieron la limpieza facial y sentí la piel súper luminosa desde el primer día.”
+          </p>
+<p class="font-label-md text-label-md text-on-surface">Camila R.</p>
+</article>
+<article class="bg-surface-container-lowest rounded-2xl p-space-lg ambient-shadow space-y-space-sm">
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            “Llegué con mucha tensión en la espalda y el masaje descontracturante fue increíble. Atención muy cálida y sin afanes.”
+          </p>
+<p class="font-label-md text-label-md text-on-surface">Laura M.</p>
+</article>
+<article class="bg-surface-container-lowest rounded-2xl p-space-lg ambient-shadow space-y-space-sm">
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            “Todo impecable, desde la valoración inicial hasta el seguimiento por WhatsApp. Súper recomendado para desconectarse.”
+          </p>
+<p class="font-label-md text-label-md text-on-surface">Valentina G.</p>
+</article>
+</div>
+</section>
+<!-- 7. CONFIANZA: Preguntas Frecuentes -->
+<section class="space-y-space-lg" id="preguntas">
+<div class="space-y-space-xs">
+<span class="font-label-md text-label-md text-primary">Resolvemos tus dudas</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Preguntas frecuentes
+        </h2>
+</div>
+<div class="space-y-space-sm">
+<details class="group bg-surface-container-lowest rounded-2xl p-space-lg ambient-shadow">
+<summary class="flex justify-between items-center cursor-pointer list-none font-label-lg text-label-lg text-on-surface">
+<span>¿Cuál es el valor de los servicios y cómo funciona la valoración?</span>
+<span class="material-symbols-outlined text-primary transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="mt-space-sm font-body-sm text-body-sm text-on-surface-variant">
+            Realizamos una valoración inicial sin compromiso para recomendarte el ritual ideal según tus necesidades y darte el valor exacto antes de iniciar.
+          </p>
+</details>
+<details class="group bg-surface-container-lowest rounded-2xl p-space-lg ambient-shadow">
+<summary class="flex justify-between items-center cursor-pointer list-none font-label-lg text-label-lg text-on-surface">
+<span>¿Cuánto dura cada sesión?</span>
+<span class="material-symbols-outlined text-primary transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="mt-space-sm font-body-sm text-body-sm text-on-surface-variant">
+            Nuestros rituales tienen una duración aproximada entre 60 y 90 minutos, dependiendo del tratamiento elegido y tu ritmo.
+          </p>
+</details>
+<details class="group bg-surface-container-lowest rounded-2xl p-space-lg ambient-shadow">
+<summary class="flex justify-between items-center cursor-pointer list-none font-label-lg text-label-lg text-on-surface">
+<span>¿Dónde están ubicados y cómo agendo?</span>
+<span class="material-symbols-outlined text-primary transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="mt-space-sm font-body-sm text-body-sm text-on-surface-variant">
+            Estamos en Colombia y atendemos con cita previa de lunes a sábado de 9:00 a.m. a 7:00 p.m. Puedes agendar directamente por WhatsApp.
+          </p>
+</details>
+<details class="group bg-surface-container-lowest rounded-2xl p-space-lg ambient-shadow">
+<summary class="flex justify-between items-center cursor-pointer list-none font-label-lg text-label-lg text-on-surface">
+<span>¿Qué formas de pago aceptan?</span>
+<span class="material-symbols-outlined text-primary transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="mt-space-sm font-body-sm text-body-sm text-on-surface-variant">
+            Aceptamos efectivo, transferencias bancarias, Nequi, Daviplata y tarjetas débito o crédito.
+          </p>
+</details>
+</div>
+<div class="bg-surface-container-low rounded-3xl p-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="space-y-space-xs text-center sm:text-left">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración sin compromiso</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Cuéntanos qué buscas y te orientamos por WhatsApp.</p>
+</div>
+<a class="inline-flex items-center justify-center gap-space-sm bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg px-space-lg py-space-md rounded-2xl active:scale-95 transition-all duration-200 shrink-0" href="https://wa.me/573213325009" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span>Hablar por WhatsApp</span>
+</a>
+</div>
+</section>
+<!-- 8. ACCIÓN: Contacto -->
+<section class="bg-surface-container-lowest rounded-3xl p-space-lg md:p-space-xl ambient-shadow space-y-space-lg" id="contacto">
+<div class="space-y-space-xs">
+<span class="font-label-md text-label-md text-primary">Agenda tu cita</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Reserva tu momento de calma
+        </h2>
+</div>
+<form class="space-y-space-md" id="lead-form">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-space-xs" for="nombre">Nombre</label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-space-md py-space-md font-body-md text-body-md focus:border-primary focus:ring-primary" id="nombre" name="nombre" placeholder="Tu nombre completo" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-space-xs" for="whatsapp">WhatsApp</label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-space-md py-space-md font-body-md text-body-md focus:border-primary focus:ring-primary" id="whatsapp" name="whatsapp" placeholder="Ej. 321 332 5009" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-space-xs" for="interes">¿Qué te interesa?</label>
+<select class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-space-md py-space-md font-body-md text-body-md focus:border-primary focus:ring-primary" id="interes" name="interes">
+<option value="Limpieza Facial Profunda">Limpieza Facial Profunda</option>
+<option value="Masaje Terapéutico Descontracturante">Masaje Terapéutico Descontracturante</option>
+<option value="Ritual de Hidratación y Luminosidad">Ritual de Hidratación y Luminosidad</option>
+<option value="Drenaje Linfático">Drenaje Linfático</option>
+<option value="Valoración personalizada">Valoración personalizada</option>
+</select>
+</div>
+<div class="flex flex-col sm:flex-row gap-space-sm pt-space-xs">
+<button class="w-full sm:w-auto flex-1 inline-flex items-center justify-center gap-space-sm bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg px-space-lg py-space-md rounded-2xl shadow-md active:scale-95 transition-all duration-200" type="submit">
+<span>Quiero mi valoración</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-space-sm bg-surface-container-low border border-outline-variant text-primary font-label-lg text-label-lg px-space-lg py-space-md rounded-2xl active:scale-95 transition-all duration-200" href="https://wa.me/573213325009" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span>WhatsApp directo</span>
+</a>
+</div>
+</form>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Aviso de privacidad: Al enviar tus datos autorizas a Tres Lunas Beauty Spa para contactarte y gestionar tu cita, conforme a la Ley 1581 de 2012 de protección de datos personales en Colombia.
+      </p>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low mt-space-xl flex flex-col items-center text-center gap-space-sm px-space-md py-space-xl mb-space-xl md:mb-0">
+<p class="font-headline-sm text-headline-sm text-on-surface">Tres Lunas Beauty Spa</p>
+<div class="flex flex-wrap justify-center gap-space-md">
+<a class="font-label-md text-label-md text-primary font-semibold" href="#inicio">Inicio</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary" href="#servicios">Servicios</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary" href="#opiniones">Opiniones</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary" href="#contacto">Reservar</a>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+      © 2025 Tres Lunas Beauty Spa · Colombia · Lun–Sáb 9:00 a.m. – 7:00 p.m.
+    </p>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 md:hidden bg-surface-container-lowest shadow-md rounded-t-xl flex justify-around items-center px-space-sm py-space-xs">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl px-space-md py-space-xs active:scale-95 transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined text-xl" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-space-md py-space-xs hover:text-on-surface active:scale-95 transition-all duration-200" href="#servicios">
+<span class="material-symbols-outlined text-xl" data-icon="spa">spa</span>
+<span class="font-label-sm text-label-sm">Servicios</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-space-md py-space-xs hover:text-on-surface active:scale-95 transition-all duration-200" href="#opiniones">
+<span class="material-symbols-outlined text-xl" data-icon="star">star</span>
+<span class="font-label-sm text-label-sm">Opiniones</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-xl px-space-md py-space-xs active:scale-95 transition-all duration-200" href="https://wa.me/573213325009" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-xl" data-icon="chat">chat</span>
+<span class="font-label-sm text-label-sm">WhatsApp</span>
+</a>
+</nav>
+<script>
+    document.getElementById('lead-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const interes = document.getElementById('interes').value;
+      const mensaje = encodeURIComponent(`Hola Tres Lunas Beauty Spa, soy ${nombre} y me interesa agendar una valoración para: ${interes}.`);
+      window.open(`https://wa.me/573213325009?text=${mensaje}`, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body></html>
