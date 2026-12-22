@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es-CO"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Excéls Cirugía Plástica | Cirugía Plástica en Colombia</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary": "#ffffff",
+            "primary-fixed": "#ffdbcc",
+            "outline-variant": "#dac2b7",
+            "outline": "#87736a",
+            "surface-container-high": "#f0e6e1",
+            "surface-bright": "#fff8f5",
+            "on-tertiary-fixed-variant": "#004f58",
+            "surface-container-highest": "#eae1db",
+            "surface-variant": "#eae1db",
+            "on-primary-fixed": "#351000",
+            "on-tertiary": "#ffffff",
+            "tertiary-container": "#007785",
+            "error": "#ba1a1a",
+            "on-surface": "#1f1b18",
+            "on-surface-variant": "#54433c",
+            "surface-container": "#f6ece7",
+            "primary-container": "#a4572f",
+            "surface-dim": "#e1d8d3",
+            "on-tertiary-fixed": "#001f24",
+            "error-container": "#ffdad6",
+            "secondary-fixed": "#e9e1d8",
+            "inverse-surface": "#342f2c",
+            "on-background": "#1f1b18",
+            "surface": "#fff8f5",
+            "tertiary-fixed-dim": "#7cd3e3",
+            "on-secondary": "#ffffff",
+            "secondary-container": "#e6dfd5",
+            "surface-tint": "#934a23",
+            "tertiary": "#005d68",
+            "on-primary-container": "#ffeae2",
+            "surface-container-lowest": "#ffffff",
+            "inverse-on-surface": "#f9efe9",
+            "on-secondary-fixed-variant": "#4a463f",
+            "on-secondary-container": "#67625a",
+            "secondary": "#635e56",
+            "background": "#fff8f5",
+            "primary-fixed-dim": "#ffb693",
+            "on-primary-fixed-variant": "#75330d",
+            "primary": "#a4572f",
+            "secondary-fixed-dim": "#cdc5bc",
+            "on-secondary-fixed": "#1e1b15",
+            "inverse-primary": "#ffb693",
+            "tertiary-fixed": "#9bf0ff",
+            "on-tertiary-container": "#c8f6ff",
+            "on-error-container": "#93000a",
+            "surface-container-low": "#fcf2ec",
+            "on-error": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "margin": "1.5rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2.5rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem",
+            "gutter": "1.5rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "headline-lg-mobile": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"],
+            "display-lg-mobile": ["Playfair Display"],
+            "title-md": ["Karla"],
+            "label-lg": ["Karla"],
+            "body-md": ["Karla"],
+            "body-sm": ["Karla"],
+            "body-lg": ["Karla"],
+            "display-lg": ["Playfair Display"],
+            "label-sm": ["Karla"],
+            "headline-md": ["Playfair Display"],
+            "headline-sm": ["Playfair Display"]
+          },
+          "fontSize": {
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "title-md": ["18px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "body-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    details > summary {
+      list-style: none;
+    }
+    details > summary::-webkit-details-marker {
+      display: none;
+    }
+    details[open] summary .faq-icon {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased pb-24">
+<!-- 1. SECCIÓN INICIO (ATENCIÓN) -->
+<section class="bg-surface" id="inicio">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 w-full bg-surface/95 backdrop-blur-sm flex justify-between items-center px-4 py-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="spa">spa</span>
+<span class="font-headline-sm text-headline-sm font-semibold text-on-surface tracking-tight">Excéls Cirugía Plástica</span>
+</div>
+<a class="bg-primary text-on-primary font-label-lg text-label-lg px-4 py-2 rounded-lg active:scale-95 transition-all duration-200" href="#contacto">
+        Agendar
+      </a>
+</header>
+<!-- Hero Content -->
+<div class="px-6 pt-4 pb-8 max-w-xl mx-auto">
+<div class="inline-flex items-center gap-1.5 bg-surface-container text-on-surface-variant font-label-sm text-label-sm px-3 py-1.5 rounded-lg mb-4">
+<span class="material-symbols-outlined text-primary text-base" data-icon="verified">verified</span>
+<span>Cirugía Plástica en Colombia · Atención 1 a 1</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-on-surface mb-4">
+        Contorno corporal y facial con proporción anatómica y seguridad clínica
+      </h1>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+        Procedimientos quirúrgicos planificados según tu estructura real, con acompañamiento médico directo desde la valoración hasta tu recuperación.
+      </p>
+<a class="w-full flex items-center justify-center gap-2 bg-primary text-on-primary font-label-lg text-label-lg py-4 px-6 rounded-lg active:scale-95 transition-all duration-200 mb-6" href="https://wa.me/573152617366" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span>Agendar por WhatsApp</span>
+</a>
+<!-- Wide Niche Photo -->
+<div class="w-full rounded-xl overflow-hidden bg-surface-container mb-6">
+<img alt="Consulta médica personalizada en Excéls Cirugía Plástica" class="w-full h-96 object-cover object-top" src="img/hero.jpg"/>
+</div>
+<!-- Credentials Strip -->
+<div class="grid grid-cols-1 gap-3 bg-surface-container-low p-4 rounded-xl border border-outline-variant/40">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="person">person</span>
+<span class="font-label-lg text-label-lg text-on-surface">Atención 1 a 1 con el especialista</span>
+</div>
+<div class="h-px bg-outline-variant/30"></div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="local_hospital">local_hospital</span>
+<span class="font-label-lg text-label-lg text-on-surface">Protocolos en clínicas habilitadas</span>
+</div>
+<div class="h-px bg-outline-variant/30"></div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="health_and_safety">health_and_safety</span>
+<span class="font-label-lg text-label-lg text-on-surface">Seguimiento postoperatorio continuo</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. SECCIÓN PROBLEMA (INTERÉS) -->
+<section class="bg-surface-container-low px-6 py-10" id="problema">
+<div class="max-w-xl mx-auto">
+<span class="font-label-sm text-label-sm text-primary block mb-2">COMPRENDEMOS TUS DUDAS</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-4">
+        Tomar una decisión quirúrgica requiere claridad, no respuestas apresuradas
+      </h2>
+<div class="space-y-4 font-body-md text-body-md text-on-surface-variant">
+<p>
+          Sabemos que el mayor temor al considerar una cirugía plástica es perder la armonía de tus facciones o terminar con resultados que se vean artificiales.
+        </p>
+<p>
+          También entendemos la frustración de recibir consultas rápidas donde no te explican con honestidad los tiempos reales de incapacidad, los cuidados postoperatorios o qué procedimiento se adapta verdaderamente a tu anatomía.
+        </p>
+</div>
+</div>
+</section>
+<!-- 3. SECCIÓN SERVICIOS (INTERÉS) -->
+<section class="bg-surface px-6 py-10" id="servicios">
+<div class="max-w-xl mx-auto">
+<span class="font-label-sm text-label-sm text-primary block mb-2">PROCEDIMIENTOS</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-6">
+        Cirugía plástica planificada según tu anatomía
+      </h2>
+<!-- Real Service Photo -->
+<div class="w-full rounded-xl overflow-hidden bg-surface-container mb-6">
+<img alt="Valoración facial y planificación quirúrgica en Excéls Cirugía Plástica" class="w-full h-80 object-cover object-center" src="img/foto1.jpg"/>
+</div>
+<!-- 4 Treatment Cards -->
+<div class="grid grid-cols-1 gap-4">
+<div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/40">
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="accessibility_new">accessibility_new</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface mb-1">Contorno Corporal / Lipoescultura</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Definición de cintura, abdomen y espalda respetando tus proporciones musculares para una silueta equilibrada.
+              </p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/40">
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="favorite">favorite</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface mb-1">Cirugía Mamaria</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Aumento, levantamiento o reducción mamaria diseñada según el ancho de tu tórax y la calidad de tu piel.
+              </p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/40">
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="face">face</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface mb-1">Cirugía Facial</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Rinoplastia, blefaroplastia y rejuvenecimiento facial enfocados en mantener tu expresión y rasgos propios.
+              </p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/40">
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="clinical_notes">clinical_notes</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface mb-1">Valoración Integral</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Evaluación médica completa para resolver dudas, revisar tu historial clínico y trazar un plan realista.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. SECCIÓN PROCESO (INTERÉS) -->
+<section class="bg-surface-container-low px-6 py-10" id="proceso">
+<div class="max-w-xl mx-auto">
+<span class="font-label-sm text-label-sm text-primary block mb-2">TU RUTA MÉDICA</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-6">
+        Cómo funciona tu proceso en 3 pasos
+      </h2>
+<div class="space-y-4">
+<div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/40 flex gap-4 items-start">
+<span class="font-headline-md text-headline-md text-primary shrink-0">01</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface mb-1">Valoración inicial</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Escuchamos tus objetivos, evaluamos tu estructura anatómica y revisamos tus antecedentes médicos sin afanes.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/40 flex gap-4 items-start">
+<span class="font-headline-md text-headline-md text-primary shrink-0">02</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface mb-1">Plan quirúrgico a medida</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Definimos el procedimiento exacto, la clínica habilitada, los exámenes prequirúrgicos y tu cronograma de recuperación.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/40 flex gap-4 items-start">
+<span class="font-headline-md text-headline-md text-primary shrink-0">03</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface mb-1">Acompañamiento continuo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Seguimiento cercano en tus controles postoperatorios para cuidar tu cicatrización y resolver cualquier inquietud.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. SECCIÓN BENEFICIOS (DESEO) -->
+<section class="bg-surface px-6 py-10" id="beneficios">
+<div class="max-w-xl mx-auto">
+<span class="font-label-sm text-label-sm text-primary block mb-2">POR QUÉ ELEGIRNOS</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-6">
+        Respaldo clínico y trato humano en cada etapa
+      </h2>
+<!-- Place Photo -->
+<div class="w-full rounded-xl overflow-hidden bg-surface-container mb-6">
+<img alt="Instalaciones de Excéls Cirugía Plástica en Colombia" class="w-full h-80 object-cover object-center" src="img/950dafc10a99.jpg"/>
+</div>
+<!-- 4 Differentials -->
+<div class="grid grid-cols-1 gap-4 mb-6">
+<div class="flex items-start gap-3 p-4 bg-surface-container-low rounded-xl">
+<span class="material-symbols-outlined text-primary mt-0.5" data-icon="architecture">architecture</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Enfoque anatómico</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Respetamos la proporción de tu cuerpo y rostro para evitar excesos.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 p-4 bg-surface-container-low rounded-xl">
+<span class="material-symbols-outlined text-primary mt-0.5" data-icon="verified_user">verified_user</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Seguridad clínica</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Operamos únicamente en clínicas habilitadas con protocolos rigurosos.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 p-4 bg-surface-container-low rounded-xl">
+<span class="material-symbols-outlined text-primary mt-0.5" data-icon="handshake">handshake</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Trato humano directo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Comunicación clara y honesta directamente con tu cirujano.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 p-4 bg-surface-container-low rounded-xl">
+<span class="material-symbols-outlined text-primary mt-0.5" data-icon="monitoring">monitoring</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Seguimiento cercano</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Acompañamiento constante desde el primer día hasta tu alta médica.</p>
+</div>
+</div>
+</div>
+<!-- Metrics Strip -->
+<div class="bg-surface-container p-4 rounded-xl border border-outline-variant/40 flex flex-col gap-3">
+<div class="flex justify-between items-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Atención</span>
+<span class="font-label-lg text-label-lg text-on-surface">Personalizada 1 a 1</span>
+</div>
+<div class="h-px bg-outline-variant/40"></div>
+<div class="flex justify-between items-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Horario</span>
+<span class="font-label-lg text-label-lg text-on-surface">Lun–Sáb 8:00 a.m. – 6:00 p.m.</span>
+</div>
+<div class="h-px bg-outline-variant/40"></div>
+<div class="flex justify-between items-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Ubicación</span>
+<span class="font-label-lg text-label-lg text-on-surface">Colombia</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. SECCIÓN OPINIONES (DESEO / CONFIANZA) -->
+<section class="bg-surface-container-low px-6 py-10" id="opiniones">
+<div class="max-w-xl mx-auto">
+<span class="font-label-sm text-label-sm text-primary block mb-2">EXPERIENCIAS</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-1">
+        Lo que valoran nuestros pacientes
+      </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic mb-6">
+        Ejemplo: aquí van sus reseñas reales de Google
+      </p>
+<div class="space-y-4">
+<div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/40">
+<div class="flex items-center gap-0.5 text-primary mb-2">
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3">
+            "Desde la primera consulta me explicaron todo con mucha paciencia y realismo. Me sentí acompañada en cada control postoperatorio."
+          </p>
+<span class="font-label-lg text-label-lg text-on-surface">Camila R. · Contorno Corporal</span>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/40">
+<div class="flex items-center gap-0.5 text-primary mb-2">
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3">
+            "Tenía mucho miedo de que mi nariz cambiara demasiado. El resultado respetó mis facciones y la recuperación fue exactamente como me indicaron."
+          </p>
+<span class="font-label-lg text-label-lg text-on-surface">Andrés M. · Cirugía Facial</span>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/40">
+<div class="flex items-center gap-0.5 text-primary mb-2">
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3">
+            "Excelente atención humana y profesionalismo. La clínica es muy tranquila y siempre estuvieron pendientes de mi evolución."
+          </p>
+<span class="font-label-lg text-label-lg text-on-surface">Laura G. · Cirugía Mamaria</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. SECCIÓN PREGUNTAS FRECUENTES (CONFIANZA) -->
+<section class="bg-surface px-6 py-10" id="preguntas">
+<div class="max-w-xl mx-auto">
+<span class="font-label-sm text-label-sm text-primary block mb-2">PREGUNTAS FRECUENTES</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-6">
+        Resolvemos tus inquietudes principales
+      </h2>
+<div class="space-y-3 mb-6">
+<details class="bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-4">
+<summary class="flex justify-between items-center cursor-pointer font-title-md text-title-md text-on-surface">
+<span>¿Cómo se define el precio y qué incluye la valoración?</span>
+<span class="material-symbols-outlined text-primary faq-icon transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-3 pt-3 border-t border-outline-variant/30">
+            El presupuesto depende de la complejidad de tu caso y del tiempo quirúrgico requerido. En la valoración evaluamos tu anatomía, definimos el plan médico y te entregamos un desglose claro que incluye honorarios, clínica y controles.
+          </p>
+</details>
+<details class="bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-4">
+<summary class="flex justify-between items-center cursor-pointer font-title-md text-title-md text-on-surface">
+<span>¿Cuánto dura el procedimiento y la recuperación?</span>
+<span class="material-symbols-outlined text-primary faq-icon transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-3 pt-3 border-t border-outline-variant/30">
+            La mayoría de procedimientos toman entre 1.5 y 4 horas. El retorno a actividades administrativas suele darse entre 7 y 14 días, según tu evolución y el tipo de cirugía realizada.
+          </p>
+</details>
+<details class="bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-4">
+<summary class="flex justify-between items-center cursor-pointer font-title-md text-title-md text-on-surface">
+<span>¿Dónde están ubicados y atienden pacientes de otras ciudades?</span>
+<span class="material-symbols-outlined text-primary faq-icon transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-3 pt-3 border-t border-outline-variant/30">
+            Atendemos en Colombia. Si viajas desde otra ciudad o país, coordinamos tu valoración inicial de forma virtual para planificar tu estadía y tus controles presenciales con anticipación.
+          </p>
+</details>
+<details class="bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-4">
+<summary class="flex justify-between items-center cursor-pointer font-title-md text-title-md text-on-surface">
+<span>¿Qué formas de pago aceptan?</span>
+<span class="material-symbols-outlined text-primary faq-icon transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-3 pt-3 border-t border-outline-variant/30">
+            Aceptamos transferencias bancarias, tarjetas débito y crédito, y pagos programados previos a la fecha de tu cirugía.
+          </p>
+</details>
+</div>
+<!-- Highlighted Block -->
+<div class="bg-surface-container p-5 rounded-xl border border-primary/30 text-center">
+<span class="material-symbols-outlined text-primary text-3xl mb-2" data-icon="event_available">event_available</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Valoración sin compromiso</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Resuelve tus dudas médicas directamente con nuestro equipo antes de tomar cualquier decisión.
+        </p>
+</div>
+</div>
+</section>
+<!-- 8. SECCIÓN CONTACTO (ACCIÓN) -->
+<section class="bg-surface-container-low px-6 py-10" id="contacto">
+<div class="max-w-xl mx-auto">
+<span class="font-label-sm text-label-sm text-primary block mb-2">AGENDA TU CITA</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-2">
+        Solicita tu valoración médica
+      </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">
+        Déjanos tus datos y te contactaremos para coordinar tu cita en el horario que prefieras.
+      </p>
+<form action="#" class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/40 space-y-4 mb-4" method="POST">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="nombre">Nombre completo</label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-primary" id="nombre" name="nombre" placeholder="Ej. María Fernanda López" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="whatsapp">WhatsApp</label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-primary" id="whatsapp" name="whatsapp" placeholder="Ej. +57 315 000 0000" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="interes">¿Qué te interesa?</label>
+<select class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-primary" id="interes" name="interes">
+<option value="Contorno Corporal / Lipoescultura">Contorno Corporal / Lipoescultura</option>
+<option value="Cirugía Mamaria">Cirugía Mamaria</option>
+<option value="Cirugía Facial">Cirugía Facial</option>
+<option value="Valoración Integral">Valoración Integral</option>
+</select>
+</div>
+<button class="w-full bg-primary text-on-primary font-label-lg text-label-lg py-4 px-6 rounded-lg active:scale-95 transition-all duration-200" type="submit">
+          Quiero mi valoración
+        </button>
+</form>
+<a class="w-full flex items-center justify-center gap-2 border border-primary text-primary bg-surface-container-lowest font-label-lg text-label-lg py-3.5 px-6 rounded-lg active:scale-95 transition-all duration-200 mb-4" href="https://wa.me/573152617366" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span>Escribir directo por WhatsApp</span>
+</a>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center">
+        Tus datos son confidenciales y se utilizan únicamente para coordinar tu valoración médica en Excéls Cirugía Plástica.
+      </p>
+</div>
+</section>
+<!-- FOOTER -->
+<footer class="bg-surface-container-low flex flex-col items-center text-center w-full px-6 py-8 pb-24 gap-4 border-t border-outline-variant/30">
+<div>
+<p class="font-headline-sm text-headline-sm text-on-surface">Excéls Cirugía Plástica</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Colombia · Lun - Sáb: 8:00 AM - 6:00 PM</p>
+</div>
+<div class="flex flex-wrap justify-center gap-4 font-label-sm text-label-sm text-on-surface-variant">
+<a class="hover:text-primary underline-offset-4 hover:underline" href="#contacto">Política de Privacidad</a>
+<a class="hover:text-primary underline-offset-4 hover:underline" href="#contacto">Términos y Condiciones</a>
+<a class="hover:text-primary underline-offset-4 hover:underline" href="#beneficios">Certificaciones Médicas</a>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+      © 2025 Excéls Cirugía Plástica Colombia. Todos los derechos reservados.
+    </p>
+</footer>
+<!-- MENÚ INFERIOR FIJO OBLIGATORIO -->
+<nav class="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-surface-container-lowest shadow-md flex justify-around items-center px-2 py-2">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl px-3 py-1.5 active:scale-95 transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined text-xl" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-container hover:text-on-surface rounded-xl active:scale-95 transition-all duration-200" href="#servicios">
+<span class="material-symbols-outlined text-xl" data-icon="medical_services">medical_services</span>
+<span class="font-label-sm text-label-sm">Servicios</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-container hover:text-on-surface rounded-xl active:scale-95 transition-all duration-200" href="#opiniones">
+<span class="material-symbols-outlined text-xl" data-icon="star">star</span>
+<span class="font-label-sm text-label-sm">Opiniones</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#25D366] text-white rounded-xl px-3 py-1.5 active:scale-95 transition-all duration-200" href="https://wa.me/573152617366" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-xl" data-icon="chat">chat</span>
+<span class="font-label-sm text-label-sm">WhatsApp</span>
+</a>
+</nav>
+</body></html>

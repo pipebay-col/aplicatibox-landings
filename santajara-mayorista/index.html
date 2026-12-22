@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Santajara Mayorista | Ecommerce Mayorista en Colombia</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,600&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary": "#1F4D3A",
+            "secondary": "#615e55",
+            "surface": "#faf9f5",
+            "secondary-container": "#e8e2d6",
+            "error": "#ba1a1a",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#e9e8e4",
+            "inverse-on-surface": "#f2f1ed",
+            "inverse-surface": "#2f312e",
+            "surface-tint": "#3a6753",
+            "secondary-fixed": "#e8e2d6",
+            "surface-container-low": "#f4f4f0",
+            "error-container": "#ffdad6",
+            "on-tertiary": "#ffffff",
+            "primary-fixed-dim": "#a1d1b8",
+            "on-secondary-container": "#68645b",
+            "inverse-primary": "#a1d1b8",
+            "on-tertiary-fixed": "#350f0f",
+            "surface-bright": "#faf9f5",
+            "surface-container-highest": "#e3e2df",
+            "on-primary-container": "#8dbda4",
+            "outline": "#717973",
+            "on-primary-fixed": "#002114",
+            "surface-container": "#efeeea",
+            "on-error-container": "#93000a",
+            "outline-variant": "#c0c9c2",
+            "on-primary-fixed-variant": "#214f3c",
+            "on-secondary-fixed": "#1d1c14",
+            "tertiary-fixed": "#ffdad8",
+            "on-surface": "#1b1c1a",
+            "on-secondary-fixed-variant": "#49473e",
+            "surface-variant": "#e3e2df",
+            "surface-dim": "#dbdad6",
+            "on-primary": "#ffffff",
+            "on-error": "#ffffff",
+            "tertiary-fixed-dim": "#fab5b3",
+            "on-secondary": "#ffffff",
+            "on-tertiary-fixed-variant": "#693938",
+            "on-background": "#1b1c1a",
+            "on-surface-variant": "#414944",
+            "on-tertiary-container": "#e3a29f",
+            "primary-fixed": "#bceed3",
+            "primary-container": "#1f4d3a",
+            "tertiary": "#4c2121",
+            "tertiary-container": "#673736",
+            "background": "#faf9f5",
+            "secondary-fixed-dim": "#cbc6bb"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin": "1.5rem",
+            "space-xl": "2.5rem",
+            "space-lg": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-md": "1rem",
+            "space-xs": "0.25rem",
+            "gutter": "1.25rem"
+          },
+          "fontFamily": {
+            "headline-xl-mobile": ["Cormorant"],
+            "headline-lg-mobile": ["Cormorant"],
+            "headline-lg": ["Cormorant"],
+            "headline-xl": ["Cormorant"],
+            "body-sm": ["DM Sans"],
+            "headline-md": ["Cormorant"],
+            "body-lg": ["DM Sans"],
+            "label-lg": ["DM Sans"],
+            "body-md": ["DM Sans"],
+            "headline-sm": ["Cormorant"],
+            "label-md": ["DM Sans"],
+            "label-sm": ["DM Sans"]
+          },
+          "fontSize": {
+            "headline-xl-mobile": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-lg": ["36px", { "lineHeight": "42px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "headline-xl": ["48px", { "lineHeight": "54px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-md": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-sm": ["22px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 w-full bg-surface/95 backdrop-blur-sm shadow-sm">
+<div class="max-w-7xl mx-auto flex justify-between items-center w-full px-4 py-3 md:px-6">
+<a class="flex items-center gap-2.5 text-primary active:scale-95 transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined text-primary" data-icon="storefront">storefront</span>
+<span class="text-headline-sm font-headline-sm font-semibold text-primary tracking-tight">Santajara Mayorista</span>
+</a>
+<!-- Desktop Navigation -->
+<nav aria-label="Navegación principal" class="hidden md:flex items-center gap-6">
+<a class="text-label-lg font-label-lg text-primary font-semibold hover:text-primary-container transition-colors" href="#inicio">Inicio</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#opiniones">Opiniones</a>
+<a class="inline-flex items-center gap-2 bg-primary text-on-primary px-4 py-2 rounded-lg text-label-lg font-label-lg hover:bg-primary-container active:scale-95 transition-all duration-200" href="https://wa.me/573157265774" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]" data-icon="chat">chat</span>
+<span>WhatsApp</span>
+</a>
+</nav>
+<!-- Mobile Trailing Icon -->
+<a aria-label="Solicitar pedido mayorista" class="md:hidden p-2 rounded-lg text-primary hover:bg-surface-container-low active:scale-95 transition-all duration-200" href="#contacto">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</a>
+</div>
+</header>
+<main>
+<!-- 1. SECCIÓN INICIO (ATENCIÓN) -->
+<section class="px-4 pt-6 pb-12 md:px-6 md:pt-12 md:pb-16 max-w-7xl mx-auto" id="inicio">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<div class="lg:col-span-6 space-y-5">
+<div class="inline-flex items-center gap-2 bg-secondary-container text-primary px-3 py-1.5 rounded-lg">
+<span class="material-symbols-outlined text-[16px]" data-icon="verified">verified</span>
+<span class="font-label-md text-label-md">Ecommerce Mayorista • Envíos a Toda Colombia</span>
+</div>
+<h1 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-on-surface">
+            Surte tu tienda con inventario mayorista confiable y margen real
+          </h1>
+<p class="font-body-md text-body-md md:font-body-lg md:text-body-lg text-on-surface-variant">
+            Catálogo curado de alta rotación, precios directos por volumen y despacho ágil desde Colombia.
+          </p>
+<div class="pt-1 flex flex-col sm:flex-row gap-3">
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-primary text-on-primary px-6 py-4 rounded-lg font-label-lg text-label-lg shadow-sm hover:opacity-95 active:scale-95 transition-all duration-200" href="https://wa.me/573157265774" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]" data-icon="chat">chat</span>
+<span>Agendar por WhatsApp</span>
+</a>
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-secondary-container text-primary px-6 py-4 rounded-lg font-label-lg text-label-lg hover:bg-surface-container-high active:scale-95 transition-all duration-200" href="#servicios">
+<span>Ver líneas mayoristas</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_downward">arrow_downward</span>
+</a>
+</div>
+</div>
+<!-- Grilla 2x2 de 4 productos -->
+<div class="lg:col-span-6">
+<div class="grid grid-cols-2 gap-3 md:gap-4">
+<!-- Tarjeta 1 -->
+<article class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl overflow-hidden flex flex-col">
+<div class="aspect-square w-full bg-secondary-container/40 overflow-hidden">
+<img alt="Hogar &amp; Bienestar" class="w-full h-full object-cover" src="img/fd4408e2fa92.jpg"/>
+</div>
+<div class="p-3">
+<span class="inline-block font-label-sm text-label-sm text-primary bg-secondary-container px-2 py-0.5 rounded mb-1.5">Alta rotación</span>
+<h2 class="font-label-lg text-label-lg text-on-surface">Hogar &amp; Bienestar</h2>
+</div>
+</article>
+<!-- Tarjeta 2 -->
+<article class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl overflow-hidden flex flex-col">
+<div class="aspect-square w-full bg-secondary-container/40 overflow-hidden">
+<img alt="Marroquinería &amp; Moda" class="w-full h-full object-cover" src="img/d3d05ed93233.jpg"/>
+</div>
+<div class="p-3">
+<span class="inline-block font-label-sm text-label-sm text-primary bg-secondary-container px-2 py-0.5 rounded mb-1.5">Margen directo</span>
+<h2 class="font-label-lg text-label-lg text-on-surface">Marroquinería &amp; Moda</h2>
+</div>
+</article>
+<!-- Tarjeta 3 -->
+<article class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl overflow-hidden flex flex-col">
+<div class="aspect-square w-full bg-secondary-container/40 overflow-hidden">
+<img alt="Despacho por Volumen" class="w-full h-full object-cover" src="img/fb684cf8ab41.jpg"/>
+</div>
+<div class="p-3">
+<span class="inline-block font-label-sm text-label-sm text-primary bg-secondary-container px-2 py-0.5 rounded mb-1.5">Envío nacional</span>
+<h2 class="font-label-lg text-label-lg text-on-surface">Despacho por Volumen</h2>
+</div>
+</article>
+<!-- Tarjeta 4 -->
+<article class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl overflow-hidden flex flex-col">
+<div class="aspect-square w-full bg-secondary-container/40 overflow-hidden">
+<img alt="Pedidos Curados" class="w-full h-full object-cover" src="img/cada9eb53ea3.jpg"/>
+</div>
+<div class="p-3">
+<span class="inline-block font-label-sm text-label-sm text-primary bg-secondary-container px-2 py-0.5 rounded mb-1.5">A tu medida</span>
+<h2 class="font-label-lg text-label-lg text-on-surface">Pedidos Curados</h2>
+</div>
+</article>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. SECCIÓN PROBLEMA (INTERÉS) -->
+<section class="bg-secondary-container/60 py-12 px-4 md:px-6" id="problema">
+<div class="max-w-4xl mx-auto space-y-4">
+<div class="inline-flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-[20px]" data-icon="error_outline">error_outline</span>
+<span class="font-label-md text-label-md">El reto del comprador mayorista</span>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          ¿Cansado de proveedores que incumplen o mercancía que no rota?
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Sabemos lo frustrante que es invertir tu capital en inventario que se queda estancado en vitrina o lidiar con precios poco claros que cambian sin aviso. En Colombia, muchos negocios pierden ventas valiosas por demoras en el despacho y falta de respaldo cuando más necesitan reponer mercancía rápido.
+        </p>
+<p class="font-body-md text-body-md text-on-surface font-medium">
+          Tu negocio merece un socio comercial transparente, con stock real y tiempos de entrega que sí se cumplen.
+        </p>
+</div>
+</section>
+<!-- 3. SECCIÓN SERVICIOS (INTERÉS) -->
+<section class="py-12 px-4 md:px-6 max-w-7xl mx-auto" id="servicios">
+<div class="space-y-3 mb-8">
+<span class="font-label-md text-label-md text-primary">Nuestras soluciones</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Soluciones mayoristas diseñadas para tu negocio
+        </h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+<!-- Foto real del servicio -->
+<div class="lg:col-span-5">
+<div class="rounded-xl overflow-hidden border border-outline-variant/40 bg-surface-container-lowest aspect-[4/5] max-h-[460px] w-full">
+<img alt="Asesora comercial verificando pedido mayorista en Santajara Mayorista" class="w-full h-full object-cover" src="img/cada9eb53ea3.jpg"/>
+</div>
+</div>
+<!-- 4 tarjetas de servicios -->
+<div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-5 space-y-2.5">
+<div class="w-10 h-10 rounded-lg bg-secondary-container text-primary flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Venta Mayorista por Volumen</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Precios escalonados transparentes desde el primer pedido para proteger tu margen de ganancia.</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-5 space-y-2.5">
+<div class="w-10 h-10 rounded-lg bg-secondary-container text-primary flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="trending_up">trending_up</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Catálogo Curado de Alta Rotación</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Productos probados en el mercado colombiano para venta rápida en tienda física o digital.</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-5 space-y-2.5">
+<div class="w-10 h-10 rounded-lg bg-secondary-container text-primary flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="tune">tune</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Armado de Pedidos a Medida</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Diseñamos combos surtidos según tu presupuesto, ciudad y perfil de clientes.</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-5 space-y-2.5">
+<div class="w-10 h-10 rounded-lg bg-secondary-container text-primary flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="local_shipping">local_shipping</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Despacho Nacional Seguro</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Envíos empacados con cuidado y número de guía rastreable a todo el país.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. SECCIÓN PROCESO (INTERÉS) -->
+<section class="bg-surface-container-low py-12 px-4 md:px-6" id="proceso">
+<div class="max-w-7xl mx-auto">
+<div class="space-y-2 mb-8">
+<span class="font-label-md text-label-md text-primary">Proceso ágil</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Cómo funciona tu pedido en 3 pasos
+          </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-5 space-y-3">
+<span class="inline-block font-headline-md text-headline-md text-primary">01.</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Nos escribes por WhatsApp o dejas tus datos con el tipo de mercancía y presupuesto que buscas.
+            </p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-5 space-y-3">
+<span class="inline-block font-headline-md text-headline-md text-primary">02.</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Plan a tu medida</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Te enviamos catálogo actualizado, precios por volumen y opciones de surtido.
+            </p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-5 space-y-3">
+<span class="inline-block font-headline-md text-headline-md text-primary">03.</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Despacho seguro</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Confirmas tu pedido y lo enviamos empacado y rastreable a cualquier ciudad de Colombia.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. SECCIÓN BENEFICIOS (DESEO) -->
+<section class="py-12 px-4 md:px-6 max-w-7xl mx-auto" id="beneficios">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<div class="lg:col-span-5 order-2 lg:order-1">
+<div class="rounded-xl overflow-hidden border border-outline-variant/40 aspect-[4/5] max-h-[460px] w-full">
+<img alt="Showroom y centro de despacho Santajara Mayorista en Colombia" class="w-full h-full object-cover" src="img/fb684cf8ab41.jpg"/>
+</div>
+</div>
+<div class="lg:col-span-7 order-1 lg:order-2 space-y-6">
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-primary">Respaldo comercial</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+              Por qué elegir a Santajara Mayorista
+            </h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex items-start gap-3 bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-4">
+<span class="material-symbols-outlined text-primary shrink-0" data-icon="check_circle">check_circle</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Stock real verificado</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Inventario disponible listo para alistamiento inmediato.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-4">
+<span class="material-symbols-outlined text-primary shrink-0" data-icon="payments">payments</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Precios directos sin intermediarios</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Márgenes competitivos para que tu negocio crezca.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-4">
+<span class="material-symbols-outlined text-primary shrink-0" data-icon="support_agent">support_agent</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Asesoría comercial 1 a 1</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Acompañamiento real para elegir las referencias adecuadas.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-4">
+<span class="material-symbols-outlined text-primary shrink-0" data-icon="schedule">schedule</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Despachos puntuales</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Cumplimiento en tiempos de entrega a nivel nacional.</p>
+</div>
+</div>
+</div>
+<!-- Franja de métricas -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3 bg-secondary-container rounded-xl p-4">
+<div>
+<span class="block font-label-sm text-label-sm text-on-secondary-container">Atención</span>
+<span class="font-label-lg text-label-lg text-primary">Personalizada 1 a 1</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm text-on-secondary-container">Horario</span>
+<span class="font-label-lg text-label-lg text-primary">Lun–Sáb 8:00 a.m. – 6:00 p.m.</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm text-on-secondary-container">Ubicación</span>
+<span class="font-label-lg text-label-lg text-primary">Colombia</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. SECCIÓN OPINIONES (DESEO/CONFIANZA) -->
+<section class="bg-surface-container-low py-12 px-4 md:px-6" id="opiniones">
+<div class="max-w-7xl mx-auto">
+<div class="space-y-1.5 mb-8">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Lo que dicen quienes surten con nosotros
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">
+            Ejemplo: aquí van sus reseñas reales de Google
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<article class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-5 space-y-3">
+<div aria-label="5 de 5 estrellas" class="flex items-center gap-0.5 text-primary">
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              “Excelente asesoría desde el primer mensaje. Me armaron un surtido de hogar según mi presupuesto y llegó súper bien empacado en 48 horas.”
+            </p>
+<div class="pt-1">
+<p class="font-label-lg text-label-lg text-on-surface">Carolina Mendoza</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Medellín, Antioquia</p>
+</div>
+</article>
+<article class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-5 space-y-3">
+<div aria-label="5 de 5 estrellas" class="flex items-center gap-0.5 text-primary">
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              “Los precios por volumen son muy claros y la mercancía rota rápido en mi tienda. Ya vamos por nuestro cuarto pedido este trimestre.”
+            </p>
+<div class="pt-1">
+<p class="font-label-lg text-label-lg text-on-surface">Andrés Felipe Gómez</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Bogotá D.C.</p>
+</div>
+</article>
+<article class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-5 space-y-3">
+<div aria-label="5 de 5 estrellas" class="flex items-center gap-0.5 text-primary">
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              “Por fin un proveedor mayorista serio en Colombia. Siempre hay stock real y me envían la guía de rastreo el mismo día del despacho.”
+            </p>
+<div class="pt-1">
+<p class="font-label-lg text-label-lg text-on-surface">Valentina Rojas</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Cali, Valle del Cauca</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- 7. SECCIÓN PREGUNTAS FRECUENTES (CONFIANZA) -->
+<section class="py-12 px-4 md:px-6 max-w-4xl mx-auto" id="preguntas">
+<div class="space-y-2 mb-6">
+<span class="font-label-md text-label-md text-primary">Resolvemos tus dudas</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Preguntas frecuentes
+        </h2>
+</div>
+<div class="space-y-3" id="faq-accordion">
+<!-- Pregunta 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl overflow-hidden">
+<button aria-expanded="true" class="faq-trigger w-full flex justify-between items-center p-4 text-left font-label-lg text-label-lg text-on-surface hover:bg-surface-container-low transition-colors" type="button">
+<span>¿Cuál es el monto mínimo de compra y cómo funciona la valoración?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200 rotate-180" data-icon="expand_more">expand_more</span>
+</button>
+<div class="faq-content px-4 pb-4 font-body-sm text-body-sm text-on-surface-variant">
+            Manejamos pedidos mayoristas flexibles adaptados a tu etapa de negocio. En la valoración sin compromiso revisamos tu presupuesto y te recomendamos las líneas con mejor margen.
+          </div>
+</div>
+<!-- Pregunta 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl overflow-hidden">
+<button aria-expanded="false" class="faq-trigger w-full flex justify-between items-center p-4 text-left font-label-lg text-label-lg text-on-surface hover:bg-surface-container-low transition-colors" type="button">
+<span>¿Cuánto tarda el despacho y la entrega en Colombia?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</button>
+<div class="faq-content hidden px-4 pb-4 font-body-sm text-body-sm text-on-surface-variant">
+            Alistamos y despachamos tu pedido en 24 a 48 horas hábiles tras confirmar el pago. El tiempo de tránsito depende de tu ciudad, con entrega rastreable a todo el país.
+          </div>
+</div>
+<!-- Pregunta 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl overflow-hidden">
+<button aria-expanded="false" class="faq-trigger w-full flex justify-between items-center p-4 text-left font-label-lg text-label-lg text-on-surface hover:bg-surface-container-low transition-colors" type="button">
+<span>¿Dónde están ubicados y hacen envíos nacionales?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</button>
+<div class="faq-content hidden px-4 pb-4 font-body-sm text-body-sm text-on-surface-variant">
+            Operamos desde Colombia con cobertura logística en ciudades principales y municipios intermedios a través de transportadoras aliadas certificadas.
+          </div>
+</div>
+<!-- Pregunta 4 -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl overflow-hidden">
+<button aria-expanded="false" class="faq-trigger w-full flex justify-between items-center p-4 text-left font-label-lg text-label-lg text-on-surface hover:bg-surface-container-low transition-colors" type="button">
+<span>¿Qué formas de pago aceptan?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</button>
+<div class="faq-content hidden px-4 pb-4 font-body-sm text-body-sm text-on-surface-variant">
+            Aceptamos transferencias bancarias, PSE, Nequi, Daviplata y pagos electrónicos seguros para agilizar tu facturación y despacho.
+          </div>
+</div>
+</div>
+<!-- Bloque destacado de garantía -->
+<div class="mt-6 bg-secondary-container border border-primary/20 rounded-xl p-5 flex items-start gap-3.5">
+<span class="material-symbols-outlined text-primary shrink-0 mt-0.5" data-icon="verified_user">verified_user</span>
+<div class="space-y-1">
+<h3 class="font-headline-sm text-headline-sm text-primary">Valoración sin compromiso</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Te asesoramos por WhatsApp sobre referencias, márgenes y cantidades antes de comprar, para que inviertas con total seguridad.
+          </p>
+</div>
+</div>
+</section>
+<!-- 8. SECCIÓN CONTACTO (ACCIÓN) -->
+<section class="bg-secondary-container/60 py-12 px-4 md:px-6" id="contacto">
+<div class="max-w-xl mx-auto bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-6 md:p-8 shadow-sm space-y-6">
+<div class="space-y-2 text-center">
+<span class="font-label-md text-label-md text-primary">Empieza hoy</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Solicita tu valoración mayorista hoy
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Déjanos tus datos y recibe nuestro catálogo actualizado con precios por volumen.
+          </p>
+</div>
+<form class="space-y-4" id="lead-form">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="nombre">Nombre</label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface px-3.5 py-2.5 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-primary" id="nombre" name="nombre" placeholder="Ej. Laura Martínez" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="whatsapp">WhatsApp</label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface px-3.5 py-2.5 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-primary" id="whatsapp" name="whatsapp" placeholder="Ej. 315 726 5774" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="interes">¿Qué te interesa?</label>
+<select class="w-full rounded-lg border border-outline-variant bg-surface px-3.5 py-2.5 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-primary" id="interes" name="interes" required="">
+<option disabled="" selected="" value="">Selecciona una línea mayorista</option>
+<option value="Hogar &amp; Bienestar">Hogar &amp; Bienestar</option>
+<option value="Marroquinería &amp; Moda">Marroquinería &amp; Moda</option>
+<option value="Despacho por Volumen">Despacho por Volumen</option>
+<option value="Pedidos Curados a Medida">Pedidos Curados a Medida</option>
+</select>
+</div>
+<div class="pt-2 space-y-3">
+<button class="w-full bg-primary text-on-primary py-3.5 px-6 rounded-lg font-label-lg text-label-lg hover:bg-primary-container active:scale-95 transition-all duration-200" type="submit">
+              Quiero mi valoración
+            </button>
+<a class="w-full inline-flex items-center justify-center gap-2 bg-secondary-container text-primary py-3.5 px-6 rounded-lg font-label-lg text-label-lg hover:bg-surface-container-high active:scale-95 transition-all duration-200" href="https://wa.me/573157265774" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]" data-icon="chat">chat</span>
+<span>Hablar por WhatsApp</span>
+</a>
+</div>
+<div class="hidden rounded-lg bg-primary-fixed text-on-primary-fixed p-3 font-body-sm text-body-sm text-center" id="form-feedback">
+            ¡Gracias! Redirigiendo a WhatsApp para completar tu valoración mayorista.
+          </div>
+<p class="font-label-sm text-label-sm text-on-surface-variant text-center pt-1">
+            Al enviar tus datos autorizas el tratamiento de tu información conforme a la Ley 1581 de 2012 de protección de datos en Colombia.
+          </p>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low text-on-surface-variant">
+<div class="max-w-7xl mx-auto flex flex-col gap-4 w-full px-4 py-8 pb-24 md:pb-10 md:px-6">
+<div class="flex flex-col md:flex-row md:justify-between md:items-center gap-4">
+<div>
+<span class="text-headline-sm font-headline-sm font-semibold text-primary">Santajara Mayorista</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Colombia • Horario: Lun–Sáb 8:00 a.m. – 6:00 p.m.
+          </p>
+</div>
+<div class="flex flex-wrap gap-x-5 gap-y-2">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary hover:underline transition-colors duration-200" href="#preguntas">Términos y Condiciones</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary hover:underline transition-colors duration-200" href="#contacto">Política de Privacidad</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary hover:underline transition-colors duration-200" href="#servicios">Envíos Mayoristas</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary hover:underline transition-colors duration-200" href="https://wa.me/573157265774" rel="noopener noreferrer" target="_blank">Contacto</a>
+</div>
+</div>
+<div class="pt-2">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          © 2025 Santajara Mayorista. Todos los derechos reservados. Colombia.
+        </p>
+</div>
+</div>
+</footer>
+<!-- Menú inferior FIJO tipo app nativa (Móvil) -->
+<nav aria-label="Navegación móvil" class="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-surface-container-low shadow-sm flex justify-around items-center px-2 py-2">
+<a class="nav-item flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-lg px-3 py-1.5 active:scale-95 transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined text-[20px]" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm">Inicio</span>
+</a>
+<a class="nav-item flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-container hover:text-primary rounded-lg active:scale-95 transition-all duration-200" href="#servicios">
+<span class="material-symbols-outlined text-[20px]" data-icon="inventory_2">inventory_2</span>
+<span class="font-label-sm text-label-sm">Servicios</span>
+</a>
+<a class="nav-item flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-container hover:text-primary rounded-lg active:scale-95 transition-all duration-200" href="#opiniones">
+<span class="material-symbols-outlined text-[20px]" data-icon="reviews">reviews</span>
+<span class="font-label-sm text-label-sm">Opiniones</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-lg px-3.5 py-1.5 shadow-sm active:scale-95 transition-all duration-200" href="https://wa.me/573157265774" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]" data-icon="chat">chat</span>
+<span class="font-label-sm text-label-sm">WhatsApp</span>
+</a>
+</nav>
+<script>
+    // Acordeón FAQ
+    document.querySelectorAll('.faq-trigger').forEach((button) => {
+      button.addEventListener('click', () => {
+        const content = button.nextElementSibling;
+        const icon = button.querySelector('.material-symbols-outlined');
+        const isExpanded = button.getAttribute('aria-expanded') === 'true';
+
+        button.setAttribute('aria-expanded', String(!isExpanded));
+        content.classList.toggle('hidden');
+        icon.classList.toggle('rotate-180');
+      });
+    });
+
+    // Formulario de valoración -> WhatsApp
+    const leadForm = document.getElementById('lead-form');
+    const feedback = document.getElementById('form-feedback');
+
+    if (leadForm) {
+      leadForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const nombre = document.getElementById('nombre').value.trim();
+        const whatsapp = document.getElementById('whatsapp').value.trim();
+        const interes = document.getElementById('interes').value;
+
+        feedback.classList.remove('hidden');
+
+        const mensaje = encodeURIComponent(
+          `Hola Santajara Mayorista, soy ${nombre} (WhatsApp: ${whatsapp}). Me interesa solicitar una valoración mayorista en la línea: ${interes}.`
+        );
+        setTimeout(() => {
+          window.open(`https://wa.me/573157265774?text=${mensaje}`, '_blank');
+        }, 500);
+      });
+    }
+  </script>
+</body></html>

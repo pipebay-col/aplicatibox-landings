@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es-CO"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Golden Studio | Medicina Estética en Bogotá, Colombia</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&amp;family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface": "#fff8f5",
+            "surface-container-lowest": "#ffffff",
+            "on-primary-container": "#fffbff",
+            "surface-container-highest": "#e8e1de",
+            "on-error-container": "#93000a",
+            "error": "#ba1a1a",
+            "secondary-fixed-dim": "#cec5bf",
+            "inverse-surface": "#33302e",
+            "on-primary": "#ffffff",
+            "on-tertiary-fixed-variant": "#004f4f",
+            "surface-dim": "#dfd9d6",
+            "on-primary-fixed": "#3e0500",
+            "outline": "#8b716c",
+            "on-secondary-fixed": "#1f1b17",
+            "surface-bright": "#fff8f5",
+            "primary": "#C8553D",
+            "surface-tint": "#a53b26",
+            "on-secondary": "#ffffff",
+            "tertiary-container": "#008282",
+            "on-error": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "tertiary-fixed-dim": "#72d6d6",
+            "secondary-container": "#e8ded8",
+            "on-surface": "#1d1b1a",
+            "outline-variant": "#dec0ba",
+            "surface-variant": "#e8e1de",
+            "inverse-on-surface": "#f6efec",
+            "primary-container": "#c25139",
+            "primary-fixed": "#ffdad3",
+            "primary-fixed-dim": "#ffb4a4",
+            "secondary": "#645d59",
+            "on-secondary-fixed-variant": "#4c4641",
+            "inverse-primary": "#ffb4a4",
+            "on-tertiary-fixed": "#002020",
+            "on-primary-fixed-variant": "#842411",
+            "error-container": "#ffdad6",
+            "secondary-fixed": "#ebe0db",
+            "background": "#fff8f5",
+            "tertiary": "#006767",
+            "on-secondary-container": "#68615d",
+            "surface-container": "#f3ecea",
+            "on-tertiary-container": "#f3fffe",
+            "tertiary-fixed": "#8ff3f2",
+            "surface-container-low": "#f9f2ef",
+            "on-background": "#1d1b1a",
+            "surface-container-high": "#ede7e4",
+            "on-surface-variant": "#57423d"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "margin": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "space-md": "1rem",
+            "gutter": "1.5rem",
+            "space-xl": "2.5rem"
+          },
+          "fontFamily": {
+            "headline-sm": ["Work Sans"],
+            "headline-lg-mobile": ["Libre Caslon Display"],
+            "label-lg": ["Work Sans"],
+            "display-lg-mobile": ["Libre Caslon Display"],
+            "body-lg": ["Work Sans"],
+            "display-lg": ["Libre Caslon Display"],
+            "body-sm": ["Work Sans"],
+            "headline-lg": ["Libre Caslon Display"],
+            "label-md": ["Work Sans"],
+            "label-sm": ["Work Sans"],
+            "headline-md": ["Libre Caslon Display"],
+            "body-md": ["Work Sans"]
+          },
+          "fontSize": {
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      background-color: #fff8f5;
+      color: #1d1b1a;
+      font-family: "Work Sans", sans-serif;
+    }
+    .editorial-shadow {
+      box-shadow: 0 8px 24px rgba(31, 26, 24, 0.06);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface pb-24 antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 flex justify-between items-center w-full px-5 py-3 bg-surface/95 backdrop-blur-md shadow-sm">
+<a class="flex items-center gap-2.5 active:scale-95 transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined text-primary" data-icon="spa">spa</span>
+<span class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">Golden Studio</span>
+</a>
+<a class="font-label-lg text-label-lg text-primary hover:bg-surface-container-low px-3 py-1.5 rounded-lg active:scale-95 transition-all duration-200" href="#contacto">
+      Reservar
+    </a>
+</header>
+<main class="max-w-md mx-auto">
+<!-- 1. ATENCIÓN: Hero -->
+<section class="px-5 pt-6 pb-8" id="inicio">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-surface-container-low text-primary font-label-md text-label-md mb-4">
+<span class="material-symbols-outlined text-base" data-icon="verified">verified</span>
+<span>Estética Especializada • Colombia</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-on-surface mb-3">
+        Piel luminosa, firmeza y cuidado facial sin excesos.
+      </h1>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+        Tratamientos médicos estéticos en Bogotá diseñados para devolverle vitalidad a tu rostro y cuerpo, respetando siempre tu expresión y tu ritmo.
+      </p>
+<div class="flex flex-col gap-3 mb-7">
+<a class="w-full flex items-center justify-center gap-2 bg-primary text-on-primary font-label-lg text-label-lg py-3.5 px-6 rounded-lg shadow-sm hover:bg-primary-container active:scale-95 transition-all duration-200" href="https://wa.me/573015048503" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-lg" data-icon="chat">chat</span>
+<span>Agendar por WhatsApp</span>
+</a>
+<a class="w-full flex items-center justify-center gap-2 bg-surface-container-low text-primary font-label-lg text-label-lg py-3.5 px-6 rounded-lg hover:bg-surface-container active:scale-95 transition-all duration-200" href="#servicios">
+<span>Ver tratamientos</span>
+<span class="material-symbols-outlined text-lg" data-icon="arrow_downward">arrow_downward</span>
+</a>
+</div>
+<!-- Collage de 3 fotos -->
+<div class="grid grid-cols-12 gap-3">
+<div class="col-span-7 h-72 rounded-xl overflow-hidden editorial-shadow bg-surface-container">
+<img alt="Tratamiento facial estético en Golden Studio" class="w-full h-full object-cover" src="img/hero.jpg"/>
+</div>
+<div class="col-span-5 flex flex-col gap-3 h-72">
+<div class="h-1/2 rounded-xl overflow-hidden editorial-shadow bg-surface-container">
+<img alt="Atención personalizada en camilla" class="w-full h-full object-cover" src="img/foto1.jpg"/>
+</div>
+<div class="h-1/2 rounded-xl overflow-hidden editorial-shadow bg-surface-container">
+<img alt="Sala de atención luminosa en Golden Studio" class="w-full h-full object-cover" src="img/827ebcf17df3.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. INTERÉS: Problema -->
+<section class="px-5 py-8 bg-surface-container-low" id="problema">
+<div class="bg-surface-container-lowest rounded-xl p-6 editorial-shadow">
+<span class="font-label-md text-label-md text-primary block mb-2">Entendemos cómo te sientes</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-4">
+          Cuidar tu piel no debería ser una apuesta incierta.
+        </h2>
+<div class="space-y-3 font-body-md text-body-md text-on-surface-variant">
+<p>
+            Es agotador invertir tiempo y dinero en cremas o rutinas genéricas que prometen cambios profundos y terminan dejando la piel igual.
+          </p>
+<p>
+            También es normal sentir temor ante procedimientos invasivos que alteran los rasgos o dejan un aspecto artificial. En Golden Studio trabajamos con criterio clínico para acompañar tu piel de forma segura y gradual.
+          </p>
+</div>
+</div>
+</section>
+<!-- 3. INTERÉS: Servicios -->
+<section class="px-5 py-8" id="servicios">
+<div class="mb-5">
+<span class="font-label-md text-label-md text-primary block mb-1">Nuestros tratamientos</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
+          Protocolos pensados para resultados reales
+        </h2>
+</div>
+<!-- Foto real del servicio -->
+<div class="w-full h-64 rounded-xl overflow-hidden editorial-shadow mb-6 bg-surface-container">
+<img alt="Especialista aplicando tratamiento facial en Golden Studio" class="w-full h-full object-cover" src="img/foto2.jpg"/>
+</div>
+<!-- 4 tarjetas de tratamientos -->
+<div class="grid grid-cols-1 gap-4">
+<div class="bg-surface-container-lowest rounded-xl p-5 editorial-shadow flex items-start gap-4">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined" data-icon="face_retouching_natural">face_retouching_natural</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Limpieza Facial Profunda</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Desobstruye poros, retira impurezas y devuelve la textura suave y luminosa desde la primera sesión.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 editorial-shadow flex items-start gap-4">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Bioestimulación de Colágeno</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Activa la producción natural de colágeno para mejorar la firmeza y elasticidad sin cambiar tus facciones.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 editorial-shadow flex items-start gap-4">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined" data-icon="balance">balance</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Armonización Facial Sutil</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Equilibra proporciones y suaviza signos de cansancio con dosis precisas que respetan tu expresión.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 editorial-shadow flex items-start gap-4">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined" data-icon="accessibility_new">accessibility_new</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Moldeo Corporal</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Técnicas no invasivas para tonificar, mejorar la circulación y definir el contorno corporal de manera progresiva.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. INTERÉS: Proceso en 3 pasos -->
+<section class="px-5 py-8 bg-surface-container-low" id="proceso">
+<div class="mb-6">
+<span class="font-label-md text-label-md text-primary block mb-1">Así trabajamos</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
+          Tu proceso en 3 pasos claros
+        </h2>
+</div>
+<div class="space-y-4">
+<div class="bg-surface-container-lowest rounded-xl p-5 editorial-shadow flex items-start gap-4">
+<span class="font-headline-md text-headline-md text-primary font-bold shrink-0">01</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Valoración</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Evaluamos el estado actual de tu piel, tus hábitos y lo que deseas lograr, sin afanes ni presiones.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 editorial-shadow flex items-start gap-4">
+<span class="font-headline-md text-headline-md text-primary font-bold shrink-0">02</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Plan a tu medida</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Definimos un protocolo personalizado con sesiones y cuidados en casa claros desde el primer día.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 editorial-shadow flex items-start gap-4">
+<span class="font-headline-md text-headline-md text-primary font-bold shrink-0">03</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Seguimiento cercano</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Acompañamos tu evolución por WhatsApp después de cada sesión para resolver dudas y cuidar cada detalle.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. DESEO: Beneficios -->
+<section class="px-5 py-8" id="beneficios">
+<div class="mb-5">
+<span class="font-label-md text-label-md text-primary block mb-1">Por qué Golden Studio</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
+          Un espacio sereno, clínico y cercano
+        </h2>
+</div>
+<!-- Foto del lugar -->
+<div class="w-full h-64 rounded-xl overflow-hidden editorial-shadow mb-6 bg-surface-container">
+<img alt="Instalaciones de Golden Studio en Bogotá" class="w-full h-full object-cover" src="img/d603f0f876cf.jpg"/>
+</div>
+<!-- 4 diferenciales con íconos -->
+<div class="grid grid-cols-1 gap-3.5 mb-6">
+<div class="bg-surface-container-lowest rounded-xl p-4 editorial-shadow flex items-center gap-3.5">
+<span class="material-symbols-outlined text-primary" data-icon="person">person</span>
+<span class="font-body-md text-body-md text-on-surface font-medium">Atención 1 a 1 sin afanes</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-4 editorial-shadow flex items-center gap-3.5">
+<span class="material-symbols-outlined text-primary" data-icon="health_and_safety">health_and_safety</span>
+<span class="font-body-md text-body-md text-on-surface font-medium">Protocolos seguros</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-4 editorial-shadow flex items-center gap-3.5">
+<span class="material-symbols-outlined text-primary" data-icon="eco">eco</span>
+<span class="font-body-md text-body-md text-on-surface font-medium">Enfoque natural</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-4 editorial-shadow flex items-center gap-3.5">
+<span class="material-symbols-outlined text-primary" data-icon="support_agent">support_agent</span>
+<span class="font-body-md text-body-md text-on-surface font-medium">Acompañamiento por WhatsApp</span>
+</div>
+</div>
+<!-- Franja de métricas -->
+<div class="bg-surface-container-low rounded-xl p-5 space-y-3">
+<div class="flex justify-between items-center text-body-sm">
+<span class="text-on-surface-variant font-medium">Atención</span>
+<span class="text-on-surface font-semibold">Personalizada 1 a 1</span>
+</div>
+<div class="h-px bg-outline-variant/40"></div>
+<div class="flex justify-between items-center text-body-sm">
+<span class="text-on-surface-variant font-medium">Horario</span>
+<span class="text-on-surface font-semibold">Lun - Sáb 8:00 a.m. - 7:00 p.m.</span>
+</div>
+<div class="h-px bg-outline-variant/40"></div>
+<div class="flex justify-between items-center text-body-sm">
+<span class="text-on-surface-variant font-medium">Ubicación</span>
+<span class="text-on-surface font-semibold">Bogotá, Colombia</span>
+</div>
+</div>
+</section>
+<!-- 6. DESEO / CONFIANZA: Opiniones -->
+<section class="px-5 py-8 bg-surface-container-low" id="opiniones">
+<div class="mb-5">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-1">
+          Lo que valoran quienes nos visitan
+        </h2>
+<p class="font-label-md text-label-md text-on-surface-variant">
+          Ejemplo: aquí van sus reseñas reales de Google
+        </p>
+</div>
+<div class="space-y-4">
+<div class="bg-surface-container-lowest rounded-xl p-5 editorial-shadow">
+<div class="flex items-center gap-0.5 text-primary mb-2">
+<span class="material-symbols-outlined text-base" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-base" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-base" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-base" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-base" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3">
+            "Me encantó la calma del lugar y lo claro que explican cada paso antes de empezar. Mi piel quedó limpia, descansada y sin irritación."
+          </p>
+<span class="font-label-lg text-label-lg text-on-surface">Camila R. • Bogotá</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 editorial-shadow">
+<div class="flex items-center gap-0.5 text-primary mb-2">
+<span class="material-symbols-outlined text-base" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-base" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-base" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-base" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-base" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3">
+            "Tenía dudas sobre la bioestimulación, pero en la valoración me dieron mucha tranquilidad. Se nota el cambio en la firmeza de forma muy sutil."
+          </p>
+<span class="font-label-lg text-label-lg text-on-surface">Laura M. • Bogotá</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 editorial-shadow">
+<div class="flex items-center gap-0.5 text-primary mb-2">
+<span class="material-symbols-outlined text-base" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-base" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-base" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-base" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-base" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3">
+            "Excelente puntualidad y seguimiento por WhatsApp después de la cita. Es un espacio muy limpio y acogedor."
+          </p>
+<span class="font-label-lg text-label-lg text-on-surface">Andrea G. • Bogotá</span>
+</div>
+</div>
+</section>
+<!-- 7. CONFIANZA: Preguntas frecuentes -->
+<section class="px-5 py-8" id="preguntas">
+<div class="mb-5">
+<span class="font-label-md text-label-md text-primary block mb-1">Dudas frecuentes</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
+          Resolvemos tus preguntas antes de agendar
+        </h2>
+</div>
+<div class="space-y-3 mb-6" id="faq-accordion">
+<div class="bg-surface-container-lowest rounded-xl editorial-shadow overflow-hidden">
+<button aria-expanded="false" class="faq-toggle w-full flex justify-between items-center p-5 text-left" type="button">
+<span class="font-label-lg text-label-lg text-on-surface pr-3">¿Cómo funciona el precio y la valoración?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</button>
+<div class="faq-content hidden px-5 pb-5 font-body-sm text-body-sm text-on-surface-variant">
+            En la cita de valoración revisamos tu piel y tus objetivos para entregarte un presupuesto exacto antes de iniciar cualquier procedimiento, sin costos ocultos.
+          </div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl editorial-shadow overflow-hidden">
+<button aria-expanded="false" class="faq-toggle w-full flex justify-between items-center p-5 text-left" type="button">
+<span class="font-label-lg text-label-lg text-on-surface pr-3">¿Cuánto dura cada sesión?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</button>
+<div class="faq-content hidden px-5 pb-5 font-body-sm text-body-sm text-on-surface-variant">
+            La mayoría de nuestros tratamientos tienen una duración aproximada entre 45 y 60 minutos, incluyendo el tiempo de preparación y recomendaciones finales.
+          </div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl editorial-shadow overflow-hidden">
+<button aria-expanded="false" class="faq-toggle w-full flex justify-between items-center p-5 text-left" type="button">
+<span class="font-label-lg text-label-lg text-on-surface pr-3">¿Dónde están ubicados?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</button>
+<div class="faq-content hidden px-5 pb-5 font-body-sm text-body-sm text-on-surface-variant">
+            Estamos ubicados en Bogotá, Colombia. Al agendar tu cita por WhatsApp te enviamos la dirección exacta e indicaciones de acceso.
+          </div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl editorial-shadow overflow-hidden">
+<button aria-expanded="false" class="faq-toggle w-full flex justify-between items-center p-5 text-left" type="button">
+<span class="font-label-lg text-label-lg text-on-surface pr-3">¿Qué formas de pago aceptan?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</button>
+<div class="faq-content hidden px-5 pb-5 font-body-sm text-body-sm text-on-surface-variant">
+            Aceptamos transferencias bancarias, tarjetas débito, crédito y pagos en efectivo directamente en el centro.
+          </div>
+</div>
+</div>
+<!-- Bloque destacado -->
+<div class="bg-surface-container-low rounded-xl p-5 flex items-center gap-4">
+<div class="w-11 h-11 rounded-lg bg-surface-container-lowest flex items-center justify-center shrink-0 text-primary shadow-sm">
+<span class="material-symbols-outlined" data-icon="event_available">event_available</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración sin compromiso</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Conoce qué necesita tu piel con total claridad antes de decidir.
+          </p>
+</div>
+</div>
+</section>
+<!-- 8. ACCIÓN: Contacto -->
+<section class="px-5 py-8 bg-surface-container-low" id="contacto">
+<div class="bg-surface-container-lowest rounded-xl p-6 editorial-shadow">
+<span class="font-label-md text-label-md text-primary block mb-1">Agenda tu cita</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-2">
+          Da el primer paso hoy
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">
+          Déjanos tus datos y te contactaremos por WhatsApp para coordinar tu horario.
+        </p>
+<form class="space-y-4" id="contact-form">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="nombre">Nombre</label>
+<input class="w-full min-h-[48px] bg-surface-container-lowest border border-outline-variant rounded-lg px-3.5 text-body-md text-on-surface focus:border-primary focus:ring-0" id="nombre" name="nombre" placeholder="Tu nombre completo" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="whatsapp">WhatsApp</label>
+<input class="w-full min-h-[48px] bg-surface-container-lowest border border-outline-variant rounded-lg px-3.5 text-body-md text-on-surface focus:border-primary focus:ring-0" id="whatsapp" name="whatsapp" placeholder="Ej: 300 123 4567" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="interes">¿Qué te interesa?</label>
+<select class="w-full min-h-[48px] bg-surface-container-lowest border border-outline-variant rounded-lg px-3.5 text-body-md text-on-surface focus:border-primary focus:ring-0" id="interes" name="interes" required="">
+<option disabled="" selected="" value="">Selecciona un tratamiento</option>
+<option value="Limpieza Facial Profunda">Limpieza Facial Profunda</option>
+<option value="Bioestimulación de Colágeno">Bioestimulación de Colágeno</option>
+<option value="Armonización Facial Sutil">Armonización Facial Sutil</option>
+<option value="Moldeo Corporal">Moldeo Corporal</option>
+<option value="Valoración general">Valoración general</option>
+</select>
+</div>
+<button class="w-full bg-primary text-on-primary font-label-lg text-label-lg py-3.5 px-6 rounded-lg shadow-sm hover:bg-primary-container active:scale-95 transition-all duration-200" type="submit">
+            Quiero mi valoración
+          </button>
+</form>
+<div class="my-4 flex items-center gap-3">
+<div class="h-px flex-1 bg-outline-variant/50"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">o escribe directo</span>
+<div class="h-px flex-1 bg-outline-variant/50"></div>
+</div>
+<a class="w-full flex items-center justify-center gap-2 bg-surface-container-low text-primary font-label-lg text-label-lg py-3.5 px-6 rounded-lg hover:bg-surface-container active:scale-95 transition-all duration-200" href="https://wa.me/573015048503" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-lg" data-icon="chat">chat</span>
+<span>Hablar por WhatsApp ahora</span>
+</a>
+<p class="mt-4 font-label-sm text-label-sm text-on-surface-variant leading-relaxed">
+          Al enviar tus datos autorizas el tratamiento de tu información personal conforme a la Ley 1581 de 2012 en Colombia, únicamente para gestionar tu solicitud de valoración en Golden Studio.
+        </p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full px-5 pt-8 pb-24 flex flex-col items-center text-center gap-3 bg-surface-container-low">
+<span class="font-headline-md text-headline-md text-on-surface">Golden Studio</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+      Bogotá, Colombia · Lun - Sáb: 8:00 a.m. - 7:00 p.m.
+    </p>
+<div class="flex items-center gap-4 font-label-md text-label-md text-on-surface-variant">
+<a class="hover:text-primary transition-colors" href="#contacto">Política de Privacidad</a>
+<span>·</span>
+<a class="hover:text-primary transition-colors" href="#contacto">Términos y Condiciones</a>
+</div>
+</footer>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 right-0 z-50 flex justify-around items-center px-4 py-2 bg-surface-container-lowest rounded-t-xl shadow-md md:hidden">
+<a class="flex flex-col items-center justify-center bg-primary-fixed text-on-primary-fixed-variant rounded-lg px-3 py-1.5 active:scale-95 transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined text-xl" data-icon="home">home</span>
+<span class="font-label-md text-label-md mt-0.5">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-low hover:text-primary rounded-lg active:scale-95 transition-all duration-200" href="#servicios">
+<span class="material-symbols-outlined text-xl" data-icon="spa">spa</span>
+<span class="font-label-md text-label-md mt-0.5">Servicios</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-low hover:text-primary rounded-lg active:scale-95 transition-all duration-200" href="#opiniones">
+<span class="material-symbols-outlined text-xl" data-icon="star">star</span>
+<span class="font-label-md text-label-md mt-0.5">Opiniones</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-tertiary text-on-tertiary rounded-lg px-3 py-1.5 shadow-sm active:scale-95 transition-all duration-200" href="https://wa.me/573015048503" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-xl" data-icon="chat">chat</span>
+<span class="font-label-md text-label-md mt-0.5">WhatsApp</span>
+</a>
+</nav>
+<script>
+    document.querySelectorAll('.faq-toggle').forEach((button) => {
+      button.addEventListener('click', () => {
+        const content = button.nextElementSibling;
+        const icon = button.querySelector('.material-symbols-outlined');
+        const isOpen = button.getAttribute('aria-expanded') === 'true';
+
+        button.setAttribute('aria-expanded', String(!isOpen));
+        content.classList.toggle('hidden');
+        icon.style.transform = isOpen ? 'rotate(0deg)' : 'rotate(180deg)';
+      });
+    });
+
+    document.getElementById('contact-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const whatsapp = document.getElementById('whatsapp').value.trim();
+      const interes = document.getElementById('interes').value;
+      const mensaje = encodeURIComponent(
+        `Hola Golden Studio, soy ${nombre} (${whatsapp}). Me interesa agendar una valoración para: ${interes}.`
+      );
+      window.open(`https://wa.me/573015048503?text=${mensaje}`, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body></html>

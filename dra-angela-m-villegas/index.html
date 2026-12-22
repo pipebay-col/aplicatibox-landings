@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dra. Angela M Villegas • Odontología Especializada en Colombia</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&amp;family=Ubuntu:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-container": "#1769eb",
+            "on-background": "#191c1e",
+            "inverse-on-surface": "#eff1f3",
+            "on-secondary": "#ffffff",
+            "inverse-surface": "#2d3133",
+            "on-tertiary-fixed": "#001945",
+            "tertiary-fixed": "#d9e2ff",
+            "surface-container-lowest": "#ffffff",
+            "tertiary": "#0051bf",
+            "surface-container-low": "#f2f4f6",
+            "on-primary-fixed-variant": "#93000a",
+            "on-primary-container": "#fff4f2",
+            "surface": "#f7f9fb",
+            "primary-fixed-dim": "#ffb4ab",
+            "error-container": "#ffdad6",
+            "secondary-fixed": "#dae1ff",
+            "on-error-container": "#93000a",
+            "on-primary": "#ffffff",
+            "error": "#ba1a1a",
+            "secondary-container": "#86a5ff",
+            "on-tertiary-container": "#f5f5ff",
+            "outline": "#916f6b",
+            "on-secondary-fixed": "#001849",
+            "secondary-fixed-dim": "#b3c5ff",
+            "secondary": "#385aaf",
+            "on-tertiary": "#ffffff",
+            "primary-fixed": "#ffdad6",
+            "surface-tint": "#bf0312",
+            "inverse-primary": "#ffb4ab",
+            "surface-dim": "#d8dadc",
+            "surface-variant": "#e0e3e5",
+            "surface-container": "#eceef0",
+            "on-primary-fixed": "#410002",
+            "on-secondary-container": "#09378c",
+            "primary": "#db2323",
+            "surface-container-high": "#e6e8ea",
+            "tertiary-fixed-dim": "#b0c6ff",
+            "surface-bright": "#f7f9fb",
+            "on-secondary-fixed-variant": "#1a4196",
+            "outline-variant": "#e6bdb8",
+            "primary-container": "#db2323",
+            "on-error": "#ffffff",
+            "background": "#f7f9fb",
+            "on-surface": "#191c1e",
+            "surface-container-highest": "#e0e3e5",
+            "on-tertiary-fixed-variant": "#00419d",
+            "on-surface-variant": "#5d3f3c"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem",
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "space-sm": "0.5rem",
+            "margin": "1.25rem",
+            "space-xl": "2.5rem"
+          },
+          "fontFamily": {
+            "body-sm": ["Open Sans"],
+            "label-md": ["Open Sans"],
+            "headline-lg": ["Ubuntu"],
+            "body-md": ["Open Sans"],
+            "headline-md": ["Ubuntu"],
+            "headline-xl": ["Ubuntu"],
+            "headline-sm": ["Ubuntu"],
+            "headline-xl-mobile": ["Ubuntu"],
+            "label-lg": ["Open Sans"],
+            "label-sm": ["Open Sans"],
+            "body-lg": ["Open Sans"]
+          },
+          "fontSize": {
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "500" }],
+            "headline-xl": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+            "headline-xl-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    details summary::-webkit-details-marker {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body-md text-body-md antialiased pb-24 md:pb-0">
+<!-- TopAppBar (Shared Component) -->
+<header class="bg-surface dark:bg-inverse-surface shadow-sm dark:shadow-none flex justify-between items-center w-full px-margin py-space-sm sticky top-0 z-40">
+<a class="flex items-center gap-space-sm" href="#inicio">
+<span class="material-symbols-outlined text-primary dark:text-inverse-primary" data-icon="dentistry">dentistry</span>
+<span class="text-headline-sm font-headline-sm font-bold text-on-surface dark:text-inverse-on-surface tracking-tight">Dra. Angela M Villegas</span>
+</a>
+<!-- Desktop Navigation -->
+<nav class="hidden md:flex items-center gap-space-lg">
+<a class="text-primary dark:text-inverse-primary font-bold text-label-lg font-label-lg hover:bg-surface-container-low px-space-sm py-space-xs rounded-xl transition-all duration-200" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant dark:text-surface-variant text-label-lg font-label-lg hover:bg-surface-container-low hover:text-primary px-space-sm py-space-xs rounded-xl transition-all duration-200" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant dark:text-surface-variant text-label-lg font-label-lg hover:bg-surface-container-low hover:text-primary px-space-sm py-space-xs rounded-xl transition-all duration-200" href="#opiniones">Opiniones</a>
+<a class="bg-primary text-on-primary text-label-lg font-label-lg px-space-md py-space-sm rounded-xl hover:bg-on-primary-fixed-variant active:scale-95 transition-all duration-200" href="#contacto">Reservar</a>
+</nav>
+<!-- Mobile Action -->
+<a class="md:hidden bg-primary text-on-primary text-label-lg font-label-lg px-space-md py-space-xs rounded-xl active:scale-95 transition-all duration-200" href="#contacto">
+      Reservar
+    </a>
+</header>
+<main>
+<!-- 1. SECCIÓN INICIO (ATENCIÓN) -->
+<section class="bg-surface-container-lowest" id="inicio">
+<div class="max-w-[1200px] mx-auto px-margin py-space-lg md:py-space-xl grid grid-cols-1 md:grid-cols-12 gap-space-lg items-center">
+<!-- Texto Hero -->
+<div class="md:col-span-6 flex flex-col gap-space-md">
+<div class="inline-flex items-center gap-space-xs bg-tertiary-fixed text-on-tertiary-fixed-variant px-space-sm py-space-xs rounded-lg w-fit">
+<span class="material-symbols-outlined text-[16px]" data-icon="verified">verified</span>
+<span class="font-label-md text-label-md">Odontología Especializada • Colombia</span>
+</div>
+<h1 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-on-surface">
+            Recupera la salud y estética dental con precisión clínica
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+            Tratamientos conservadores y rehabilitación oral diseñados a tu medida, para que mastiques con seguridad y luzcas una sonrisa sana sin procedimientos invasivos.
+          </p>
+<div class="flex flex-col sm:flex-row gap-space-sm pt-space-xs">
+<a class="bg-primary text-on-primary font-label-lg text-label-lg px-space-lg py-space-md rounded-xl flex items-center justify-center gap-space-sm shadow-sm hover:bg-on-primary-fixed-variant active:scale-95 transition-all duration-200" href="https://wa.me/573157667370" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span>Agendar por WhatsApp</span>
+</a>
+<a class="border border-on-secondary-container text-on-secondary-container font-label-lg text-label-lg px-space-lg py-space-md rounded-xl flex items-center justify-center hover:bg-surface-container-low active:scale-95 transition-all duration-200" href="#servicios">
+              Ver tratamientos
+            </a>
+</div>
+</div>
+<!-- Foto Ancha Hero -->
+<div class="md:col-span-6">
+<div class="relative rounded-full overflow-hidden border border-surface-variant shadow-sm aspect-[9/12] md:aspect-[4/5] max-h-[540px] w-full">
+<img alt="Dra. Angela M Villegas atendiendo paciente en consultorio odontológico en Colombia" class="w-full h-full object-cover object-top" src="img/c4bb703c7260.jpg"/>
+</div>
+</div>
+</div>
+<!-- Franja de Credenciales -->
+<div class="bg-surface-container-low py-space-md px-margin">
+<div class="max-w-[1200px] mx-auto grid grid-cols-1 sm:grid-cols-3 gap-space-md">
+<div class="flex items-center gap-space-sm bg-surface-container-lowest p-space-md rounded-xl border border-surface-variant">
+<span class="material-symbols-outlined text-primary" data-icon="person_check">person_check</span>
+<span class="font-label-lg text-label-lg text-on-surface">Atención directa con la Dra. Angela M Villegas</span>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container-lowest p-space-md rounded-xl border border-surface-variant">
+<span class="material-symbols-outlined text-primary" data-icon="biotech">biotech</span>
+<span class="font-label-lg text-label-lg text-on-surface">Diagnóstico digital preciso</span>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container-lowest p-space-md rounded-xl border border-surface-variant">
+<span class="material-symbols-outlined text-primary" data-icon="health_and_safety">health_and_safety</span>
+<span class="font-label-lg text-label-lg text-on-surface">Enfoque clínico conservador</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. SECCIÓN PROBLEMA (INTERÉS) -->
+<section class="bg-surface-container-lowest py-space-xl px-margin" id="problema">
+<div class="max-w-[800px] mx-auto text-center flex flex-col gap-space-md">
+<span class="font-label-md text-label-md text-primary uppercase tracking-wider">Entendemos tu preocupación</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          ¿Postergas tu visita al odontólogo por temor al dolor o a resultados artificiales?
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Sabemos lo frustrante que es sentir incomodidad al morder, esconder tus dientes en las fotos o haber tenido experiencias clínicas apresuradas donde no te explicaron qué te iban a hacer.
+        </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Por eso trabajamos sin afanes, priorizando la preservación de tus dientes naturales con técnicas mínimamente invasivas y total claridad en cada paso.
+        </p>
+</div>
+</section>
+<!-- 3. SECCIÓN SERVICIOS (INTERÉS) -->
+<section class="bg-surface-container-low py-space-xl px-margin" id="servicios">
+<div class="max-w-[1200px] mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-primary">Especialidades</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Tratamientos diseñados para tu salud dental</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-lg items-start">
+<!-- Foto Real del Servicio -->
+<div class="md:col-span-5 rounded-full overflow-hidden border border-surface-variant shadow-sm aspect-[9/12] md:aspect-[3/4]">
+<img alt="Procedimiento odontológico con precisión clínica" class="w-full h-full object-cover" src="img/316d639f4435.jpg"/>
+</div>
+<!-- 4 Tarjetas de Servicios -->
+<div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<article class="bg-surface-container-lowest p-space-lg rounded-full border border-surface-variant flex flex-col gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="auto_fix_high">auto_fix_high</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Diseño de Sonrisa Conservador</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Mejoramos la forma, proporción y armonía de tus dientes respetando al máximo tu esmalte dental original.
+              </p>
+</article>
+<article class="bg-surface-container-lowest p-space-lg rounded-full border border-surface-variant flex flex-col gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="medical_services">medical_services</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Rehabilitación Oral</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Devolvemos la función masticatoria y estabilidad a tu boca mediante prótesis, coronas o implantes de alta precisión.
+              </p>
+</article>
+<article class="bg-surface-container-lowest p-space-lg rounded-full border border-surface-variant flex flex-col gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="layers">layers</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Carillas Estéticas Ultrafinas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Láminas cerámicas o de resina de alta estética que corrigen manchas, espacios o desgastes con desgaste mínimo.
+              </p>
+</article>
+<article class="bg-surface-container-lowest p-space-lg rounded-full border border-surface-variant flex flex-col gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="wb_sunny">wb_sunny</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Blanqueamiento Clínico Seguro</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Aclaramiento dental controlado en consultorio con protocolos que protegen tus encías y reducen la sensibilidad.
+              </p>
+</article>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. SECCIÓN PROCESO (INTERÉS) -->
+<section class="bg-surface-container-lowest py-space-xl px-margin" id="proceso">
+<div class="max-w-[1200px] mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-primary">Cómo funciona</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Tu tratamiento en 3 pasos claros</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="bg-surface-container-low p-space-lg rounded-full border border-surface-variant flex flex-col gap-space-sm">
+<span class="font-headline-lg text-headline-lg text-primary">01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración clínica</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Revisamos tu estado dental completo con apoyo digital, escuchamos tus objetivos y resolvemos todas tus dudas.
+            </p>
+</div>
+<div class="bg-surface-container-low p-space-lg rounded-full border border-surface-variant flex flex-col gap-space-sm">
+<span class="font-headline-lg text-headline-lg text-primary">02</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Plan a tu medida</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Te presentamos opciones conservadoras, tiempos estimados y presupuesto transparente antes de iniciar cualquier procedimiento.
+            </p>
+</div>
+<div class="bg-surface-container-low p-space-lg rounded-full border border-surface-variant flex flex-col gap-space-sm">
+<span class="font-headline-lg text-headline-lg text-primary">03</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Tratamiento y seguimiento</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Ejecutamos tu tratamiento con precisión y realizamos controles periódicos para cuidar tu inversión a largo plazo.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. SECCIÓN BENEFICIOS (DESEO) -->
+<section class="bg-surface-container-low py-space-xl px-margin" id="beneficios">
+<div class="max-w-[1200px] mx-auto flex flex-col gap-space-lg">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-lg items-center">
+<div class="md:col-span-6 flex flex-col gap-space-md">
+<span class="font-label-md text-label-md text-primary">Por qué elegirnos</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+              Rigor clínico y trato humano en cada consulta
+            </h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md pt-space-xs">
+<div class="bg-surface-container-lowest p-space-md rounded-xl border border-surface-variant flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary shrink-0" data-icon="shield">shield</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Enfoque conservador</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Cuidamos tu estructura dental sana.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl border border-surface-variant flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary shrink-0" data-icon="visibility">visibility</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Diagnóstico digital claro</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Visualizas tu caso con total transparencia.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl border border-surface-variant flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary shrink-0" data-icon="favorite">favorite</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Trato cálido sin afanes</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Tiempo dedicado para ti en cada cita.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl border border-surface-variant flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary shrink-0" data-icon="event_available">event_available</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Seguimiento cercano</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Acompañamiento directo tras tu tratamiento.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="md:col-span-6">
+<div class="rounded-full overflow-hidden border border-surface-variant shadow-sm aspect-[9/12] md:aspect-[4/3]">
+<img alt="Consultorio odontológico luminoso y moderno de la Dra. Angela M Villegas" class="w-full h-full object-cover" src="img/11582a33cb29.jpg"/>
+</div>
+</div>
+</div>
+<!-- Franja de Métricas -->
+<div class="bg-surface-container-lowest p-space-lg rounded-full border border-surface-variant grid grid-cols-1 sm:grid-cols-3 gap-space-md text-center">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-primary">Atención</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Personalizada 1 a 1</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-primary">Horario</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Lun - Sáb 8:00 AM - 6:00 PM</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-primary">Ubicación</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Colombia</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. SECCIÓN OPINIONES (DESEO/CONFIANZA) -->
+<section class="bg-surface-container-lowest py-space-xl px-margin" id="opiniones">
+<div class="max-w-[1200px] mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-primary">Experiencias de pacientes</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Lo que valoran quienes nos visitan</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ejemplo: aquí van sus reseñas reales de Google</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<article class="bg-surface-container-low p-space-lg rounded-full border border-surface-variant flex flex-col gap-space-sm">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+              "Me sentí muy tranquila desde la primera valoración. La doctora explica todo con paciencia y el resultado de mis carillas quedó muy armónico."
+            </p>
+<span class="font-label-md text-label-md text-on-surface-variant mt-auto">Camila R. • Rehabilitación y Estética</span>
+</article>
+<article class="bg-surface-container-low p-space-lg rounded-full border border-surface-variant flex flex-col gap-space-sm">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+              "Tenía miedo al dolor por experiencias pasadas, pero la atención fue sumamente delicada y puntual. El consultorio transmite mucha calma."
+            </p>
+<span class="font-label-md text-label-md text-on-surface-variant mt-auto">Andrés M. • Blanqueamiento Clínico</span>
+</article>
+<article class="bg-surface-container-low p-space-lg rounded-full border border-surface-variant flex flex-col gap-space-sm">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+              "Excelente profesionalismo. Me ayudó a recuperar dos molares y hoy puedo comer sin molestias. Muy recomendada por su claridad."
+            </p>
+<span class="font-label-md text-label-md text-on-surface-variant mt-auto">Martha L. • Rehabilitación Oral</span>
+</article>
+</div>
+</div>
+</section>
+<!-- 7. SECCIÓN PREGUNTAS (CONFIANZA) -->
+<section class="bg-surface-container-low py-space-xl px-margin" id="preguntas">
+<div class="max-w-[900px] mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-primary">Preguntas frecuentes</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Resolvemos tus dudas antes de agendar</h2>
+</div>
+<div class="flex flex-col gap-space-sm">
+<details class="bg-surface-container-lowest p-space-md rounded-xl border border-surface-variant group">
+<summary class="flex justify-between items-center cursor-pointer font-label-lg text-label-lg text-on-surface list-none">
+<span>¿Cuál es el precio de la valoración y los tratamientos?</span>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-sm text-body-sm text-on-surface-variant pt-space-sm">
+              Cada boca es distinta. En la cita de valoración evaluamos tu caso con precisión y te entregamos un presupuesto cerrado y detallado antes de iniciar cualquier procedimiento.
+            </p>
+</details>
+<details class="bg-surface-container-lowest p-space-md rounded-xl border border-surface-variant group">
+<summary class="flex justify-between items-center cursor-pointer font-label-lg text-label-lg text-on-surface list-none">
+<span>¿Cuánto tiempo dura cada tratamiento?</span>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-sm text-body-sm text-on-surface-variant pt-space-sm">
+              Procedimientos como el blanqueamiento clínico se realizan en una sola sesión de aproximadamente 60 minutos. Rehabilitaciones o carillas suelen tomar entre 2 y 3 citas según tu plan clínico.
+            </p>
+</details>
+<details class="bg-surface-container-lowest p-space-md rounded-xl border border-surface-variant group">
+<summary class="flex justify-between items-center cursor-pointer font-label-lg text-label-lg text-on-surface list-none">
+<span>¿Dónde está ubicado el consultorio?</span>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-sm text-body-sm text-on-surface-variant pt-space-sm">
+              Atendemos en Colombia en un consultorio privado con cita previa. Al agendar por WhatsApp te enviamos la ubicación exacta y las indicaciones de acceso.
+            </p>
+</details>
+<details class="bg-surface-container-lowest p-space-md rounded-xl border border-surface-variant group">
+<summary class="flex justify-between items-center cursor-pointer font-label-lg text-label-lg text-on-surface list-none">
+<span>¿Qué formas de pago aceptan?</span>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-sm text-body-sm text-on-surface-variant pt-space-sm">
+              Aceptamos pagos en efectivo, transferencias bancarias y tarjetas débito o crédito. En tratamientos por etapas puedes abonar de forma progresiva.
+            </p>
+</details>
+</div>
+<!-- Bloque Valoración sin compromiso -->
+<div class="bg-surface-container-lowest p-space-lg rounded-full border border-primary flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs text-center sm:text-left">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración sin compromiso</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Conoce tu diagnóstico y opciones reales sin presiones.</p>
+</div>
+<a class="bg-primary text-on-primary font-label-lg text-label-lg px-space-lg py-space-sm rounded-xl shrink-0 hover:bg-on-primary-fixed-variant active:scale-95 transition-all duration-200" href="#contacto">
+            Solicitar cita
+          </a>
+</div>
+</div>
+</section>
+<!-- 8. SECCIÓN CONTACTO (ACCIÓN) -->
+<section class="bg-surface-container-lowest py-space-xl px-margin" id="contacto">
+<div class="max-w-[640px] mx-auto flex flex-col gap-space-lg">
+<div class="text-center flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-primary">Agenda tu cita</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Da el primer paso hacia tu salud dental</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Déjanos tus datos o escríbenos directamente por WhatsApp para coordinar tu horario.
+          </p>
+</div>
+<form class="bg-surface-container-low p-space-lg rounded-full border border-surface-variant flex flex-col gap-space-md" id="contactForm">
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-lg text-label-lg text-on-surface" for="nombre">Nombre</label>
+<input class="bg-surface-container-lowest border border-surface-variant rounded-xl p-space-md font-body-md text-body-md text-on-surface focus:border-tertiary focus:ring-tertiary" id="nombre" name="nombre" placeholder="Tu nombre completo" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-lg text-label-lg text-on-surface" for="whatsapp">WhatsApp</label>
+<input class="bg-surface-container-lowest border border-surface-variant rounded-xl p-space-md font-body-md text-body-md text-on-surface focus:border-tertiary focus:ring-tertiary" id="whatsapp" name="whatsapp" placeholder="Ej. 315 000 0000" required="" type="tel"/>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-lg text-label-lg text-on-surface" for="interes">¿Qué te interesa?</label>
+<select class="bg-surface-container-lowest border border-surface-variant rounded-xl p-space-md font-body-md text-body-md text-on-surface focus:border-tertiary focus:ring-tertiary" id="interes" name="interes">
+<option value="Valoración general">Valoración general</option>
+<option value="Diseño de Sonrisa Conservador">Diseño de Sonrisa Conservador</option>
+<option value="Rehabilitación Oral">Rehabilitación Oral</option>
+<option value="Carillas Estéticas Ultrafinas">Carillas Estéticas Ultrafinas</option>
+<option value="Blanqueamiento Clínico Seguro">Blanqueamiento Clínico Seguro</option>
+</select>
+</div>
+<button class="bg-primary text-on-primary font-label-lg text-label-lg py-space-md px-space-lg rounded-xl hover:bg-on-primary-fixed-variant active:scale-95 transition-all duration-200 w-full" type="submit">
+            Quiero mi valoración
+          </button>
+<a class="border border-on-secondary-container text-on-secondary-container font-label-lg text-label-lg py-space-md px-space-lg rounded-xl flex items-center justify-center gap-space-sm hover:bg-surface-container-lowest active:scale-95 transition-all duration-200 w-full" href="https://wa.me/573157667370" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span>Escribir directo por WhatsApp</span>
+</a>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center">
+            Tus datos se usan únicamente para coordinar tu cita médica. Respetamos tu privacidad.
+          </p>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface w-full px-margin py-space-xl pb-24 md:pb-space-xl flex flex-col gap-space-md text-center">
+<div class="text-headline-sm font-headline-sm font-bold text-on-surface dark:text-inverse-on-surface">
+      Dra. Angela M Villegas
+    </div>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant">
+      Dra. Angela M Villegas • Colombia • Lun - Sáb: 8:00 AM - 6:00 PM
+    </p>
+<div class="flex flex-wrap justify-center gap-space-md">
+<a class="text-primary dark:text-inverse-primary font-semibold text-label-md font-label-md hover:underline" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant dark:text-surface-variant text-label-md font-label-md hover:text-primary hover:underline" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant dark:text-surface-variant text-label-md font-label-md hover:text-primary hover:underline" href="#opiniones">Opiniones</a>
+<a class="text-on-surface-variant dark:text-surface-variant text-label-md font-label-md hover:text-primary hover:underline" href="#contacto">Reservar Cita</a>
+</div>
+</footer>
+<!-- Menú Inferior Fijo Obligatorio (Mobile) -->
+<nav class="fixed bottom-0 left-0 right-0 z-50 bg-surface-container-lowest shadow-md flex justify-around items-center px-space-sm py-space-xs md:hidden">
+<a class="flex flex-col items-center justify-center bg-primary-fixed text-primary rounded-xl px-space-md py-space-xs active:scale-95 transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined text-[20px]" data-icon="home">home</span>
+<span class="text-label-sm font-label-sm">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-space-md py-space-xs hover:text-on-surface active:scale-95 transition-all duration-200" href="#servicios">
+<span class="material-symbols-outlined text-[20px]" data-icon="medical_services">medical_services</span>
+<span class="text-label-sm font-label-sm">Servicios</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-space-md py-space-xs hover:text-on-surface active:scale-95 transition-all duration-200" href="#opiniones">
+<span class="material-symbols-outlined text-[20px]" data-icon="reviews">reviews</span>
+<span class="text-label-sm font-label-sm">Opiniones</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary rounded-xl px-space-md py-space-xs active:scale-95 transition-all duration-200" href="https://wa.me/573157667370" rel="noopener noreferrer" style="background-color: #16a34a;" target="_blank">
+<span class="material-symbols-outlined text-[20px]" data-icon="chat">chat</span>
+<span class="text-label-sm font-label-sm">WhatsApp</span>
+</a>
+</nav>
+<script>
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const whatsapp = document.getElementById('whatsapp').value.trim();
+      const interes = document.getElementById('interes').value;
+      const mensaje = encodeURIComponent(`Hola Dra. Angela M Villegas, mi nombre es ${nombre} (WhatsApp: ${whatsapp}). Me interesa agendar una valoración para: ${interes}.`);
+      window.open(`https://wa.me/573157667370?text=${mensaje}`, '_blank');
+    });
+  </script>
+</body></html>
