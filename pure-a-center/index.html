@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="es-CO"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pure A Center | Estética Especializada en Colombia</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&amp;family=Outfit:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary-fixed": "#081b3b",
+            "error-container": "#93000a",
+            "tertiary-container": "#9dadd5",
+            "surface-container-low": "#1c1b1f",
+            "surface": "#141317",
+            "outline": "#998f81",
+            "surface-container-highest": "#353438",
+            "inverse-surface": "#e5e1e6",
+            "surface-container": "#201f23",
+            "inverse-on-surface": "#313034",
+            "on-error": "#690005",
+            "secondary-fixed": "#f3e0c1",
+            "on-tertiary": "#203051",
+            "secondary-container": "#544731",
+            "outline-variant": "#4d463a",
+            "surface-variant": "#353438",
+            "surface-dim": "#141317",
+            "on-surface": "#e5e1e6",
+            "secondary-fixed-dim": "#d7c4a7",
+            "on-secondary": "#3a2f1a",
+            "on-error-container": "#ffdad6",
+            "on-tertiary-container": "#314163",
+            "on-primary-fixed-variant": "#5a4312",
+            "on-primary-fixed": "#261900",
+            "on-surface-variant": "#d0c5b5",
+            "primary-container": "#c9a96e",
+            "on-background": "#e5e1e6",
+            "tertiary-fixed-dim": "#b6c6ef",
+            "on-secondary-fixed": "#241a07",
+            "on-secondary-fixed-variant": "#52452f",
+            "error": "#ffb4ab",
+            "surface-container-high": "#2a292d",
+            "surface-bright": "#3a383d",
+            "secondary": "#d7c4a7",
+            "primary-fixed": "#ffdea4",
+            "surface-container-lowest": "#0e0e11",
+            "on-secondary-container": "#c8b699",
+            "background": "#141317",
+            "tertiary-fixed": "#d8e2ff",
+            "on-primary-container": "#543d0c",
+            "on-primary": "#412d00",
+            "primary-fixed-dim": "#e4c285",
+            "inverse-primary": "#745a27",
+            "on-tertiary-fixed-variant": "#374669",
+            "surface-tint": "#e4c285",
+            "primary": "#e6c487",
+            "tertiary": "#b8c8f2"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "gutter": "1.5rem",
+            "space-xl": "3rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem",
+            "margin": "1.5rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "label-md": ["Outfit"],
+            "title-lg": ["Outfit"],
+            "body-lg": ["Outfit"],
+            "label-sm": ["Outfit"],
+            "body-md": ["Outfit"],
+            "display-lg-mobile": ["Bodoni Moda"],
+            "headline-lg-mobile": ["Bodoni Moda"],
+            "headline-lg": ["Bodoni Moda"],
+            "title-md": ["Outfit"],
+            "display-lg": ["Bodoni Moda"],
+            "headline-md": ["Bodoni Moda"],
+            "headline-sm": ["Bodoni Moda"],
+            "label-lg": ["Outfit"],
+            "body-sm": ["Outfit"]
+          },
+          "fontSize": {
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "500" }],
+            "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "300" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "500" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "300" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "42px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "500" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "28px", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.06em", "fontWeight": "500" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased pb-24 md:pb-0 selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 bg-surface dark:bg-surface">
+<div class="flex justify-between items-center w-full px-6 py-3 max-w-6xl mx-auto">
+<a class="flex items-center gap-2.5" href="#inicio">
+<span class="material-symbols-outlined text-primary dark:text-primary text-[22px]">spa</span>
+<span class="text-headline-sm font-headline-sm text-on-surface dark:text-on-surface font-bold tracking-tight">Pure A Center</span>
+</a>
+<!-- Desktop Navigation -->
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-primary dark:text-primary font-label-lg text-label-lg transition-colors duration-200 hover:text-primary" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg transition-colors duration-200 hover:text-primary" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg transition-colors duration-200 hover:text-primary" href="#opiniones">Opiniones</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg transition-colors duration-200 hover:text-primary" href="#contacto">Contacto</a>
+</nav>
+<a class="bg-primary-container text-on-primary-fixed font-label-lg text-label-lg px-4 py-2 rounded-lg transition-colors duration-200 hover:bg-primary" href="#contacto">
+        Reservar
+      </a>
+</div>
+</header>
+<main class="max-w-5xl mx-auto">
+<!-- 1. ATENCIÓN -->
+<section class="px-6 pt-4 pb-12" id="inicio">
+<div class="flex flex-col md:grid md:grid-cols-12 md:gap-10 md:items-center">
+<!-- Editorial Gold-Framed Image -->
+<div class="md:col-span-5 mb-6 md:mb-0">
+<div class="border border-primary-container/60 p-2 rounded-xl bg-surface-container">
+<div class="relative overflow-hidden rounded-lg aspect-[9/14] md:aspect-[9/13]">
+<img alt="Cabina privada en Pure A Center Colombia" class="w-full h-full object-cover" src="img/4751ea5ff0d6.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface/80 via-transparent to-transparent"></div>
+</div>
+</div>
+</div>
+<!-- Hero Copy -->
+<div class="md:col-span-7 flex flex-col items-start">
+<span class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-surface-container-high border border-primary-container/30 text-primary font-label-sm text-label-sm mb-4">
+<span class="material-symbols-outlined text-[14px]">verified</span>
+            Estética Especializada • Colombia
+          </span>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface mb-4">
+            Piel firme, luminosa y cuidada sin procedimientos invasivos
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-xl">
+            Protocolos faciales y corporales diseñados para devolverle vitalidad a tu rostro y cuerpo en un entorno privado, sereno y con criterio clínico.
+          </p>
+<div class="w-full sm:w-auto flex flex-col sm:flex-row gap-3">
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-primary-container text-on-primary-fixed font-label-lg text-label-lg px-6 py-4 rounded-lg transition-colors duration-200 hover:bg-primary" href="https://wa.me/573144062627" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+              Agendar por WhatsApp
+            </a>
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-primary-container/40 text-on-surface font-label-lg text-label-lg px-6 py-4 rounded-lg transition-colors duration-200 hover:border-primary-container" href="#servicios">
+              Ver tratamientos
+            </a>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. INTERÉS: Problema -->
+<section class="px-6 py-12 bg-surface-container-low rounded-xl mx-6 mb-12 border border-primary-container/20" id="problema">
+<div class="max-w-2xl mx-auto text-center">
+<span class="font-label-sm text-label-sm text-primary block mb-3">EL CUIDADO QUE TU PIEL MERECE</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mb-5">
+          ¿Sientes que tu piel perdió vitalidad y te preocupa caer en protocolos genéricos?
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+          El estrés diario, la exposición solar y la falta de descanso dejan huella en la textura y firmeza de tu rostro. Muchas veces, probar cremas costosas o sesiones estándar sin diagnóstico previo termina irritando tu piel sin ofrecer cambios reales.
+        </p>
+<p class="font-body-md text-body-md text-on-surface">
+          En Pure A Center escuchamos las necesidades específicas de tu piel antes de iniciar cualquier protocolo, priorizando técnicas respetuosas, seguras y efectivas.
+        </p>
+</div>
+</section>
+<!-- 3. INTERÉS: Servicios -->
+<section class="px-6 py-12" id="servicios">
+<div class="mb-8">
+<span class="font-label-sm text-label-sm text-primary block mb-2">PROTOCOLOS ESPECIALIZADOS</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Tratamientos diseñados para resultados visibles
+        </h2>
+</div>
+<div class="flex flex-col md:grid md:grid-cols-12 gap-6 items-start">
+<!-- Service Photo -->
+<div class="w-full md:col-span-5">
+<div class="rounded-xl overflow-hidden border border-primary-container/30 bg-surface-container">
+<img alt="Especialista aplicando tratamiento facial en Pure A Center" class="w-full aspect-[9/13] object-cover" src="img/ccfc2463f2b8.jpg"/>
+</div>
+</div>
+<!-- 4 Treatment Cards -->
+<div class="w-full md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+<article class="bg-surface-container border border-primary-container/25 rounded-xl p-6 flex flex-col justify-between transition-colors duration-200 hover:border-primary-container/60">
+<div>
+<span class="material-symbols-outlined text-primary text-[28px] mb-4 block">face_retouching_natural</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Limpieza Facial Profunda</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Renueva poros congestionados, retira impurezas acumuladas y devuelve suavidad inmediata sin maltratar la barrera cutánea.
+              </p>
+</div>
+</article>
+<article class="bg-surface-container border border-primary-container/25 rounded-xl p-6 flex flex-col justify-between transition-colors duration-200 hover:border-primary-container/60">
+<div>
+<span class="material-symbols-outlined text-primary text-[28px] mb-4 block">auto_awesome</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Bioestimulación y Luminosidad</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Activos de alta pureza que favorecen la hidratación profunda, mejoran la elasticidad y unifican el tono apagado del rostro.
+              </p>
+</div>
+</article>
+<article class="bg-surface-container border border-primary-container/25 rounded-xl p-6 flex flex-col justify-between transition-colors duration-200 hover:border-primary-container/60">
+<div>
+<span class="material-symbols-outlined text-primary text-[28px] mb-4 block">spa</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Drenaje Linfático Manual</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Técnica manual precisa para disminuir la retención de líquidos, aliviar la pesadez y desinflamar rostro o cuerpo con suavidad.
+              </p>
+</div>
+</article>
+<article class="bg-surface-container border border-primary-container/25 rounded-xl p-6 flex flex-col justify-between transition-colors duration-200 hover:border-primary-container/60">
+<div>
+<span class="material-symbols-outlined text-primary text-[28px] mb-4 block">accessibility_new</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Moldeo Corporal No Invasivo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Protocolos combinados para mejorar la firmeza del tejido, definir el contorno corporal y suavizar la textura de la piel.
+              </p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- 4. INTERÉS: Proceso -->
+<section class="px-6 py-12" id="proceso">
+<div class="mb-8">
+<span class="font-label-sm text-label-sm text-primary block mb-2">TU EXPERIENCIA</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Cómo funciona tu visita
+        </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div class="bg-surface-container-high border border-primary-container/25 rounded-xl p-6">
+<span class="font-headline-md text-headline-md text-primary block mb-3">01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Valoración personalizada</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Analizamos el estado actual de tu piel, tus hábitos y tus objetivos para recomendarte únicamente lo que realmente necesitas.
+          </p>
+</div>
+<div class="bg-surface-container-high border border-primary-container/25 rounded-xl p-6">
+<span class="font-headline-md text-headline-md text-primary block mb-3">02</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Protocolo a tu medida</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Realizamos tu sesión en cabina privada con aparatología calibrada, principios activos seleccionados y tiempos sin afanes.
+          </p>
+</div>
+<div class="bg-surface-container-high border border-primary-container/25 rounded-xl p-6">
+<span class="font-headline-md text-headline-md text-primary block mb-3">03</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Seguimiento cercano</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Te entregamos pautas claras de cuidado en casa y acompañamos tu evolución por WhatsApp después de cada cita.
+          </p>
+</div>
+</div>
+</section>
+<!-- 5. DESEO: Beneficios y Lugar -->
+<section class="px-6 py-12" id="beneficios">
+<div class="mb-8">
+<span class="font-label-sm text-label-sm text-primary block mb-2">POR QUÉ ELEGIRNOS</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Un espacio pensado para tu tranquilidad
+        </h2>
+</div>
+<div class="flex flex-col md:grid md:grid-cols-12 gap-6 items-center mb-8">
+<div class="w-full md:col-span-5">
+<div class="rounded-xl overflow-hidden border border-primary-container/30 bg-surface-container">
+<img alt="Recepción y cabina privada de Pure A Center en Colombia" class="w-full aspect-[9/13] object-cover" src="img/33f38e51a0db.jpg"/>
+</div>
+</div>
+<div class="w-full md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="bg-surface-container border border-primary-container/25 rounded-xl p-5 flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-[24px] shrink-0">lock</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface mb-1">Cabinas privadas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Privacidad absoluta desde tu llegada hasta finalizar tu sesión.</p>
+</div>
+</div>
+<div class="bg-surface-container border border-primary-container/25 rounded-xl p-5 flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-[24px] shrink-0">medical_services</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface mb-1">Criterio clínico</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Protocolos seguros ejecutados por especialistas capacitadas.</p>
+</div>
+</div>
+<div class="bg-surface-container border border-primary-container/25 rounded-xl p-5 flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-[24px] shrink-0">schedule</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface mb-1">Puntualidad real</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Respetamos tu agenda con citas programadas sin salas de espera.</p>
+</div>
+</div>
+<div class="bg-surface-container border border-primary-container/25 rounded-xl p-5 flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-[24px] shrink-0">favorite</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface mb-1">Trato humano</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Acompañamiento cálido, honesto y sin presiones comerciales.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Metrics Strip -->
+<div class="bg-surface-container-high border border-primary-container/30 rounded-xl p-6 grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+<div>
+<span class="font-label-sm text-label-sm text-primary block mb-1">ATENCIÓN</span>
+<p class="font-title-md text-title-md text-on-surface">Personalizada 1 a 1</p>
+</div>
+<div class="md:border-x md:border-primary-container/20">
+<span class="font-label-sm text-label-sm text-primary block mb-1">HORARIO</span>
+<p class="font-title-md text-title-md text-on-surface">Lun–Sáb 8:00 a.m. – 7:00 p.m.</p>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-primary block mb-1">UBICACIÓN</span>
+<p class="font-title-md text-title-md text-on-surface">Colombia</p>
+</div>
+</div>
+</section>
+<!-- 6. DESEO/CONFIANZA: Opiniones -->
+<section class="px-6 py-12" id="opiniones">
+<div class="mb-8">
+<span class="font-label-sm text-label-sm text-primary block mb-2">EXPERIENCIAS</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mb-2">
+          Lo que valoran nuestras pacientes
+        </h2>
+<p class="font-body-sm text-body-sm text-outline">Ejemplo: aquí van sus reseñas reales de Google</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<article class="bg-surface-container border border-primary-container/25 rounded-xl p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-primary mb-4">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+              "Desde la valoración me sentí escuchada. La limpieza facial fue muy delicada y mi piel quedó descansada, sin enrojecimiento."
+            </p>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Camila R.</span>
+</article>
+<article class="bg-surface-container border border-primary-container/25 rounded-xl p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-primary mb-4">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+              "El lugar es impecable y sumamente tranquilo. El drenaje linfático me ayudó muchísimo con la retención de líquidos."
+            </p>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Valentina M.</span>
+</article>
+<article class="bg-surface-container border border-primary-container/25 rounded-xl p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-primary mb-4">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+              "Excelente puntualidad y trato profesional. Me explicaron cada paso del protocolo de luminosidad y el cambio se nota."
+            </p>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Laura G.</span>
+</article>
+</div>
+</section>
+<!-- 7. CONFIANZA: Preguntas Frecuentes -->
+<section class="px-6 py-12" id="preguntas">
+<div class="mb-8">
+<span class="font-label-sm text-label-sm text-primary block mb-2">DUDAS FRECUENTES</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Resolvemos tus inquietudes
+        </h2>
+</div>
+<div class="space-y-3 mb-8" id="faq-accordion">
+<div class="bg-surface-container border border-primary-container/25 rounded-xl overflow-hidden">
+<button aria-expanded="false" class="faq-toggle w-full px-6 py-4 text-left flex justify-between items-center gap-4" type="button">
+<span class="font-title-md text-title-md text-on-surface">¿Cuál es el valor de los tratamientos y la valoración?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden px-6 pb-4 font-body-sm text-body-sm text-on-surface-variant">
+            Cada piel es distinta. Por eso iniciamos con una valoración personalizada donde definimos el protocolo exacto y te entregamos el presupuesto claro antes de comenzar.
+          </div>
+</div>
+<div class="bg-surface-container border border-primary-container/25 rounded-xl overflow-hidden">
+<button aria-expanded="false" class="faq-toggle w-full px-6 py-4 text-left flex justify-between items-center gap-4" type="button">
+<span class="font-title-md text-title-md text-on-surface">¿Cuánto dura cada sesión?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden px-6 pb-4 font-body-sm text-body-sm text-on-surface-variant">
+            Dependiendo del protocolo elegido, las sesiones tienen una duración aproximada de 45 a 75 minutos, incluyendo la preparación y el cierre calmante.
+          </div>
+</div>
+<div class="bg-surface-container border border-primary-container/25 rounded-xl overflow-hidden">
+<button aria-expanded="false" class="faq-toggle w-full px-6 py-4 text-left flex justify-between items-center gap-4" type="button">
+<span class="font-title-md text-title-md text-on-surface">¿Dónde están ubicados y cómo agendo mi cita?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden px-6 pb-4 font-body-sm text-body-sm text-on-surface-variant">
+            Atendemos en Colombia de lunes a sábado de 8:00 a.m. a 7:00 p.m. Puedes agendar directamente por WhatsApp o dejando tus datos en el formulario inferior.
+          </div>
+</div>
+<div class="bg-surface-container border border-primary-container/25 rounded-xl overflow-hidden">
+<button aria-expanded="false" class="faq-toggle w-full px-6 py-4 text-left flex justify-between items-center gap-4" type="button">
+<span class="font-title-md text-title-md text-on-surface">¿Qué formas de pago aceptan?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden px-6 pb-4 font-body-sm text-body-sm text-on-surface-variant">
+            Aceptamos transferencias bancarias, tarjetas débito, crédito y efectivo directamente en nuestras instalaciones.
+          </div>
+</div>
+</div>
+<!-- Highlighted Block -->
+<div class="bg-surface-container-high border border-primary-container/50 rounded-xl p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[28px] shrink-0">verified_user</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración sin compromiso</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Conversa con nuestro equipo, resuelve tus dudas y recibe una recomendación honesta.</p>
+</div>
+</div>
+<a class="shrink-0 bg-primary-container text-on-primary-fixed font-label-lg text-label-lg px-5 py-3 rounded-lg transition-colors duration-200 hover:bg-primary" href="https://wa.me/573144062627" rel="noopener noreferrer" target="_blank">
+          Solicitar ahora
+        </a>
+</div>
+</section>
+<!-- 8. ACCIÓN: Contacto -->
+<section class="px-6 py-12" id="contacto">
+<div class="bg-surface-container border border-primary-container/30 rounded-xl p-6 md:p-10 max-w-2xl mx-auto">
+<span class="font-label-sm text-label-sm text-primary block mb-2">AGENDA TU CITA</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mb-2">
+          Da el primer paso para cuidar tu piel
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">
+          Déjanos tus datos y te contactaremos por WhatsApp para confirmar tu horario.
+        </p>
+<form class="space-y-4" id="contact-form">
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1.5" for="nombre">Nombre</label>
+<input class="w-full bg-surface border border-primary-container/30 rounded-lg px-4 py-3 text-on-surface placeholder-outline focus:outline-none focus:border-primary-container" id="nombre" name="nombre" placeholder="Tu nombre completo" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1.5" for="whatsapp">WhatsApp</label>
+<input class="w-full bg-surface border border-primary-container/30 rounded-lg px-4 py-3 text-on-surface placeholder-outline focus:outline-none focus:border-primary-container" id="whatsapp" name="whatsapp" placeholder="Ej. 314 406 2627" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1.5" for="interes">¿Qué te interesa?</label>
+<select class="w-full bg-surface border border-primary-container/30 rounded-lg px-4 py-3 text-on-surface focus:outline-none focus:border-primary-container" id="interes" name="interes" required="">
+<option disabled="" selected="" value="">Selecciona un tratamiento</option>
+<option value="Limpieza Facial Profunda">Limpieza Facial Profunda</option>
+<option value="Bioestimulación y Luminosidad">Bioestimulación y Luminosidad</option>
+<option value="Drenaje Linfático Manual">Drenaje Linfático Manual</option>
+<option value="Moldeo Corporal No Invasivo">Moldeo Corporal No Invasivo</option>
+<option value="Valoración General">Valoración General</option>
+</select>
+</div>
+<button class="w-full bg-primary-container text-on-primary-fixed font-label-lg text-label-lg py-4 rounded-lg transition-colors duration-200 hover:bg-primary" type="submit">
+            Quiero mi valoración
+          </button>
+<div class="hidden p-4 rounded-lg bg-surface-container-high border border-primary-container/40 text-primary font-body-sm text-body-sm text-center" id="form-feedback">
+            ¡Gracias! Hemos recibido tu solicitud. Te escribiremos pronto por WhatsApp.
+          </div>
+</form>
+<div class="mt-4 pt-4 border-t border-primary-container/20 text-center">
+<a class="w-full inline-flex items-center justify-center gap-2 border border-primary-container/40 text-on-surface font-label-lg text-label-lg py-3.5 rounded-lg transition-colors duration-200 hover:border-primary-container" href="https://wa.me/573144062627" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-primary text-[20px]">chat</span>
+            Escribir directo por WhatsApp
+          </a>
+</div>
+<p class="mt-5 font-body-sm text-body-sm text-outline text-center">
+          Al enviar este formulario autorizas el tratamiento de tus datos personales conforme a la Ley 1581 de 2012 de protección de datos en Colombia, exclusivamente para gestionar tu cita en Pure A Center.
+        </p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-low w-full px-6 py-8 pb-24 md:pb-10 flex flex-col items-center text-center gap-4">
+<span class="text-headline-sm font-headline-sm text-primary dark:text-primary font-bold">Pure A Center</span>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-sm text-label-sm transition-colors duration-200 hover:text-primary dark:hover:text-primary" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-sm text-label-sm transition-colors duration-200 hover:text-primary dark:hover:text-primary" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-sm text-label-sm transition-colors duration-200 hover:text-primary dark:hover:text-primary" href="#opiniones">Opiniones</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-sm text-label-sm transition-colors duration-200 hover:text-primary dark:hover:text-primary" href="#contacto">Reservar</a>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+      Pure A Center · Medellín, Colombia · Lun–Sáb 8:00 a.m. – 7:00 p.m.
+    </p>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden bg-surface-container dark:bg-surface-container fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2">
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary-container text-on-primary-container dark:text-on-primary-container rounded-xl px-3 py-1.5 transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined text-[20px]">home</span>
+<span class="text-label-sm font-label-sm mt-0.5">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 transition-all duration-200 hover:text-primary dark:hover:text-primary" href="#servicios">
+<span class="material-symbols-outlined text-[20px]">spa</span>
+<span class="text-label-sm font-label-sm mt-0.5">Servicios</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 transition-all duration-200 hover:text-primary dark:hover:text-primary" href="#opiniones">
+<span class="material-symbols-outlined text-[20px]">reviews</span>
+<span class="text-label-sm font-label-sm mt-0.5">Opiniones</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 transition-all duration-200 hover:text-primary dark:hover:text-primary" href="https://wa.me/573144062627" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span class="text-label-sm font-label-sm mt-0.5">WhatsApp</span>
+</a>
+</nav>
+<script>
+    // FAQ Accordion
+    document.querySelectorAll('.faq-toggle').forEach(button => {
+      button.addEventListener('click', () => {
+        const content = button.nextElementSibling;
+        const icon = button.querySelector('.material-symbols-outlined');
+        const isExpanded = button.getAttribute('aria-expanded') === 'true';
+
+        button.setAttribute('aria-expanded', !isExpanded);
+        content.classList.toggle('hidden');
+        icon.style.transform = isExpanded ? 'rotate(0deg)' : 'rotate(180deg)';
+      });
+    });
+
+    // Form Submission
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('form-feedback').classList.remove('hidden');
+      this.reset();
+    });
+  </script>
+</body></html>

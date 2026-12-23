@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rispa Center · Spa de Bienestar en Colombia</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&amp;family=DM+Serif+Display:ital@0;1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-fixed-variant": "#434844",
+            "on-tertiary-fixed-variant": "#683a3b",
+            "error": "#ba1a1a",
+            "on-primary-fixed": "#002114",
+            "on-error-container": "#93000a",
+            "secondary": "#5b5f5c",
+            "surface-container-high": "#e6e9e7",
+            "on-surface-variant": "#414943",
+            "on-primary-container": "#dcffea",
+            "on-secondary": "#ffffff",
+            "on-surface": "#191c1b",
+            "surface-dim": "#d8dad9",
+            "tertiary-fixed-dim": "#f7b6b6",
+            "inverse-primary": "#a3d1b7",
+            "secondary-fixed": "#dfe4df",
+            "on-secondary-container": "#616562",
+            "surface-bright": "#f8faf8",
+            "primary": "#4F7A64",
+            "on-tertiary-container": "#fff5f4",
+            "on-primary-fixed-variant": "#244f3b",
+            "inverse-surface": "#2e3130",
+            "primary-container": "#4f7a64",
+            "primary-fixed": "#beedd2",
+            "inverse-on-surface": "#eff1ef",
+            "surface-container-low": "#f2f4f2",
+            "on-background": "#191c1b",
+            "surface": "#f8faf8",
+            "on-error": "#ffffff",
+            "surface-container-highest": "#e1e3e1",
+            "tertiary": "#7d4b4c",
+            "surface-container": "#eceeec",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-fixed": "#ffdad9",
+            "primary-fixed-dim": "#a3d1b7",
+            "tertiary-container": "#996364",
+            "outline": "#717973",
+            "error-container": "#ffdad6",
+            "on-secondary-fixed": "#181d1a",
+            "on-tertiary": "#ffffff",
+            "outline-variant": "#c1c8c2",
+            "secondary-container": "#dfe4df",
+            "surface-variant": "#e1e3e1",
+            "secondary-fixed-dim": "#c3c8c3",
+            "surface-tint": "#3c6752",
+            "background": "#f8faf8",
+            "on-tertiary-fixed": "#340f12",
+            "on-primary": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "margin": "1.25rem",
+            "gutter": "1rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2.5rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "headline-sm": ["DM Serif Display"],
+            "label-sm": ["DM Sans"],
+            "body-md": ["DM Sans"],
+            "headline-lg-mobile": ["DM Serif Display"],
+            "headline-md": ["DM Serif Display"],
+            "headline-xl": ["DM Serif Display"],
+            "body-sm": ["DM Sans"],
+            "headline-lg": ["DM Serif Display"],
+            "label-md": ["DM Sans"],
+            "body-lg": ["DM Sans"],
+            "label-lg": ["DM Sans"]
+          },
+          "fontSize": {
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+            "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "400" }],
+            "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .faq-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.25s ease-out;
+    }
+    .faq-item[open] .faq-content {
+      grid-template-rows: 1fr;
+    }
+    .faq-inner {
+      overflow: hidden;
+    }
+    .faq-item[open] .faq-chevron {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 bg-surface dark:bg-inverse-surface w-full">
+<div class="flex justify-between items-center w-full max-w-[1200px] mx-auto px-margin h-16">
+<a class="flex items-center gap-2.5 active:scale-[0.98] transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined text-primary dark:text-inverse-primary" data-icon="spa">spa</span>
+<span class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface dark:text-inverse-on-surface">Rispa Center</span>
+</a>
+<!-- Desktop Navigation -->
+<nav aria-label="Navegación principal" class="hidden md:flex items-center gap-6">
+<a class="text-primary dark:text-inverse-primary font-label-lg text-label-lg px-2 py-1 rounded-lg hover:bg-surface-container-low transition-colors" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg px-2 py-1 rounded-lg hover:bg-surface-container-low transition-colors" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg px-2 py-1 rounded-lg hover:bg-surface-container-low transition-colors" href="#opiniones">Opiniones</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg px-2 py-1 rounded-lg hover:bg-surface-container-low transition-colors" href="#contacto">Contacto</a>
+</nav>
+<a class="bg-primary text-on-primary font-label-lg text-label-lg px-4 py-2 rounded-lg hover:bg-on-primary-fixed-variant active:scale-[0.98] transition-all duration-200" href="https://wa.me/573006246095" rel="noopener noreferrer" target="_blank">
+        Reservar
+      </a>
+</div>
+</header>
+<main>
+<!-- 1. SECCIÓN INICIO (ATENCIÓN) -->
+<section class="relative w-full max-w-[1200px] mx-auto md:px-margin md:pt-space-md" id="inicio">
+<div class="relative w-full min-h-[82vh] md:min-h-[640px] md:rounded-xl overflow-hidden bg-surface-container-low">
+<img alt="Cabina serena de Rispa Center con especialista atendiendo con calma" class="absolute inset-0 w-full h-full object-cover object-center" src="img/eda3b5b79da4.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/55 via-on-surface/15 to-transparent"></div>
+<!-- Tarjeta flotante inferior -->
+<div class="relative z-10 flex flex-col justify-end min-h-[82vh] md:min-h-[640px] p-margin md:p-space-xl">
+<div class="bg-surface-container-lowest/95 backdrop-blur-sm rounded-xl p-space-lg md:p-space-xl max-w-xl shadow-[0_8px_24px_rgba(28,36,32,0.08)]">
+<div class="inline-flex items-center gap-1.5 bg-surface-container-low text-primary font-label-sm text-label-sm px-3 py-1 rounded-full mb-3">
+<span class="material-symbols-outlined text-[16px]" data-icon="verified">verified</span>
+<span>Spa de Bienestar • Atención 1 a 1</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-xl md:text-headline-xl text-on-surface mb-3">
+              Alivia la tensión muscular y devuelve calma a tu cuerpo
+            </h1>
+<p class="font-body-md text-body-md text-on-surface-variant mb-5">
+              Sesiones terapéuticas y rituales faciales personalizados en cabinas privadas para soltar el estrés acumulado desde la primera visita.
+            </p>
+<div class="flex flex-col sm:flex-row gap-3">
+<a class="inline-flex items-center justify-center gap-2 bg-primary text-on-primary font-label-lg text-label-lg px-6 py-3.5 rounded-lg hover:bg-on-primary-fixed-variant active:scale-[0.98] transition-all duration-200 w-full sm:w-auto" href="https://wa.me/573006246095" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]" data-icon="chat">chat</span>
+<span>Agendar por WhatsApp</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 border border-primary text-primary font-label-lg text-label-lg px-6 py-3.5 rounded-lg hover:bg-surface-container-low active:scale-[0.98] transition-all duration-200 w-full sm:w-auto" href="#servicios">
+<span>Ver tratamientos</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. SECCIÓN PROBLEMA (INTERÉS) -->
+<section class="w-full bg-surface-container-lowest py-space-xl" id="problema">
+<div class="max-w-[1200px] mx-auto px-margin">
+<div class="max-w-2xl mx-auto text-center">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Cuando el cuerpo pide una pausa</span>
+<h2 class="font-headline-md text-headline-md md:font-headline-lg md:text-headline-lg text-on-surface mt-2 mb-4">
+            El ritmo diario se siente en tu espalda, cuello y descanso
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+            Pasar horas frente a pantallas, cargar con responsabilidades constantes y postergar tu propio cuidado termina convirtiéndose en nudos musculares, rigidez cervical y cansancio que no se va durmiendo.
+          </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            En Rispa Center te ofrecemos un espacio silencioso y sin afanes para liberar esa carga física y recuperar tu bienestar con atención dedicada solo para ti.
+          </p>
+</div>
+</div>
+</section>
+<!-- 3. SECCIÓN SERVICIOS (INTERÉS) -->
+<section class="w-full bg-surface-container-low py-space-xl" id="servicios">
+<div class="max-w-[1200px] mx-auto px-margin">
+<div class="mb-space-lg">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Nuestros Tratamientos</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mt-1">
+            Rituales diseñados para tu alivio real
+          </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-lg items-start">
+<!-- Foto real del servicio -->
+<div class="md:col-span-5 rounded-xl overflow-hidden bg-surface-container-lowest">
+<img alt="Especialista realizando masaje terapéutico y ritual facial en Rispa Center" class="w-full h-[380px] md:h-[520px] object-cover" src="img/5b22b1c3912d.jpg"/>
+</div>
+<!-- 4 Tratamientos en tarjetas -->
+<div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter">
+<article class="bg-surface-container-lowest rounded-xl p-space-lg border border-primary/15 flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center text-primary mb-3">
+<span class="material-symbols-outlined" data-icon="self_improvement">self_improvement</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Masaje Descontracturante Profundo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Libera nudos persistentes en espalda, hombros y cuello con presión graduada para devolver movilidad y ligereza.
+                </p>
+</div>
+<a class="inline-flex items-center gap-1 text-primary font-label-lg text-label-lg mt-4 hover:underline" href="https://wa.me/573006246095" rel="noopener noreferrer" target="_blank">
+<span>Consultar sesión</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</article>
+<article class="bg-surface-container-lowest rounded-xl p-space-lg border border-primary/15 flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center text-primary mb-3">
+<span class="material-symbols-outlined" data-icon="face_retouching_natural">face_retouching_natural</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Ritual Facial Hidratante</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Limpieza suave, hidratación profunda y masaje facial relajante para devolver frescura y suavidad a tu piel.
+                </p>
+</div>
+<a class="inline-flex items-center gap-1 text-primary font-label-lg text-label-lg mt-4 hover:underline" href="https://wa.me/573006246095" rel="noopener noreferrer" target="_blank">
+<span>Consultar sesión</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</article>
+<article class="bg-surface-container-lowest rounded-xl p-space-lg border border-primary/15 flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center text-primary mb-3">
+<span class="material-symbols-outlined" data-icon="water_drop">water_drop</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Drenaje Linfático Manual</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Maniobras rítmicas y delicadas que favorecen la circulación, reducen la retención de líquidos y brindan descanso inmediato.
+                </p>
+</div>
+<a class="inline-flex items-center gap-1 text-primary font-label-lg text-label-lg mt-4 hover:underline" href="https://wa.me/573006246095" rel="noopener noreferrer" target="_blank">
+<span>Consultar sesión</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</article>
+<article class="bg-surface-container-lowest rounded-xl p-space-lg border border-primary/15 flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center text-primary mb-3">
+<span class="material-symbols-outlined" data-icon="spa">spa</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Terapia de Piedras Calientes</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Calor terapéutico controlado sobre puntos clave de tensión para relajar la musculatura profunda y aquietar la mente.
+                </p>
+</div>
+<a class="inline-flex items-center gap-1 text-primary font-label-lg text-label-lg mt-4 hover:underline" href="https://wa.me/573006246095" rel="noopener noreferrer" target="_blank">
+<span>Consultar sesión</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</article>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. SECCIÓN PROCESO (INTERÉS) -->
+<section class="w-full bg-surface-container-lowest py-space-xl" id="proceso">
+<div class="max-w-[1200px] mx-auto px-margin">
+<div class="text-center max-w-xl mx-auto mb-space-lg">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Tu experiencia paso a paso</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mt-1">
+            Cómo funciona tu visita
+          </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-surface-container-low rounded-xl p-space-lg">
+<span class="font-headline-lg text-headline-lg text-primary block mb-2">01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Valoración inicial</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Conversamos brevemente sobre tus zonas de tensión, nivel de presión preferido y objetivos para elegir el enfoque adecuado.
+            </p>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-lg">
+<span class="font-headline-lg text-headline-lg text-primary block mb-2">02</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Ritual a tu medida</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Disfrutas tu sesión en cabina privada con temperatura agradable, aromaterapia suave y atención dedicada 1 a 1.
+            </p>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-lg">
+<span class="font-headline-lg text-headline-lg text-primary block mb-2">03</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Descanso y seguimiento</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Finalizas sin prisas con recomendaciones prácticas para prolongar el alivio muscular en tu rutina diaria.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. SECCIÓN BENEFICIOS (DESEO) -->
+<section class="w-full bg-surface-container-low py-space-xl" id="beneficios">
+<div class="max-w-[1200px] mx-auto px-margin">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-lg items-center">
+<div class="md:col-span-6 order-2 md:order-1">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Por qué elegirnos</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mt-1 mb-space-md">
+              Un entorno pensado para tu tranquilidad
+            </h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter mb-space-lg">
+<div class="bg-surface-container-lowest rounded-xl p-4 border border-primary/15 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5" data-icon="person">person</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Atención 1 a 1 sin afanes</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Tu tiempo en cabina se respeta de principio a fin.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-4 border border-primary/15 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5" data-icon="meeting_room">meeting_room</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Cabinas privadas y serenas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Espacios limpios, silenciosos y con luz natural.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-4 border border-primary/15 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5" data-icon="eco">eco</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Insumos botánicos seleccionados</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Aceites y fórmulas suaves pensadas para cuidar tu piel.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-4 border border-primary/15 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5" data-icon="support_agent">support_agent</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Acompañamiento por WhatsApp</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Resolvemos tus dudas y agendamos de forma directa.</p>
+</div>
+</div>
+</div>
+<!-- Franja de métricas -->
+<div class="bg-surface-container-lowest rounded-xl p-4 border border-primary/15 grid grid-cols-1 sm:grid-cols-3 gap-4 text-center sm:text-left">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Atención</span>
+<span class="font-label-lg text-label-lg text-primary">Personalizada 1 a 1</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Horario</span>
+<span class="font-label-lg text-label-lg text-primary">Lun - Sáb 9:00 AM - 7:00 PM</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Ubicación</span>
+<span class="font-label-lg text-label-lg text-primary">Colombia</span>
+</div>
+</div>
+</div>
+<!-- Foto del lugar -->
+<div class="md:col-span-6 order-1 md:order-2 rounded-xl overflow-hidden bg-surface-container-lowest">
+<img alt="Recepción y sala de descanso luminosa y acogedora de Rispa Center" class="w-full h-[360px] md:h-[480px] object-cover" src="img/307163105b7b.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. SECCIÓN OPINIONES (DESEO / CONFIANZA) -->
+<section class="w-full bg-surface-container-lowest py-space-xl" id="opiniones">
+<div class="max-w-[1200px] mx-auto px-margin">
+<div class="text-center max-w-xl mx-auto mb-space-lg">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Experiencias</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mt-1">
+            Lo que valoran quienes nos visitan
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+            Ejemplo: aquí van sus reseñas reales de Google
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<article class="bg-surface-container-low rounded-xl p-space-lg flex flex-col justify-between">
+<div>
+<div aria-label="5 de 5 estrellas" class="flex items-center gap-0.5 text-primary mb-3">
+<span class="material-symbols-outlined text-[18px]" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                "Llegué con mucha tensión en el cuello por el trabajo y salí sintiéndome otra persona. El lugar es muy tranquilo y la atención fue súper cuidadosa."
+              </p>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface mt-4">Camila R.</p>
+</article>
+<article class="bg-surface-container-low rounded-xl p-space-lg flex flex-col justify-between">
+<div>
+<div aria-label="5 de 5 estrellas" class="flex items-center gap-0.5 text-primary mb-3">
+<span class="material-symbols-outlined text-[18px]" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                "Me encantó el ritual facial hidratante. Me explicaron todo antes de empezar, sin afanes, y mi piel quedó muy fresca y descansada."
+              </p>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface mt-4">Laura M.</p>
+</article>
+<article class="bg-surface-container-low rounded-xl p-space-lg flex flex-col justify-between">
+<div>
+<div aria-label="5 de 5 estrellas" class="flex items-center gap-0.5 text-primary mb-3">
+<span class="material-symbols-outlined text-[18px]" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                "Excelente servicio desde que escribí por WhatsApp. Cabina impecable, puntualidad y un masaje descontracturante que realmente alivia."
+              </p>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface mt-4">Andrés G.</p>
+</article>
+</div>
+</div>
+</section>
+<!-- 7. SECCIÓN PREGUNTAS FRECUENTES (CONFIANZA) -->
+<section class="w-full bg-surface-container-low py-space-xl" id="preguntas">
+<div class="max-w-[1200px] mx-auto px-margin">
+<div class="max-w-2xl mx-auto">
+<div class="text-center mb-space-lg">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Resolvemos tus dudas</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mt-1">
+              Preguntas frecuentes
+            </h2>
+</div>
+<div class="space-y-3 mb-space-lg">
+<details class="faq-item bg-surface-container-lowest rounded-xl border border-primary/15 px-space-lg py-4">
+<summary class="flex items-center justify-between cursor-pointer list-none font-label-lg text-label-lg text-on-surface">
+<span>¿Cuál es el valor de los tratamientos y cómo funciona la valoración?</span>
+<span class="material-symbols-outlined faq-chevron text-primary transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="faq-content">
+<div class="faq-inner pt-3 font-body-sm text-body-sm text-on-surface-variant">
+                  Al escribirnos por WhatsApp realizamos una valoración inicial sin costo para entender tus molestias o necesidades y enviarte el valor exacto del ritual recomendado antes de agendar.
+                </div>
+</div>
+</details>
+<details class="faq-item bg-surface-container-lowest rounded-xl border border-primary/15 px-space-lg py-4">
+<summary class="flex items-center justify-between cursor-pointer list-none font-label-lg text-label-lg text-on-surface">
+<span>¿Cuánto dura cada sesión?</span>
+<span class="material-symbols-outlined faq-chevron text-primary transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="faq-content">
+<div class="faq-inner pt-3 font-body-sm text-body-sm text-on-surface-variant">
+                  Dependiendo del tratamiento elegido, las sesiones tienen una duración aproximada entre 50 y 75 minutos, incluyendo el tiempo de bienvenida y cierre en cabina.
+                </div>
+</div>
+</details>
+<details class="faq-item bg-surface-container-lowest rounded-xl border border-primary/15 px-space-lg py-4">
+<summary class="flex items-center justify-between cursor-pointer list-none font-label-lg text-label-lg text-on-surface">
+<span>¿Dónde están ubicados y cómo agendo mi cita?</span>
+<span class="material-symbols-outlined faq-chevron text-primary transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="faq-content">
+<div class="faq-inner pt-3 font-body-sm text-body-sm text-on-surface-variant">
+                  Atendemos en Colombia de lunes a sábado de 9:00 AM a 7:00 PM con cita previa. Puedes agendar directamente por WhatsApp o dejando tus datos en el formulario de esta página.
+                </div>
+</div>
+</details>
+<details class="faq-item bg-surface-container-lowest rounded-xl border border-primary/15 px-space-lg py-4">
+<summary class="flex items-center justify-between cursor-pointer list-none font-label-lg text-label-lg text-on-surface">
+<span>¿Qué formas de pago aceptan?</span>
+<span class="material-symbols-outlined faq-chevron text-primary transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="faq-content">
+<div class="faq-inner pt-3 font-body-sm text-body-sm text-on-surface-variant">
+                  Aceptamos transferencias electrónicas, tarjetas débito y crédito, y pago en efectivo directamente en nuestras instalaciones.
+                </div>
+</div>
+</details>
+</div>
+<!-- Bloque destacado: Valoración sin compromiso -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg border border-primary/20 flex flex-col sm:flex-row items-center justify-between gap-4">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración sin compromiso</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                Cuéntanos qué sientes y te orientamos sobre el tratamiento ideal para ti.
+              </p>
+</div>
+<a class="bg-primary text-on-primary font-label-lg text-label-lg px-5 py-3 rounded-lg hover:bg-on-primary-fixed-variant active:scale-[0.98] transition-all duration-200 whitespace-nowrap w-full sm:w-auto text-center" href="https://wa.me/573006246095" rel="noopener noreferrer" target="_blank">
+              Escribir por WhatsApp
+            </a>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. SECCIÓN CONTACTO (ACCIÓN) -->
+<section class="w-full bg-surface-container-lowest py-space-xl" id="contacto">
+<div class="max-w-[1200px] mx-auto px-margin">
+<div class="max-w-xl mx-auto bg-surface-container-low rounded-xl p-space-lg md:p-space-xl">
+<div class="text-center mb-space-lg">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Reserva tu espacio</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mt-1">
+              Solicita tu valoración
+            </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Déjanos tus datos y te contactaremos por WhatsApp para confirmar disponibilidad.
+            </p>
+</div>
+<form class="space-y-4" id="contact-form">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="nombre">Nombre</label>
+<input class="w-full min-h-[48px] bg-surface-container-lowest border border-primary/25 rounded-lg px-4 font-body-sm text-body-sm text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="nombre" name="nombre" placeholder="Tu nombre completo" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="whatsapp">WhatsApp</label>
+<input class="w-full min-h-[48px] bg-surface-container-lowest border border-primary/25 rounded-lg px-4 font-body-sm text-body-sm text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="whatsapp" name="whatsapp" placeholder="Ej. 300 123 4567" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="interes">¿Qué te interesa?</label>
+<select class="w-full min-h-[48px] bg-surface-container-lowest border border-primary/25 rounded-lg px-4 font-body-sm text-body-sm text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="interes" name="interes" required="">
+<option value="">Selecciona una opción</option>
+<option value="Masaje Descontracturante Profundo">Masaje Descontracturante Profundo</option>
+<option value="Ritual Facial Hidratante">Ritual Facial Hidratante</option>
+<option value="Drenaje Linfático Manual">Drenaje Linfático Manual</option>
+<option value="Terapia de Piedras Calientes">Terapia de Piedras Calientes</option>
+</select>
+</div>
+<button class="w-full bg-primary text-on-primary font-label-lg text-label-lg py-3.5 px-6 rounded-lg hover:bg-on-primary-fixed-variant active:scale-[0.98] transition-all duration-200" type="submit">
+              Quiero mi valoración
+            </button>
+</form>
+<div class="mt-4 pt-4 border-t border-outline-variant/40 text-center">
+<a class="inline-flex items-center justify-center gap-2 border border-primary text-primary font-label-lg text-label-lg px-6 py-3 rounded-lg hover:bg-surface-container-lowest active:scale-[0.98] transition-all duration-200 w-full" href="https://wa.me/573006246095" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]" data-icon="chat">chat</span>
+<span>Escribir directo por WhatsApp</span>
+</a>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-3">
+              Tus datos se usan únicamente para coordinar tu cita y valoración en Rispa Center.
+            </p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface w-full px-margin py-space-xl pb-24 md:pb-space-xl">
+<div class="max-w-[1200px] mx-auto flex flex-col items-center text-center">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-primary dark:text-inverse-primary" data-icon="spa">spa</span>
+<span class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface">Rispa Center</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant mb-4">
+        Rispa Center · Colombia · Lun - Sáb 9:00 AM - 7:00 PM
+      </p>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-on-surface-variant dark:text-surface-variant font-label-sm text-label-sm hover:text-primary transition-colors" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-sm text-label-sm hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-sm text-label-sm hover:text-primary transition-colors" href="#opiniones">Opiniones</a>
+<a class="text-primary dark:text-inverse-primary font-label-sm text-label-sm hover:underline" href="https://wa.me/573006246095" rel="noopener noreferrer" target="_blank">Reservar</a>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Móvil fijo tipo app nativa) -->
+<nav aria-label="Menú inferior móvil" class="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-surface-container-lowest dark:bg-inverse-surface shadow-[0_-4px_20px_rgba(28,36,32,0.06)] flex justify-around items-center px-2 py-2">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl px-3 py-1.5 active:scale-[0.98] transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined text-[20px]" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm mt-0.5">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-3 py-1.5 hover:bg-surface-container-low rounded-xl active:scale-[0.98] transition-all duration-200" href="#servicios">
+<span class="material-symbols-outlined text-[20px]" data-icon="spa">spa</span>
+<span class="font-label-sm text-label-sm mt-0.5">Servicios</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-3 py-1.5 hover:bg-surface-container-low rounded-xl active:scale-[0.98] transition-all duration-200" href="#opiniones">
+<span class="material-symbols-outlined text-[20px]" data-icon="star">star</span>
+<span class="font-label-sm text-label-sm mt-0.5">Opiniones</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-xl px-3 py-1.5 active:scale-[0.98] transition-all duration-200" href="https://wa.me/573006246095" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]" data-icon="chat">chat</span>
+<span class="font-label-sm text-label-sm mt-0.5">WhatsApp</span>
+</a>
+</nav>
+<script>
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const whatsapp = document.getElementById('whatsapp').value.trim();
+      const interes = document.getElementById('interes').value;
+      const mensaje = encodeURIComponent(
+        `Hola Rispa Center, soy ${nombre} (${whatsapp}). Me interesa solicitar una valoración para: ${interes}.`
+      );
+      window.open(`https://wa.me/573006246095?text=${mensaje}`, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body></html>

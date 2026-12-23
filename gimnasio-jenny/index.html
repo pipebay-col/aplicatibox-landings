@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="es-CO"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gimnasio Jenny | Spa de Bienestar en Colombia</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Gloock&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary-container": "#85c573",
+            "on-primary-fixed": "#3d0023",
+            "primary-fixed-dim": "#da93b7",
+            "on-tertiary-fixed": "#012200",
+            "surface-variant": "#492a48",
+            "outline-variant": "#534248",
+            "on-background": "#ffd6f9",
+            "on-tertiary-fixed-variant": "#16520e",
+            "on-primary": "#ffffff",
+            "surface-tint": "#792951",
+            "on-secondary": "#452638",
+            "tertiary-container": "#16520e",
+            "on-primary-container": "#792951",
+            "error": "#ffb4ab",
+            "surface-container-lowest": "#1e031f",
+            "surface-bright": "#4e2e4d",
+            "on-primary-fixed-variant": "#792951",
+            "inverse-on-surface": "#442544",
+            "secondary-fixed": "#ffd8ea",
+            "on-surface-variant": "#d8c1c8",
+            "tertiary-fixed": "#b1f49d",
+            "on-secondary-container": "#d5a9bf",
+            "outline": "#a08b92",
+            "background": "#230825",
+            "error-container": "#93000a",
+            "surface-dim": "#230825",
+            "on-tertiary": "#013a00",
+            "surface": "#230825",
+            "surface-container": "#311432",
+            "on-secondary-fixed-variant": "#5e3c4f",
+            "tertiary": "#96d783",
+            "inverse-primary": "#964169",
+            "on-surface": "#ffd6f9",
+            "on-error-container": "#ffdad6",
+            "on-secondary-fixed": "#2e1223",
+            "secondary": "#E7B9D0",
+            "inverse-surface": "#ffd6f9",
+            "tertiary-fixed-dim": "#96d783",
+            "primary-fixed": "#da93b7",
+            "secondary-container": "#5e3c4f",
+            "primary-container": "#da93b7",
+            "surface-container-highest": "#492a48",
+            "secondary-fixed-dim": "#e8bad1",
+            "surface-container-high": "#3d1f3d",
+            "surface-container-low": "#2d102e",
+            "on-error": "#690005",
+            "primary": "#792951"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "2rem",
+            "gutter": "1rem",
+            "space-md": "1rem",
+            "space-lg": "1.5rem",
+            "margin": "1.25rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Gloock"],
+            "headline-sm": ["Gloock"],
+            "body-lg": ["Figtree"],
+            "headline-lg-mobile": ["Gloock"],
+            "body-md": ["Figtree"],
+            "label-sm": ["Figtree"],
+            "title-md": ["Figtree"],
+            "headline-lg": ["Gloock"],
+            "title-lg": ["Figtree"],
+            "label-lg": ["Figtree"]
+          },
+          "fontSize": {
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "400" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.03em", "fontWeight": "500" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body-lg text-body-lg antialiased pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 w-full bg-surface dark:bg-surface">
+<div class="flex justify-between items-center w-full px-5 h-16 max-w-5xl mx-auto">
+<button aria-label="Abrir menú" class="p-2 -ml-2 rounded-full text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container dark:hover:bg-surface-container hover:text-on-surface dark:hover:text-on-surface active:scale-95 transition-all duration-200 md:hidden" id="menu-toggle" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<a class="font-headline-sm text-headline-sm text-on-surface dark:text-on-surface font-bold tracking-tight" href="#inicio">
+        Gimnasio Jenny
+      </a>
+<nav class="hidden md:flex items-center gap-6">
+<a class="font-label-sm text-label-sm text-primary dark:text-primary font-semibold" href="#inicio">Inicio</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface transition-colors" href="#servicios">Servicios</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface transition-colors" href="#opiniones">Opiniones</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface transition-colors" href="#contacto">Contacto</a>
+</nav>
+<a aria-label="Agendar cita" class="p-2 -mr-2 rounded-full text-primary dark:text-primary hover:bg-surface-container dark:hover:bg-surface-container active:scale-95 transition-all duration-200" href="#contacto">
+<span class="material-symbols-outlined">calendar_today</span>
+</a>
+</div>
+<!-- Mobile Quick Drawer -->
+<div class="hidden md:hidden bg-surface-container-low px-5 py-4 space-y-3" id="mobile-drawer">
+<a class="block font-body-md text-body-md text-on-surface-variant hover:text-primary py-1" href="#problema">¿Por qué venir?</a>
+<a class="block font-body-md text-body-md text-on-surface-variant hover:text-primary py-1" href="#proceso">Cómo funciona</a>
+<a class="block font-body-md text-body-md text-on-surface-variant hover:text-primary py-1" href="#beneficios">Nuestro espacio</a>
+<a class="block font-body-md text-body-md text-on-surface-variant hover:text-primary py-1" href="#preguntas">Preguntas frecuentes</a>
+</div>
+</header>
+<main class="max-w-5xl mx-auto">
+<!-- 1. INICIO (ATENCIÓN) -->
+<section class="px-5 pt-6 pb-10 md:py-16" id="inicio">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+<div class="md:col-span-7 space-y-5">
+<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface-container-high border border-secondary/20">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-secondary">Spa de Bienestar • Colombia</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Libera la tensión de tu cuerpo y recupera tu descanso real hoy
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+            Rituales terapéuticos y cuidado facial en cabinas privadas, diseñados para que salgas con el cuerpo ligero, la mente serena y la piel renovada desde la primera sesión.
+          </p>
+<div class="pt-2 flex flex-col sm:flex-row gap-3">
+<a class="inline-flex items-center justify-center gap-2.5 min-h-[54px] px-6 rounded-xl bg-primary-container text-on-surface font-label-lg text-label-lg hover:bg-surface-bright active:scale-95 transition-all duration-200" href="https://wa.me/573168866620" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Agendar por WhatsApp</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 min-h-[54px] px-6 rounded-xl border border-secondary/30 text-secondary font-label-lg text-label-lg hover:bg-surface-container-high active:scale-95 transition-all duration-200" href="#servicios">
+<span>Ver tratamientos</span>
+</a>
+</div>
+</div>
+<div class="md:col-span-5 flex justify-center pt-2">
+<div class="relative w-64 h-80 sm:w-72 sm:h-96 flex items-center justify-center">
+<div class="absolute inset-4 rounded-full bg-secondary/25 blur-2xl pointer-events-none"></div>
+<div class="relative w-full h-full rounded-full overflow-hidden border border-secondary/25 bg-surface-container-high p-1.5">
+<img alt="Mujer relajada disfrutando de un tratamiento facial y masaje terapéutico en Gimnasio Jenny" class="w-full h-full object-cover rounded-full" src="img/324854837353.jpg"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. PROBLEMA (INTERÉS) -->
+<section class="px-5 py-8" id="problema">
+<div class="rounded-xl bg-surface-container-low border border-secondary/15 p-6 md:p-8 space-y-4">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Cuando el cuerpo pide una pausa</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">
+          ¿Sientes que el cansancio se queda guardado en tu espalda y ni el fin de semana te alcanza para descansar?
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Las jornadas largas, el estrés diario y la falta de sueño profundo van acumulando nudos musculares, pesadez y agotamiento físico. En Gimnasio Jenny te ofrecemos un refugio tranquilo donde desconectarte del ruido y devolverle a tu cuerpo el equilibrio que necesita.
+        </p>
+</div>
+</section>
+<!-- 3. SERVICIOS (INTERÉS) -->
+<section class="px-5 py-10 space-y-6" id="servicios">
+<div class="space-y-2">
+<span class="font-label-sm text-label-sm text-secondary">Nuestros rituales</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Tratamientos pensados para tu bienestar</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-stretch">
+<div class="md:col-span-5 rounded-xl overflow-hidden border border-secondary/20 bg-surface-container-high">
+<img alt="Especialista realizando masaje descontracturante con aceites esenciales en Gimnasio Jenny" class="w-full h-72 md:h-full object-cover" src="img/a86d20a9e379.jpg"/>
+</div>
+<div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+<article class="rounded-xl bg-surface-container-high border border-secondary/15 p-5 space-y-3">
+<div class="w-11 h-11 rounded-lg bg-primary-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">self_improvement</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Masaje Terapéutico Descontracturante</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Alivia nudos profundos en cuello, hombros y espalda baja para devolverte movilidad y ligereza inmediata.
+            </p>
+</article>
+<article class="rounded-xl bg-surface-container-high border border-secondary/15 p-5 space-y-3">
+<div class="w-11 h-11 rounded-lg bg-primary-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">face_retouching_natural</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Ritual Facial Renovador</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Limpieza profunda, hidratación botánica y masaje facial que suaviza líneas de tensión y devuelve luminosidad.
+            </p>
+</article>
+<article class="rounded-xl bg-surface-container-high border border-secondary/15 p-5 space-y-3">
+<div class="w-11 h-11 rounded-lg bg-primary-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">water_drop</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Drenaje Linfático Manual</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Maniobras suaves y rítmicas que reducen la retención de líquidos, desinflaman y mejoran la circulación.
+            </p>
+</article>
+<article class="rounded-xl bg-surface-container-high border border-secondary/15 p-5 space-y-3">
+<div class="w-11 h-11 rounded-lg bg-primary-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">spa</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Terapia de Piedras Calientes</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Calor terapéutico constante que relaja la musculatura profunda y induce un estado de calma total.
+            </p>
+</article>
+</div>
+</div>
+</section>
+<!-- 4. PROCESO (INTERÉS) -->
+<section class="px-5 py-10 space-y-6" id="proceso">
+<div class="space-y-2">
+<span class="font-label-sm text-label-sm text-secondary">Tu visita paso a paso</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Así cuidamos tu experiencia</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div class="rounded-xl bg-surface-container-low border border-secondary/15 p-5 space-y-2">
+<span class="font-headline-md text-headline-md text-primary">01</span>
+<h3 class="font-title-md text-title-md text-on-surface">Valoración inicial</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Conversamos unos minutos sobre tus zonas de tensión, nivel de estrés y objetivos para elegir el enfoque ideal.
+          </p>
+</div>
+<div class="rounded-xl bg-surface-container-low border border-secondary/15 p-5 space-y-2">
+<span class="font-headline-md text-headline-md text-primary">02</span>
+<h3 class="font-title-md text-title-md text-on-surface">Ritual a tu medida</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Disfrutas tu sesión en cabina privada con presión ajustada a tu cuerpo, aromas cálidos y cero interrupciones.
+          </p>
+</div>
+<div class="rounded-xl bg-surface-container-low border border-secondary/15 p-5 space-y-2">
+<span class="font-headline-md text-headline-md text-primary">03</span>
+<h3 class="font-title-md text-title-md text-on-surface">Descanso y seguimiento</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Te damos recomendaciones prácticas para prolongar el alivio en casa y te acompañamos por WhatsApp.
+          </p>
+</div>
+</div>
+</section>
+<!-- 5. BENEFICIOS (DESEO) -->
+<section class="px-5 py-10 space-y-6" id="beneficios">
+<div class="space-y-2">
+<span class="font-label-sm text-label-sm text-secondary">La diferencia Gimnasio Jenny</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Un espacio creado para tu calma</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
+<div class="md:col-span-5 rounded-xl overflow-hidden border border-secondary/20 bg-surface-container-high">
+<img alt="Cabina privada y sala de descanso serena en Gimnasio Jenny Colombia" class="w-full h-72 md:h-80 object-cover" src="img/bffbcd6f33bd.jpg"/>
+</div>
+<div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="rounded-xl bg-surface-container-high border border-secondary/15 p-4 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">person</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Atención 1 a 1 sin afanes</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Tu tiempo se respeta de principio a fin.</p>
+</div>
+</div>
+<div class="rounded-xl bg-surface-container-high border border-secondary/15 p-4 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">meeting_room</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Cabinas privadas y serenas</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Iluminación tenue y ambiente silencioso.</p>
+</div>
+</div>
+<div class="rounded-xl bg-surface-container-high border border-secondary/15 p-4 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">eco</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Insumos botánicos seleccionados</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Aceites y esencias suaves con tu piel.</p>
+</div>
+</div>
+<div class="rounded-xl bg-surface-container-high border border-secondary/15 p-4 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">support_agent</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Acompañamiento por WhatsApp</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Respuesta cercana para agendar o resolver dudas.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Franja de métricas -->
+<div class="rounded-xl bg-surface-container-low border border-secondary/20 p-5 grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
+<div>
+<p class="font-label-sm text-label-sm text-secondary">Atención</p>
+<p class="font-title-md text-title-md text-on-surface">Personalizada 1 a 1</p>
+</div>
+<div class="sm:border-x sm:border-secondary/15">
+<p class="font-label-sm text-label-sm text-secondary">Horario</p>
+<p class="font-title-md text-title-md text-on-surface">Lun–Sáb 8:00 a.m. – 8:00 p.m.</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-secondary">Ubicación</p>
+<p class="font-title-md text-title-md text-on-surface">Colombia</p>
+</div>
+</div>
+</section>
+<!-- 6. OPINIONES (DESEO / CONFIANZA) -->
+<section class="px-5 py-10 space-y-6" id="opiniones">
+<div class="space-y-1.5">
+<span class="font-label-sm text-label-sm text-secondary">Experiencias</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Lo que sienten quienes nos visitan</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Ejemplo: aquí van sus reseñas reales de Google</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<article class="rounded-xl bg-surface-container-high border border-secondary/15 p-5 space-y-3">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            "Llegué con un dolor fuerte en los hombros y salí sintiéndome liviana. El lugar es súper tranquilo y la atención muy dedicada."
+          </p>
+<p class="font-label-sm text-label-sm text-secondary">Camila R.</p>
+</article>
+<article class="rounded-xl bg-surface-container-high border border-secondary/15 p-5 space-y-3">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            "Me encantó el ritual facial y la calma de la cabina. No te atienden con afán y eso hace toda la diferencia."
+          </p>
+<p class="font-label-sm text-label-sm text-secondary">Natalia M.</p>
+</article>
+<article class="rounded-xl bg-surface-container-high border border-secondary/15 p-5 space-y-3">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            "Excelente espacio para desconectarse después de la semana laboral. Muy fácil agendar por WhatsApp."
+          </p>
+<p class="font-label-sm text-label-sm text-secondary">Andrés G.</p>
+</article>
+</div>
+</section>
+<!-- 7. PREGUNTAS FRECUENTES (CONFIANZA) -->
+<section class="px-5 py-10 space-y-6" id="preguntas">
+<div class="space-y-2">
+<span class="font-label-sm text-label-sm text-secondary">Resolvemos tus dudas</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Preguntas frecuentes</h2>
+</div>
+<div class="space-y-3" id="faq-accordion">
+<div class="rounded-xl bg-surface-container-low border border-secondary/15 overflow-hidden">
+<button class="faq-trigger w-full px-5 py-4 flex items-center justify-between text-left gap-4" type="button">
+<span class="font-title-md text-title-md text-on-surface">¿Cuál es el precio y cómo funciona la valoración?</span>
+<span class="material-symbols-outlined text-secondary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden px-5 pb-4 font-body-md text-body-md text-on-surface-variant">
+            El valor depende del ritual que elijas. Antes de iniciar hacemos una valoración breve sin compromiso para recomendarte la sesión ideal según tus necesidades.
+          </div>
+</div>
+<div class="rounded-xl bg-surface-container-low border border-secondary/15 overflow-hidden">
+<button class="faq-trigger w-full px-5 py-4 flex items-center justify-between text-left gap-4" type="button">
+<span class="font-title-md text-title-md text-on-surface">¿Cuánto dura cada sesión?</span>
+<span class="material-symbols-outlined text-secondary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden px-5 pb-4 font-body-md text-body-md text-on-surface-variant">
+            Nuestras sesiones tienen una duración aproximada entre 50 y 75 minutos, incluyendo el tiempo de valoración inicial y descanso posterior.
+          </div>
+</div>
+<div class="rounded-xl bg-surface-container-low border border-secondary/15 overflow-hidden">
+<button class="faq-trigger w-full px-5 py-4 flex items-center justify-between text-left gap-4" type="button">
+<span class="font-title-md text-title-md text-on-surface">¿Dónde están ubicados y cómo agendo mi cita?</span>
+<span class="material-symbols-outlined text-secondary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden px-5 pb-4 font-body-md text-body-md text-on-surface-variant">
+            Estamos en Colombia y atendemos con cita previa de lunes a sábado de 8:00 a.m. a 8:00 p.m. Puedes agendar directamente por WhatsApp o en el formulario de abajo.
+          </div>
+</div>
+<div class="rounded-xl bg-surface-container-low border border-secondary/15 overflow-hidden">
+<button class="faq-trigger w-full px-5 py-4 flex items-center justify-between text-left gap-4" type="button">
+<span class="font-title-md text-title-md text-on-surface">¿Qué formas de pago aceptan?</span>
+<span class="material-symbols-outlined text-secondary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden px-5 pb-4 font-body-md text-body-md text-on-surface-variant">
+            Aceptamos efectivo, transferencia bancaria y billeteras digitales al momento de tu visita.
+          </div>
+</div>
+</div>
+<!-- Bloque destacado -->
+<div class="rounded-xl bg-primary-container/40 border border-secondary/25 p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div class="space-y-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración sin compromiso</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Cuéntanos qué buscas aliviar y te orientamos antes de agendar.</p>
+</div>
+<a class="inline-flex items-center justify-center min-h-[48px] px-5 rounded-xl bg-primary-container text-on-surface font-label-lg text-label-lg shrink-0 hover:bg-surface-bright transition-colors" href="#contacto">
+          Solicitar orientación
+        </a>
+</div>
+</section>
+<!-- 8. CONTACTO (ACCIÓN) -->
+<section class="px-5 py-10" id="contacto">
+<div class="rounded-xl bg-surface-container-high border border-secondary/20 p-6 md:p-8 space-y-6">
+<div class="space-y-2">
+<span class="font-label-sm text-label-sm text-secondary">Reserva tu momento</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Agenda tu valoración</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Déjanos tus datos y te respondemos por WhatsApp para confirmar tu horario.
+          </p>
+</div>
+<form class="space-y-4" id="contact-form">
+<div class="space-y-1.5">
+<label class="block font-label-lg text-label-lg text-on-surface" for="nombre">Nombre</label>
+<input class="w-full min-h-[52px] rounded-xl bg-surface-container-low border border-secondary/25 px-4 text-on-surface placeholder:text-on-surface-variant/60 focus:border-secondary focus:ring-0" id="nombre" name="nombre" placeholder="Tu nombre completo" required="" type="text"/>
+</div>
+<div class="space-y-1.5">
+<label class="block font-label-lg text-label-lg text-on-surface" for="whatsapp">WhatsApp</label>
+<input class="w-full min-h-[52px] rounded-xl bg-surface-container-low border border-secondary/25 px-4 text-on-surface placeholder:text-on-surface-variant/60 focus:border-secondary focus:ring-0" id="whatsapp" name="whatsapp" placeholder="Ej: 316 886 6620" required="" type="tel"/>
+</div>
+<div class="space-y-1.5">
+<label class="block font-label-lg text-label-lg text-on-surface" for="interes">¿Qué te interesa?</label>
+<select class="w-full min-h-[52px] rounded-xl bg-surface-container-low border border-secondary/25 px-4 text-on-surface focus:border-secondary focus:ring-0" id="interes" name="interes">
+<option value="Masaje Terapéutico Descontracturante">Masaje Terapéutico Descontracturante</option>
+<option value="Ritual Facial Renovador">Ritual Facial Renovador</option>
+<option value="Drenaje Linfático Manual">Drenaje Linfático Manual</option>
+<option value="Terapia de Piedras Calientes">Terapia de Piedras Calientes</option>
+<option value="Valoración sin compromiso">Valoración sin compromiso</option>
+</select>
+</div>
+<div class="pt-2 flex flex-col sm:flex-row gap-3">
+<button class="w-full sm:w-auto flex-1 min-h-[54px] px-6 rounded-xl bg-primary-container text-on-surface font-label-lg text-label-lg hover:bg-surface-bright active:scale-95 transition-all duration-200" type="submit">
+              Quiero mi valoración
+            </button>
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-[54px] px-6 rounded-xl border border-secondary/30 text-secondary font-label-lg text-label-lg hover:bg-surface-container-low active:scale-95 transition-all duration-200" href="https://wa.me/573168866620" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>WhatsApp directo</span>
+</a>
+</div>
+<p class="hidden font-body-md text-body-md text-tertiary pt-1" id="form-feedback">
+            ¡Gracias! Redirigiendo a WhatsApp para confirmar tu valoración.
+          </p>
+</form>
+<p class="font-label-sm text-label-sm text-on-surface-variant/80">
+          Aviso de privacidad: tus datos se usan únicamente para coordinar tu cita y brindarte información sobre nuestros servicios en Gimnasio Jenny.
+        </p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest flex flex-col items-center text-center px-5 py-8 gap-4 w-full pb-24 md:pb-10">
+<p class="font-headline-sm text-headline-sm text-on-surface dark:text-on-surface">Gimnasio Jenny</p>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant">
+      Gimnasio Jenny · Colombia · Lun - Sáb: 8:00 AM - 8:00 PM
+    </p>
+<div class="flex flex-wrap justify-center gap-5">
+<a class="font-label-sm text-label-sm text-primary dark:text-primary hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#inicio">Inicio</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#servicios">Servicios</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#opiniones">Opiniones</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#contacto">Contacto</a>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Fixed) -->
+<nav class="fixed bottom-0 left-0 right-0 w-full z-50 md:hidden bg-surface-container dark:bg-surface-container flex justify-around items-center px-2 py-2">
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary-container text-on-primary-container dark:text-on-primary-container rounded-full px-4 py-1.5 active:scale-95 transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined text-[20px]">home</span>
+<span class="font-label-sm text-label-sm">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-4 py-1.5 hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface rounded-full active:scale-95 transition-all duration-200" href="#servicios">
+<span class="material-symbols-outlined text-[20px]">spa</span>
+<span class="font-label-sm text-label-sm">Servicios</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-4 py-1.5 hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface rounded-full active:scale-95 transition-all duration-200" href="#opiniones">
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="font-label-sm text-label-sm">Opiniones</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-tertiary-container text-tertiary rounded-full px-4 py-1.5 active:scale-95 transition-all duration-200" href="https://wa.me/573168866620" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span class="font-label-sm text-label-sm">WhatsApp</span>
+</a>
+</nav>
+<script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    if (menuToggle && mobileDrawer) {
+      menuToggle.addEventListener('click', () => {
+        mobileDrawer.classList.toggle('hidden');
+      });
+      mobileDrawer.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => mobileDrawer.classList.add('hidden'));
+      });
+    }
+
+    document.querySelectorAll('.faq-trigger').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const content = btn.nextElementSibling;
+        const icon = btn.querySelector('.material-symbols-outlined');
+        const isHidden = content.classList.contains('hidden');
+        document.querySelectorAll('.faq-content').forEach(el => el.classList.add('hidden'));
+        document.querySelectorAll('.faq-trigger .material-symbols-outlined').forEach(ic => ic.classList.remove('rotate-180'));
+        if (isHidden) {
+          content.classList.remove('hidden');
+          icon.classList.add('rotate-180');
+        }
+      });
+    });
+
+    const contactForm = document.getElementById('contact-form');
+    const formFeedback = document.getElementById('form-feedback');
+    if (contactForm) {
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const nombre = document.getElementById('nombre').value.trim();
+        const whatsapp = document.getElementById('whatsapp').value.trim();
+        const interes = document.getElementById('interes').value;
+        formFeedback.classList.remove('hidden');
+        const msg = encodeURIComponent(`Hola Gimnasio Jenny, soy ${nombre} (${whatsapp}). Me interesa: ${interes}.`);
+        window.open(`https://wa.me/573168866620?text=${msg}`, '_blank');
+      });
+    }
+  </script>
+</body></html>

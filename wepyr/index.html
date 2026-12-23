@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wepyr | Centro de Estética Especializada en Colombia</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Gloock&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary-fixed": "#da93b7",
+            "on-primary-fixed-variant": "#792951",
+            "tertiary-fixed-dim": "#96d783",
+            "surface-tint": "#792951",
+            "background": "#230825",
+            "secondary-fixed": "#ffd8ea",
+            "on-tertiary-fixed": "#012200",
+            "error": "#ffb4ab",
+            "on-primary-container": "#792951",
+            "inverse-on-surface": "#442544",
+            "surface-variant": "#492a48",
+            "tertiary": "#96d783",
+            "on-secondary-fixed-variant": "#5e3c4f",
+            "surface-container-low": "#2d102e",
+            "surface": "#230825",
+            "surface-dim": "#230825",
+            "secondary": "#E7B9D0",
+            "tertiary-fixed": "#b1f49d",
+            "secondary-fixed-dim": "#e8bad1",
+            "on-secondary": "#452638",
+            "inverse-primary": "#964169",
+            "error-container": "#93000a",
+            "surface-container-lowest": "#1e031f",
+            "on-tertiary": "#013a00",
+            "on-error-container": "#ffdad6",
+            "surface-container": "#311432",
+            "primary": "#792951",
+            "secondary-container": "#5e3c4f",
+            "on-error": "#690005",
+            "outline": "#a08b92",
+            "outline-variant": "#534248",
+            "on-secondary-container": "#d5a9bf",
+            "on-tertiary-fixed-variant": "#16520e",
+            "inverse-surface": "#ffd6f9",
+            "on-primary-fixed": "#3d0023",
+            "on-surface-variant": "#d8c1c8",
+            "on-surface": "#ffd6f9",
+            "primary-container": "#da93b7",
+            "on-background": "#ffd6f9",
+            "on-primary": "#ffffff",
+            "surface-container-highest": "#492a48",
+            "on-secondary-fixed": "#2e1223",
+            "primary-fixed-dim": "#da93b7",
+            "surface-bright": "#4e2e4d",
+            "on-tertiary-container": "#85c573",
+            "tertiary-container": "#16520e",
+            "surface-container-high": "#3d1f3d"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1.25rem",
+            "space-xl": "2.5rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem",
+            "margin": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "headline-md": [
+              "Gloock"
+            ],
+            "display-lg": [
+              "Gloock"
+            ],
+            "label-sm": [
+              "Figtree"
+            ],
+            "body-lg": [
+              "Figtree"
+            ],
+            "label-lg": [
+              "Figtree"
+            ],
+            "title-lg": [
+              "Figtree"
+            ],
+            "title-md": [
+              "Figtree"
+            ],
+            "display-lg-mobile": [
+              "Gloock"
+            ],
+            "headline-lg": [
+              "Gloock"
+            ],
+            "headline-lg-mobile": [
+              "Gloock"
+            ],
+            "headline-sm": [
+              "Gloock"
+            ],
+            "body-md": [
+              "Figtree"
+            ]
+          },
+          "fontSize": {
+            "headline-md": [
+              "24px",
+              {
+                "lineHeight": "32px",
+                "fontWeight": "400"
+              }
+            ],
+            "display-lg": [
+              "48px",
+              {
+                "lineHeight": "56px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "400"
+              }
+            ],
+            "label-sm": [
+              "12px",
+              {
+                "lineHeight": "16px",
+                "letterSpacing": "0.03em",
+                "fontWeight": "500"
+              }
+            ],
+            "body-lg": [
+              "16px",
+              {
+                "lineHeight": "24px",
+                "fontWeight": "400"
+              }
+            ],
+            "label-lg": [
+              "14px",
+              {
+                "lineHeight": "20px",
+                "letterSpacing": "0.02em",
+                "fontWeight": "600"
+              }
+            ],
+            "title-lg": [
+              "18px",
+              {
+                "lineHeight": "26px",
+                "fontWeight": "600"
+              }
+            ],
+            "title-md": [
+              "16px",
+              {
+                "lineHeight": "24px",
+                "fontWeight": "600"
+              }
+            ],
+            "display-lg-mobile": [
+              "32px",
+              {
+                "lineHeight": "40px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-lg": [
+              "36px",
+              {
+                "lineHeight": "44px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-lg-mobile": [
+              "28px",
+              {
+                "lineHeight": "34px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-sm": [
+              "20px",
+              {
+                "lineHeight": "28px",
+                "fontWeight": "400"
+              }
+            ],
+            "body-md": [
+              "14px",
+              {
+                "lineHeight": "20px",
+                "fontWeight": "400"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-surface-container-high text-on-surface font-body-lg text-body-lg antialiased pb-24 md:pb-0 selection:bg-primary-container selection:text-primary-fixed">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 w-full bg-surface-container-high/95 backdrop-blur-md">
+<div class="max-w-[1200px] mx-auto flex justify-between items-center w-full px-space-md py-space-sm">
+<button aria-label="Abrir menú" class="md:hidden p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-bright hover:text-on-surface active:scale-95 transition-all duration-200" id="menu-toggle">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<a class="font-headline-md text-headline-md text-on-surface tracking-tight font-bold" href="#inicio">Wepyr</a>
+<!-- Desktop Navigation -->
+<nav class="hidden md:flex items-center gap-space-lg">
+<a class="text-primary font-label-lg text-label-lg transition-colors duration-200" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant hover:text-primary font-label-lg text-label-lg transition-colors duration-200" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant hover:text-primary font-label-lg text-label-lg transition-colors duration-200" href="#proceso">Proceso</a>
+<a class="text-on-surface-variant hover:text-primary font-label-lg text-label-lg transition-colors duration-200" href="#opiniones">Opiniones</a>
+<a class="text-on-surface-variant hover:text-primary font-label-lg text-label-lg transition-colors duration-200" href="#preguntas">Preguntas</a>
+</nav>
+<a aria-label="Agendar valoración" class="p-space-sm rounded-lg text-primary hover:bg-surface-bright active:scale-95 transition-all duration-200 flex items-center gap-space-xs" href="#contacto">
+<span class="material-symbols-outlined">event_available</span>
+<span class="hidden md:inline font-label-lg text-label-lg">Agendar</span>
+</a>
+</div>
+<!-- Mobile Drawer Menu -->
+<div class="hidden md:hidden bg-surface-container px-space-md py-space-lg space-y-space-md" id="mobile-drawer">
+<a class="block font-title-md text-title-md text-primary" href="#inicio">Inicio</a>
+<a class="block font-title-md text-title-md text-on-surface-variant hover:text-primary" href="#servicios">Servicios</a>
+<a class="block font-title-md text-title-md text-on-surface-variant hover:text-primary" href="#proceso">Cómo funciona</a>
+<a class="block font-title-md text-title-md text-on-surface-variant hover:text-primary" href="#beneficios">Por qué Wepyr</a>
+<a class="block font-title-md text-title-md text-on-surface-variant hover:text-primary" href="#opiniones">Opiniones</a>
+<a class="block font-title-md text-title-md text-on-surface-variant hover:text-primary" href="#preguntas">Preguntas frecuentes</a>
+<a class="block font-title-md text-title-md text-on-surface-variant hover:text-primary" href="#contacto">Contacto</a>
+</div>
+</header>
+<main>
+<!-- 1. HERO (AIDA: Atención) -->
+<section class="bg-surface-container-high pt-space-lg pb-space-xl px-space-md md:py-space-xl" id="inicio">
+<div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-12 gap-space-xl items-center">
+<div class="md:col-span-7 space-y-space-lg text-center md:text-left">
+<div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-primary-container/40 border border-secondary/25 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>Estética Especializada • Colombia</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface">
+            Tu piel más luminosa, firme y descansada desde la primera sesión
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mx-auto md:mx-0">
+            Protocolos faciales y corporales personalizados en cabina privada, diseñados para devolverle vitalidad real a tu rostro y bienestar a tu cuerpo sin procedimientos invasivos.
+          </p>
+<div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-space-md pt-space-xs">
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-space-sm bg-primary-container hover:bg-inverse-primary text-primary-fixed font-label-lg text-label-lg px-space-lg py-space-md rounded-lg active:scale-95 transition-all duration-200 shadow-lg" href="https://wa.me/573184606352" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined">chat</span>
+<span>Agendar por WhatsApp</span>
+</a>
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-space-sm border border-secondary/40 hover:bg-secondary/10 text-secondary font-label-lg text-label-lg px-space-lg py-space-md rounded-lg active:scale-95 transition-all duration-200" href="#servicios">
+<span>Ver tratamientos</span>
+<span class="material-symbols-outlined">arrow_downward</span>
+</a>
+</div>
+</div>
+<div class="md:col-span-5 flex justify-center">
+<div class="relative w-72 sm:w-80 md:w-96 aspect-[3/4]">
+<div class="absolute -inset-3 rounded-full bg-primary-container/40 blur-2xl"></div>
+<div class="relative w-full h-full rounded-full overflow-hidden border-2 border-secondary/30 shadow-2xl">
+<img alt="Especialista en estética facial atendiendo a paciente en cabina privada de Wepyr" class="w-full h-full object-cover" src="img/13e20b278b5a.jpg"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. PROBLEMA (AIDA: Interés) -->
+<section class="bg-surface-container py-space-xl px-space-md" id="problema">
+<div class="max-w-3xl mx-auto text-center space-y-space-md">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">¿Te sientes identificada?</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          El estrés diario se nota en tu piel antes que en ningún otro lugar
+        </h2>
+<div class="space-y-space-md font-body-lg text-body-lg text-on-surface-variant">
+<p>
+            ¿Sientes que tu rostro luce apagado, con poros obstruidos o líneas de tensión por el ritmo de la semana, sin importar cuántas cremas apliques en casa?
+          </p>
+<p>
+            Muchas personas pierden tiempo y dinero en tratamientos genéricos que no respetan las necesidades reales de su piel ni les ofrecen un espacio tranquilo para desconectarse. En Wepyr escuchamos tu piel primero para que cada minuto en cabina se traduzca en resultados visibles.
+          </p>
+</div>
+</div>
+</section>
+<!-- 3. SERVICIOS (AIDA: Deseo) -->
+<section class="bg-surface-container-high py-space-xl px-space-md" id="servicios">
+<div class="max-w-[1200px] mx-auto space-y-space-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<div class="lg:col-span-5">
+<div class="rounded-xl overflow-hidden border border-secondary/20 aspect-[3/4] max-h-[460px] w-full mx-auto">
+<img alt="Tratamiento facial hidratante y renovador en Wepyr" class="w-full h-full object-cover" src="img/0dfebdcbf4cc.jpg"/>
+</div>
+</div>
+<div class="lg:col-span-7 space-y-space-lg">
+<div class="space-y-space-sm">
+<span class="font-label-sm text-label-sm text-primary">Tratamientos Especializados</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+                Cuidado facial y corporal diseñado para resultados reales
+              </h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<!-- Card 1 -->
+<article class="bg-surface-container-highest/60 border border-secondary/20 rounded-xl p-space-lg space-y-space-sm">
+<div class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center text-primary-fixed">
+<span class="material-symbols-outlined">face_retouching_natural</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Limpieza Facial Profunda</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                  Desobstruye poros, retira impurezas y oxigena tu rostro para una textura suave, uniforme y libre de brillo excesivo.
+                </p>
+</article>
+<!-- Card 2 -->
+<article class="bg-surface-container-highest/60 border border-secondary/20 rounded-xl p-space-lg space-y-space-sm">
+<div class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center text-primary-fixed">
+<span class="material-symbols-outlined">auto_awesome</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Bioestimulación y Luminosidad</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                  Activa la hidratación profunda y mejora la firmeza del tejido para devolverle el glow natural a la piel cansada.
+                </p>
+</article>
+<!-- Card 3 -->
+<article class="bg-surface-container-highest/60 border border-secondary/20 rounded-xl p-space-lg space-y-space-sm">
+<div class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center text-primary-fixed">
+<span class="material-symbols-outlined">spa</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Drenaje Linfático Manual</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                  Reduce la retención de líquidos, alivia la pesadez corporal y desinflama suavemente con maniobras especializadas.
+                </p>
+</article>
+<!-- Card 4 -->
+<article class="bg-surface-container-highest/60 border border-secondary/20 rounded-xl p-space-lg space-y-space-sm">
+<div class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center text-primary-fixed">
+<span class="material-symbols-outlined">self_improvement</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Moldeo Corporal No Invasivo</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                  Define tu silueta y mejora la apariencia de la piel sin cirugías ni tiempos de incapacidad, adaptado a tus objetivos.
+                </p>
+</article>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. PROCESO (3 pasos) -->
+<section class="bg-surface-container py-space-xl px-space-md" id="proceso">
+<div class="max-w-[1200px] mx-auto space-y-space-xl">
+<div class="text-center max-w-2xl mx-auto space-y-space-sm">
+<span class="font-label-sm text-label-sm text-primary">Tu experiencia paso a paso</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Cómo funciona tu visita en Wepyr
+          </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<div class="bg-surface-container-high border border-secondary/20 rounded-xl p-space-lg space-y-space-sm">
+<span class="font-headline-lg text-headline-lg text-primary">01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración personalizada</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Analizamos el estado actual de tu piel o zona a tratar y escuchamos tus objetivos antes de iniciar cualquier sesión.
+            </p>
+</div>
+<div class="bg-surface-container-high border border-secondary/20 rounded-xl p-space-lg space-y-space-sm">
+<span class="font-headline-lg text-headline-lg text-primary">02</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Protocolo a tu medida</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Aplicamos técnicas y activos seleccionados específicamente para tu tipo de piel en un ambiente sereno y privado.
+            </p>
+</div>
+<div class="bg-surface-container-high border border-secondary/20 rounded-xl p-space-lg space-y-space-sm">
+<span class="font-headline-lg text-headline-lg text-primary">03</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Seguimiento por WhatsApp</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Te acompañamos después de tu cita con recomendaciones claras de cuidado en casa para prolongar tus resultados.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. BENEFICIOS -->
+<section class="bg-surface-container-high py-space-xl px-space-md" id="beneficios">
+<div class="max-w-[1200px] mx-auto space-y-space-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<div class="lg:col-span-7 space-y-space-lg order-2 lg:order-1">
+<div class="space-y-space-sm">
+<span class="font-label-sm text-label-sm text-primary">La diferencia Wepyr</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+                Un refugio de calma, rigor estético y atención cercana
+              </h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex items-start gap-space-md">
+<span class="material-symbols-outlined text-primary mt-1">person</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Atención 1 a 1 sin afanes</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Cabina privada reservada exclusivamente para ti durante toda tu sesión.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<span class="material-symbols-outlined text-primary mt-1">verified_user</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Protocolos seguros</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Productos dermatológicamente respaldados e higiene estricta en cada paso.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<span class="material-symbols-outlined text-primary mt-1">tune</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Sin paquetes genéricos</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Recomendamos únicamente lo que tu piel necesita en este momento.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<span class="material-symbols-outlined text-primary mt-1">schedule</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Agenda ágil</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Confirmación rápida y directa por WhatsApp en el horario que mejor te convenga.</p>
+</div>
+</div>
+</div>
+<!-- Franja de métricas -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md bg-surface-container border border-secondary/20 rounded-xl p-space-md">
+<div>
+<p class="font-label-sm text-label-sm text-secondary">Atención</p>
+<p class="font-title-md text-title-md text-on-surface">Personalizada 1 a 1</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-secondary">Horario</p>
+<p class="font-title-md text-title-md text-on-surface">Lun - Sáb 8:00 AM - 7:00 PM</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-secondary">Ubicación</p>
+<p class="font-title-md text-title-md text-on-surface">Colombia</p>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 order-1 lg:order-2">
+<div class="rounded-xl overflow-hidden border border-secondary/20 aspect-[3/4] max-h-[460px] w-full mx-auto">
+<img alt="Cabina privada y sala de descanso de Wepyr en Colombia" class="w-full h-full object-cover" src="img/f324a0cb7534.jpg"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. OPINIONES -->
+<section class="bg-surface-container py-space-xl px-space-md" id="opiniones">
+<div class="max-w-[1200px] mx-auto space-y-space-lg">
+<div class="text-center space-y-space-xs">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Lo que dicen nuestras pacientes
+          </h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant">
+            Ejemplo: aquí van sus reseñas reales de Google
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<article class="bg-surface-container-high border border-secondary/20 rounded-xl p-space-lg space-y-space-md">
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              "El ambiente es súper tranquilo y la limpieza facial me dejó la piel suave sin irritación. Se toman el tiempo de explicarte cada paso."
+            </p>
+<p class="font-title-md text-title-md text-on-surface">Camila R.</p>
+</article>
+<article class="bg-surface-container-high border border-secondary/20 rounded-xl p-space-lg space-y-space-md">
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              "Me encantó el drenaje linfático. Salí sintiéndome mucho más liviana y descansada. Excelente atención desde que escribes por WhatsApp."
+            </p>
+<p class="font-title-md text-title-md text-on-surface">Valentina M.</p>
+</article>
+<article class="bg-surface-container-high border border-secondary/20 rounded-xl p-space-lg space-y-space-md">
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              "Por fin un lugar donde no te presionan para comprar cosas que no necesitas. La valoración fue muy honesta y mi piel cambió muchísimo."
+            </p>
+<p class="font-title-md text-title-md text-on-surface">Laura G.</p>
+</article>
+</div>
+</div>
+</section>
+<!-- 7. PREGUNTAS FRECUENTES -->
+<section class="bg-surface-container-high py-space-xl px-space-md" id="preguntas">
+<div class="max-w-3xl mx-auto space-y-space-lg">
+<div class="text-center space-y-space-sm">
+<span class="font-label-sm text-label-sm text-primary">Resolvemos tus dudas</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Preguntas frecuentes
+          </h2>
+</div>
+<div class="space-y-space-sm" id="faq-accordion">
+<!-- FAQ 1 -->
+<div class="bg-surface-container border border-secondary/20 rounded-xl overflow-hidden">
+<button class="faq-btn w-full flex justify-between items-center p-space-md text-left font-title-md text-title-md text-on-surface" type="button">
+<span>¿Cuál es el precio de los tratamientos y la valoración?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden px-space-md pb-space-md font-body-md text-body-md text-on-surface-variant">
+              El valor depende del protocolo ideal para tu piel. En tu valoración inicial revisamos tus necesidades y te entregamos un presupuesto claro y sin sorpresas antes de iniciar.
+            </div>
+</div>
+<!-- FAQ 2 -->
+<div class="bg-surface-container border border-secondary/20 rounded-xl overflow-hidden">
+<button class="faq-btn w-full flex justify-between items-center p-space-md text-left font-title-md text-title-md text-on-surface" type="button">
+<span>¿Cuánto dura cada sesión?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden px-space-md pb-space-md font-body-md text-body-md text-on-surface-variant">
+              Las sesiones faciales y corporales tienen una duración aproximada de 50 a 75 minutos, incluyendo el tiempo de preparación y recomendaciones finales.
+            </div>
+</div>
+<!-- FAQ 3 -->
+<div class="bg-surface-container border border-secondary/20 rounded-xl overflow-hidden">
+<button class="faq-btn w-full flex justify-between items-center p-space-md text-left font-title-md text-title-md text-on-surface" type="button">
+<span>¿Dónde están ubicados y cómo agendo mi cita?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden px-space-md pb-space-md font-body-md text-body-md text-on-surface-variant">
+              Atendemos en Colombia con cita previa de lunes a sábado de 8:00 AM a 7:00 PM. Puedes agendar directamente por WhatsApp o dejando tus datos en el formulario inferior.
+            </div>
+</div>
+<!-- FAQ 4 -->
+<div class="bg-surface-container border border-secondary/20 rounded-xl overflow-hidden">
+<button class="faq-btn w-full flex justify-between items-center p-space-md text-left font-title-md text-title-md text-on-surface" type="button">
+<span>¿Qué formas de pago aceptan?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden px-space-md pb-space-md font-body-md text-body-md text-on-surface-variant">
+              Aceptamos transferencias bancarias (Nequi, Daviplata, Bancolombia), tarjetas débito/crédito y efectivo en cabina.
+            </div>
+</div>
+</div>
+<!-- Bloque destacado -->
+<div class="bg-primary-container/30 border border-secondary/30 rounded-xl p-space-lg text-center space-y-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-primary-fixed">Valoración sin compromiso</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Agenda tu espacio, conoce nuestras instalaciones y recibe una orientación profesional honesta para tu piel.
+          </p>
+</div>
+</div>
+</section>
+<!-- 8. CONTACTO (AIDA: Acción) -->
+<section class="bg-surface-container py-space-xl px-space-md" id="contacto">
+<div class="max-w-xl mx-auto bg-surface-container-high border border-secondary/25 rounded-xl p-space-lg md:p-space-xl space-y-space-lg">
+<div class="text-center space-y-space-xs">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Reserva tu valoración en Wepyr
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Déjanos tus datos y te escribiremos por WhatsApp para confirmar tu horario.
+          </p>
+</div>
+<form class="space-y-space-md" id="contact-form">
+<div>
+<label class="block font-label-lg text-label-lg text-secondary mb-space-xs" for="nombre">Nombre</label>
+<input class="w-full bg-surface-container-lowest border border-secondary/25 rounded-lg px-space-md py-space-sm text-on-surface placeholder-secondary/60 focus:border-secondary focus:ring-0" id="nombre" name="nombre" placeholder="Tu nombre completo" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-secondary mb-space-xs" for="whatsapp">WhatsApp</label>
+<input class="w-full bg-surface-container-lowest border border-secondary/25 rounded-lg px-space-md py-space-sm text-on-surface placeholder-secondary/60 focus:border-secondary focus:ring-0" id="whatsapp" name="whatsapp" placeholder="Ej: 318 460 6352" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-secondary mb-space-xs" for="interes">¿Qué te interesa?</label>
+<select class="w-full bg-surface-container-lowest border border-secondary/25 rounded-lg px-space-md py-space-sm text-on-surface focus:border-secondary focus:ring-0" id="interes" name="interes">
+<option value="Limpieza Facial Profunda">Limpieza Facial Profunda</option>
+<option value="Bioestimulación y Luminosidad">Bioestimulación y Luminosidad</option>
+<option value="Drenaje Linfático Manual">Drenaje Linfático Manual</option>
+<option value="Moldeo Corporal No Invasivo">Moldeo Corporal No Invasivo</option>
+<option value="Valoración general">Valoración general</option>
+</select>
+</div>
+<button class="w-full bg-primary-container hover:bg-inverse-primary text-primary-fixed font-label-lg text-label-lg py-space-md rounded-lg active:scale-95 transition-all duration-200" type="submit">
+            Quiero mi valoración
+          </button>
+<div class="hidden text-center font-body-md text-body-md text-tertiary p-space-sm rounded-lg bg-tertiary-container/40" id="form-feedback">
+            ¡Gracias! Redirigiendo a WhatsApp para confirmar tu cita...
+          </div>
+</form>
+<div class="text-center space-y-space-sm pt-space-xs">
+<p class="font-label-sm text-label-sm text-on-surface-variant">¿Prefieres escribirnos de una vez?</p>
+<a class="w-full inline-flex items-center justify-center gap-space-sm border border-secondary/40 hover:bg-secondary/10 text-secondary font-label-lg text-label-lg py-space-sm rounded-lg active:scale-95 transition-all duration-200" href="https://wa.me/573184606352" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined">chat</span>
+<span>Escribir directo por WhatsApp</span>
+</a>
+<p class="font-label-sm text-label-sm text-on-surface-variant/80">
+            Tus datos están protegidos y solo se usarán para coordinar tu cita en Wepyr.
+          </p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest w-full px-space-md py-space-xl">
+<div class="max-w-[1200px] mx-auto flex flex-col items-center text-center gap-space-md">
+<p class="font-headline-md text-headline-md text-on-surface">Wepyr</p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Colombia • Lun - Sáb 8:00 AM - 7:00 PM
+      </p>
+<div class="flex flex-wrap justify-center gap-space-md font-body-md text-body-md text-on-surface-variant">
+<a class="hover:text-primary transition-colors duration-200" href="#servicios">Tratamientos</a>
+<a class="hover:text-primary transition-colors duration-200" href="#beneficios">Nosotros</a>
+<a class="hover:text-primary transition-colors duration-200" href="#contacto">Política de Privacidad</a>
+<a class="hover:text-primary transition-colors duration-200" href="#contacto">Términos y Condiciones</a>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant/70">
+        © 2025 Wepyr Centro de Estética. Todos los derechos reservados.
+      </p>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Fixed) -->
+<nav class="fixed bottom-0 left-0 right-0 w-full z-50 md:hidden bg-surface-container rounded-t-xl shadow-lg flex justify-around items-center px-space-sm py-space-sm">
+<a class="flex flex-col items-center justify-center bg-primary-container text-primary rounded-lg px-space-md py-space-xs active:scale-95 transition-all duration-200" href="#inicio">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-highest hover:text-on-surface rounded-lg px-space-md py-space-xs active:scale-95 transition-all duration-200" href="#servicios">
+<span class="material-symbols-outlined">spa</span>
+<span class="font-label-sm text-label-sm">Servicios</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-highest hover:text-on-surface rounded-lg px-space-md py-space-xs active:scale-95 transition-all duration-200" href="#opiniones">
+<span class="material-symbols-outlined">star</span>
+<span class="font-label-sm text-label-sm">Opiniones</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-tertiary-container text-tertiary rounded-lg px-space-md py-space-xs active:scale-95 transition-all duration-200" href="https://wa.me/573184606352" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined">chat</span>
+<span class="font-label-sm text-label-sm">WhatsApp</span>
+</a>
+</nav>
+<script>
+    // Mobile drawer toggle
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    menuToggle.addEventListener('click', () => {
+      mobileDrawer.classList.toggle('hidden');
+    });
+    mobileDrawer.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileDrawer.classList.add('hidden'));
+    });
+
+    // FAQ Accordion
+    document.querySelectorAll('.faq-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const content = btn.nextElementSibling;
+        const icon = btn.querySelector('.material-symbols-outlined');
+        content.classList.toggle('hidden');
+        icon.classList.toggle('rotate-180');
+      });
+    });
+
+    // Contact Form -> WhatsApp redirect
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const whatsapp = document.getElementById('whatsapp').value.trim();
+      const interes = document.getElementById('interes').value;
+      const feedback = document.getElementById('form-feedback');
+      feedback.classList.remove('hidden');
+
+      const msg = encodeURIComponent(`Hola Wepyr, soy ${nombre} (${whatsapp}). Me interesa agendar una valoración para: ${interes}.`);
+      setTimeout(() => {
+        window.open(`https://wa.me/573184606352?text=${msg}`, '_blank');
+      }, 600);
+    });
+  </script>
+</body></html>

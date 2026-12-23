@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es-CO"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ETNIA Skin Clinic | Spa &amp; Clínica de Piel en Colombia</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-low": "#f2f4f7",
+            "secondary-fixed-dim": "#afcbd8",
+            "surface-variant": "#e0e3e6",
+            "surface-dim": "#d8dadd",
+            "on-tertiary": "#ffffff",
+            "secondary-fixed": "#cbe7f5",
+            "on-tertiary-fixed-variant": "#6f3800",
+            "on-error": "#ffffff",
+            "on-background": "#191c1e",
+            "inverse-primary": "#a2c9ff",
+            "on-surface": "#191c1e",
+            "surface-container-lowest": "#ffffff",
+            "primary-container": "#0077ce",
+            "on-primary": "#ffffff",
+            "tertiary-container": "#b35e00",
+            "on-primary-fixed": "#001c38",
+            "error": "#ba1a1a",
+            "on-primary-fixed-variant": "#004881",
+            "outline-variant": "#c0c7d4",
+            "secondary-container": "#cbe7f5",
+            "inverse-on-surface": "#eff1f4",
+            "tertiary": "#8f4a00",
+            "on-secondary-fixed-variant": "#304a55",
+            "surface-container": "#eceef1",
+            "surface-bright": "#f7f9fc",
+            "on-secondary": "#ffffff",
+            "on-tertiary-container": "#fffbff",
+            "primary-fixed-dim": "#a2c9ff",
+            "error-container": "#ffdad6",
+            "on-secondary-fixed": "#021f29",
+            "on-surface-variant": "#404752",
+            "inverse-surface": "#2d3133",
+            "surface-tint": "#0060a8",
+            "primary": "#1e88e5",
+            "on-tertiary-fixed": "#2f1400",
+            "surface": "#f7f9fc",
+            "surface-container-high": "#e6e8eb",
+            "secondary": "#48626e",
+            "on-primary-container": "#fdfcff",
+            "on-error-container": "#93000a",
+            "background": "#f7f9fc",
+            "on-secondary-container": "#4e6874",
+            "primary-fixed": "#d3e4ff",
+            "tertiary-fixed": "#ffdcc4",
+            "outline": "#707783",
+            "surface-container-highest": "#e0e3e6",
+            "tertiary-fixed-dim": "#ffb780"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "space-xl": "2.5rem",
+            "space-md": "1rem",
+            "space-lg": "1.5rem",
+            "space-sm": "0.5rem",
+            "margin": "1.25rem",
+            "gutter": "1rem"
+          },
+          "fontFamily": {
+            "label-lg": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "headline-lg": ["Playfair Display"],
+            "title-md": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Playfair Display"],
+            "headline-md": ["Playfair Display"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "title-lg": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "body-md": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-sm": ["Playfair Display"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "display-lg": ["Playfair Display"]
+          },
+          "fontSize": {
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.03em", "fontWeight": "600" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "letterSpacing": "-0.005em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .shadow-ambient {
+      box-shadow: 0 10px 28px -6px rgba(84, 110, 122, 0.08);
+    }
+    details summary::-webkit-details-marker {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 flex justify-between items-center w-full px-5 py-3 bg-surface-container-lowest shadow-sm">
+<a class="flex items-center gap-2.5" href="#inicio">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="spa">spa</span>
+<span class="text-headline-sm font-headline-sm font-bold tracking-tight text-on-surface">ETNIA Skin Clinic</span>
+</a>
+<!-- Desktop Navigation -->
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-primary font-label-lg text-label-lg transition-colors" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant hover:text-primary font-label-lg text-label-lg transition-colors" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant hover:text-primary font-label-lg text-label-lg transition-colors" href="#opiniones">Opiniones</a>
+<a class="bg-primary text-on-primary font-label-lg text-label-lg px-4 py-2 rounded-lg active:scale-95 transition-all duration-200" href="#contacto">Reservar</a>
+</nav>
+<!-- Mobile Action -->
+<a class="md:hidden text-primary font-label-lg text-label-lg px-3 py-1.5 rounded-lg hover:bg-surface-container-low active:scale-95 transition-all duration-200" href="#contacto">Reservar</a>
+</header>
+<main class="max-w-5xl mx-auto">
+<!-- 1. INICIO (ATENCIÓN) -->
+<section class="px-5 pt-6 pb-10 md:py-12" id="inicio">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+<div class="md:col-span-6 space-y-5">
+<div class="inline-flex items-center gap-2 bg-secondary-container text-on-secondary-container px-3.5 py-1.5 rounded-full">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-md text-label-md">Spa &amp; Clínica de Piel • Colombia</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface">
+            Piel luminosa, equilibrada y libre de tensión desde tu primera visita
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+            Protocolos faciales y corporales personalizados en cabina privada, sin afanes ni procedimientos invasivos.
+          </p>
+<div class="flex flex-col sm:flex-row gap-3 pt-2">
+<a class="w-full sm:w-auto min-h-[48px] bg-primary text-on-primary font-label-lg text-label-lg px-6 py-3.5 rounded-lg flex items-center justify-center gap-2 shadow-ambient active:scale-95 transition-all duration-200" href="https://wa.me/573017730077" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-xl" data-icon="chat">chat</span>
+<span>Agendar por WhatsApp</span>
+</a>
+<a class="w-full sm:w-auto min-h-[48px] bg-secondary-container text-primary font-label-lg text-label-lg px-6 py-3.5 rounded-lg flex items-center justify-center gap-2 active:scale-95 transition-all duration-200" href="#servicios">
+<span>Ver tratamientos</span>
+<span class="material-symbols-outlined text-xl" data-icon="arrow_downward">arrow_downward</span>
+</a>
+</div>
+</div>
+<div class="md:col-span-6">
+<div class="relative rounded-2xl overflow-hidden shadow-ambient bg-surface-container-lowest">
+<img alt="Especialista atendiendo a paciente en cabina privada de ETNIA Skin Clinic" class="w-full aspect-[9/16] md:aspect-[4/5] object-cover" src="img/8ac2832b237c.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. PROBLEMA (INTERÉS) -->
+<section class="px-5 py-8" id="problema">
+<div class="bg-surface-container-lowest rounded-2xl p-6 md:p-8 shadow-ambient border border-outline-variant/30">
+<div class="max-w-2xl mx-auto text-center space-y-3">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="self_improvement">self_improvement</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Tu piel refleja el ritmo de tus días</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+            El estrés diario, el sol y la falta de descanso apagan la piel y acumulan tensión en rostro, cuello y espalda. En ETNIA Skin Clinic escuchamos tu piel antes de iniciar cualquier protocolo para darte calma profunda y resultados reales.
+          </p>
+</div>
+</div>
+</section>
+<!-- 3. SERVICIOS (INTERÉS) -->
+<section class="px-5 py-10 space-y-6" id="servicios">
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-primary">Protocolos Especializados</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Tratamientos diseñados para tu bienestar
+        </h2>
+</div>
+<div class="rounded-2xl overflow-hidden shadow-ambient bg-surface-container-lowest">
+<img alt="Tratamiento facial hidratante y renovador en ETNIA Skin Clinic" class="w-full aspect-[9/16] md:aspect-[16/9] object-cover" src="img/39b63b9783a4.jpg"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<!-- Servicio 1 -->
+<article class="bg-surface-container-lowest rounded-2xl p-6 shadow-ambient border border-outline-variant/25 flex flex-col gap-3">
+<div class="w-11 h-11 rounded-xl bg-secondary-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="face_retouching_natural">face_retouching_natural</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Limpieza Facial Profunda</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Oxigena los poros, retira impurezas acumuladas y devuelve la suavidad natural sin irritar tu piel.
+          </p>
+</article>
+<!-- Servicio 2 -->
+<article class="bg-surface-container-lowest rounded-2xl p-6 shadow-ambient border border-outline-variant/25 flex flex-col gap-3">
+<div class="w-11 h-11 rounded-xl bg-secondary-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="water_drop">water_drop</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Hidratación y Luminosidad Celular</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Nutre en profundidad con activos dermatológicos y unifica el tono para un aspecto fresco y descansado.
+          </p>
+</article>
+<!-- Servicio 3 -->
+<article class="bg-surface-container-lowest rounded-2xl p-6 shadow-ambient border border-outline-variant/25 flex flex-col gap-3">
+<div class="w-11 h-11 rounded-xl bg-secondary-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="spa">spa</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Masaje Terapéutico Descontracturante</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Libera nudos musculares en espalda, cuello y hombros, devolviendo movilidad y descanso inmediato.
+          </p>
+</article>
+<!-- Servicio 4 -->
+<article class="bg-surface-container-lowest rounded-2xl p-6 shadow-ambient border border-outline-variant/25 flex flex-col gap-3">
+<div class="w-11 h-11 rounded-xl bg-secondary-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="air">air</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Drenaje Linfático Manual</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Reduce la retención de líquidos, desinflama tejidos y alivia la sensación de pesadez corporal.
+          </p>
+</article>
+</div>
+</section>
+<!-- 4. PROCESO (INTERÉS) -->
+<section class="px-5 py-10 space-y-6" id="proceso">
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-primary">Tu Experiencia</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Cómo funciona tu visita
+        </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div class="bg-surface-container-lowest rounded-2xl p-6 shadow-ambient border border-outline-variant/25 space-y-2">
+<span class="font-headline-md text-headline-md text-primary">01</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">Valoración personalizada</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Analizamos tu piel, tu nivel de tensión muscular y tus objetivos antes de empezar.
+          </p>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-6 shadow-ambient border border-outline-variant/25 space-y-2">
+<span class="font-headline-md text-headline-md text-primary">02</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">Protocolo a tu medida</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Sesión en cabina privada con activos dermatológicos seleccionados para tus necesidades.
+          </p>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-6 shadow-ambient border border-outline-variant/25 space-y-2">
+<span class="font-headline-md text-headline-md text-primary">03</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">Seguimiento cercano</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Pautas claras para cuidar tu piel en casa y acompañamiento directo por WhatsApp.
+          </p>
+</div>
+</div>
+</section>
+<!-- 5. BENEFICIOS (DESEO) -->
+<section class="px-5 py-10 space-y-6" id="beneficios">
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-primary">Diferenciales</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Por qué elegir ETNIA Skin Clinic
+        </h2>
+</div>
+<div class="rounded-2xl overflow-hidden shadow-ambient bg-surface-container-lowest">
+<img alt="Recepción y sala de descanso serena de ETNIA Skin Clinic" class="w-full aspect-[9/16] md:aspect-[16/9] object-cover" src="img/0b793fdabb47.jpg"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="bg-surface-container-lowest rounded-2xl p-5 shadow-ambient flex items-start gap-3.5">
+<span class="material-symbols-outlined text-primary text-2xl shrink-0" data-icon="person_check">person_check</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Atención 1 a 1 sin afanes</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Tu cita tiene el tiempo necesario para escucharte y atenderte con calma.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-5 shadow-ambient flex items-start gap-3.5">
+<span class="material-symbols-outlined text-primary text-2xl shrink-0" data-icon="door_front">door_front</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Cabinas privadas y serenas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Espacios silenciosos, limpios y pensados para desconectarte del ruido.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-5 shadow-ambient flex items-start gap-3.5">
+<span class="material-symbols-outlined text-primary text-2xl shrink-0" data-icon="science">science</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Insumos dermatológicos seleccionados</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Fórmulas seguras y respetuosas con la barrera natural de tu piel.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-5 shadow-ambient flex items-start gap-3.5">
+<span class="material-symbols-outlined text-primary text-2xl shrink-0" data-icon="support_agent">support_agent</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Acompañamiento directo por WhatsApp</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Resolvemos tus dudas antes y después de cada sesión.</p>
+</div>
+</div>
+</div>
+<!-- Franja de métricas -->
+<div class="bg-secondary-container rounded-2xl p-5 grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
+<div>
+<p class="font-label-md text-label-md text-on-secondary-container">Atención</p>
+<p class="font-title-md text-title-md text-on-surface mt-0.5">Personalizada 1 a 1</p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-secondary-container">Horario</p>
+<p class="font-title-md text-title-md text-on-surface mt-0.5">Lun–Sáb 8:00 a.m. – 7:00 p.m.</p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-secondary-container">Ubicación</p>
+<p class="font-title-md text-title-md text-on-surface mt-0.5">Colombia</p>
+</div>
+</div>
+</section>
+<!-- 6. OPINIONES (DESEO/CONFIANZA) -->
+<section class="px-5 py-10 space-y-6" id="opiniones">
+<div class="space-y-1.5">
+<span class="font-label-md text-label-md text-primary">Pacientes Reales</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Lo que dicen quienes nos visitan
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">
+          Ejemplo: aquí van sus reseñas reales de Google
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<article class="bg-surface-container-lowest rounded-2xl p-6 shadow-ambient border border-outline-variant/25 space-y-3">
+<div class="flex items-center gap-0.5 text-primary">
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            “Me hice la limpieza facial profunda y quedé encantada. No me maltrataron la piel para nada y salí con la cara súper luminosa y descansada.”
+          </p>
+<p class="font-title-md text-title-md text-on-surface">Camila Restrepo</p>
+</article>
+<article class="bg-surface-container-lowest rounded-2xl p-6 shadow-ambient border border-outline-variant/25 space-y-3">
+<div class="flex items-center gap-0.5 text-primary">
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            “El masaje descontracturante me salvó de un dolor de cuello que llevaba semanas. La cabina es muy tranquila y la atención es impecable.”
+          </p>
+<p class="font-title-md text-title-md text-on-surface">Andrés Felipe Gómez</p>
+</article>
+<article class="bg-surface-container-lowest rounded-2xl p-6 shadow-ambient border border-outline-variant/25 space-y-3">
+<div class="flex items-center gap-0.5 text-primary">
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            “Desde la valoración se nota el profesionalismo. Me explicaron qué necesitaba mi piel sin afanes y me dieron pautas muy fáciles para la casa.”
+          </p>
+<p class="font-title-md text-title-md text-on-surface">Laura Sofía Mejía</p>
+</article>
+</div>
+</section>
+<!-- 7. PREGUNTAS (CONFIANZA) -->
+<section class="px-5 py-10 space-y-6" id="preguntas">
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-primary">Resolvemos tus dudas</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Preguntas frecuentes
+        </h2>
+</div>
+<div class="space-y-3">
+<details class="group bg-surface-container-lowest rounded-2xl p-5 shadow-ambient border border-outline-variant/25">
+<summary class="flex justify-between items-center cursor-pointer list-none font-title-md text-title-md text-on-surface">
+<span>¿Cuál es el valor de la valoración y los tratamientos?</span>
+<span class="material-symbols-outlined text-primary transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-md text-body-md text-on-surface-variant mt-3">
+            Cada protocolo se ajusta a las necesidades de tu piel. Escríbenos por WhatsApp para enviarte nuestra lista actualizada de tarifas y ayudarte a elegir el ideal para ti.
+          </p>
+</details>
+<details class="group bg-surface-container-lowest rounded-2xl p-5 shadow-ambient border border-outline-variant/25">
+<summary class="flex justify-between items-center cursor-pointer list-none font-title-md text-title-md text-on-surface">
+<span>¿Cuánto dura cada sesión?</span>
+<span class="material-symbols-outlined text-primary transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-md text-body-md text-on-surface-variant mt-3">
+            Nuestras sesiones tienen una duración aproximada de 60 a 75 minutos, incluyendo la valoración inicial para trabajar con total calma y precisión.
+          </p>
+</details>
+<details class="group bg-surface-container-lowest rounded-2xl p-5 shadow-ambient border border-outline-variant/25">
+<summary class="flex justify-between items-center cursor-pointer list-none font-title-md text-title-md text-on-surface">
+<span>¿Dónde están ubicados y cómo agendo mi cita?</span>
+<span class="material-symbols-outlined text-primary transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-md text-body-md text-on-surface-variant mt-3">
+            Estamos en Colombia y atendemos con cita previa de lunes a sábado de 8:00 a.m. a 7:00 p.m. Puedes agendar directamente por WhatsApp o en el formulario de esta página.
+          </p>
+</details>
+<details class="group bg-surface-container-lowest rounded-2xl p-5 shadow-ambient border border-outline-variant/25">
+<summary class="flex justify-between items-center cursor-pointer list-none font-title-md text-title-md text-on-surface">
+<span>¿Qué formas de pago aceptan?</span>
+<span class="material-symbols-outlined text-primary transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-md text-body-md text-on-surface-variant mt-3">
+            Aceptamos transferencias bancarias (Bancolombia, Nequi, Daviplata), tarjetas débito y crédito, y pago en efectivo directamente en clínica.
+          </p>
+</details>
+</div>
+<!-- Bloque destacado -->
+<div class="bg-secondary-container rounded-2xl p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+<div class="space-y-1 text-center sm:text-left">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Valoración sin compromiso</h3>
+<p class="font-body-md text-body-md text-on-secondary-container">Cuéntanos qué buscas y te orientamos antes de agendar.</p>
+</div>
+<a class="w-full sm:w-auto min-h-[48px] bg-primary text-on-primary font-label-lg text-label-lg px-5 py-3 rounded-lg flex items-center justify-center gap-2 active:scale-95 transition-all duration-200 shrink-0" href="https://wa.me/573017730077" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-xl" data-icon="chat">chat</span>
+<span>Consultar por WhatsApp</span>
+</a>
+</div>
+</section>
+<!-- 8. CONTACTO (ACCIÓN) -->
+<section class="px-5 py-10" id="contacto">
+<div class="bg-surface-container-lowest rounded-2xl p-6 md:p-8 shadow-ambient border border-outline-variant/25 space-y-6">
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-primary">Agenda tu cita</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Solicita tu valoración personalizada
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Déjanos tus datos y te contactamos por WhatsApp para confirmar tu horario.
+          </p>
+</div>
+<form class="space-y-4" id="bookingForm">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="nombre">Nombre</label>
+<input class="w-full min-h-[48px] bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none" id="nombre" name="nombre" placeholder="Ej. Valentina Gómez" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="whatsapp">WhatsApp</label>
+<input class="w-full min-h-[48px] bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none" id="whatsapp" name="whatsapp" placeholder="Ej. 300 123 4567" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="tratamiento">¿Qué te interesa?</label>
+<select class="w-full min-h-[48px] bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none" id="tratamiento" name="tratamiento" required="">
+<option value="Limpieza Facial Profunda">Limpieza Facial Profunda</option>
+<option value="Hidratación y Luminosidad Celular">Hidratación y Luminosidad Celular</option>
+<option value="Masaje Terapéutico Descontracturante">Masaje Terapéutico Descontracturante</option>
+<option value="Drenaje Linfático Manual">Drenaje Linfático Manual</option>
+<option value="Valoración personalizada">No estoy segura/o, quiero valoración</option>
+</select>
+</div>
+<div class="flex flex-col sm:flex-row gap-3 pt-2">
+<button class="w-full sm:flex-1 min-h-[48px] bg-primary text-on-primary font-label-lg text-label-lg px-6 py-3.5 rounded-lg flex items-center justify-center gap-2 shadow-ambient active:scale-95 transition-all duration-200" type="submit">
+<span>Quiero mi valoración</span>
+</button>
+<a class="w-full sm:w-auto min-h-[48px] bg-secondary-container text-primary font-label-lg text-label-lg px-6 py-3.5 rounded-lg flex items-center justify-center gap-2 active:scale-95 transition-all duration-200" href="https://wa.me/573017730077" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-xl" data-icon="chat">chat</span>
+<span>WhatsApp directo</span>
+</a>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant pt-1">
+            Al enviar este formulario autorizas el tratamiento de tus datos personales conforme a la Ley 1581 de 2012 de protección de datos en Colombia, únicamente para gestionar tu cita y asesoría en ETNIA Skin Clinic.
+          </p>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full px-5 py-8 pb-24 md:pb-10 bg-surface-container-low flex flex-col items-center text-center gap-4">
+<span class="text-headline-sm font-headline-sm text-on-surface">ETNIA Skin Clinic</span>
+<nav class="flex flex-wrap justify-center gap-5">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#servicios">Tratamientos</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#beneficios">Especialistas</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#contacto">Agendar Cita</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="https://wa.me/573017730077" rel="noopener noreferrer" target="_blank">Contacto</a>
+</nav>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+      ETNIA Skin Clinic · Colombia · Lun–Sáb 8:00 a.m. – 7:00 p.m.
+    </p>
+</footer>
+<!-- Menú inferior fijo tipo app nativa (Móvil) -->
+<nav class="fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-slate-200 px-2 py-2 flex justify-around items-center md:hidden">
+<a class="flex flex-col items-center justify-center text-primary px-3 py-1" href="#inicio">
+<span class="material-symbols-outlined text-2xl" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm mt-0.5">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1" href="#servicios">
+<span class="material-symbols-outlined text-2xl" data-icon="spa">spa</span>
+<span class="font-label-sm text-label-sm mt-0.5">Servicios</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1" href="#opiniones">
+<span class="material-symbols-outlined text-2xl" data-icon="reviews">reviews</span>
+<span class="font-label-sm text-label-sm mt-0.5">Opiniones</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-green-600 text-white rounded-xl px-3 py-1.5 active:scale-95 transition-transform" href="https://wa.me/573017730077" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-2xl" data-icon="chat">chat</span>
+<span class="font-label-sm text-label-sm mt-0.5">WhatsApp</span>
+</a>
+</nav>
+<script>
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const whatsapp = document.getElementById('whatsapp').value.trim();
+      const tratamiento = document.getElementById('tratamiento').value;
+      const mensaje = `Hola ETNIA Skin Clinic, soy ${nombre} (WhatsApp: ${whatsapp}). Me interesa agendar una valoración para: ${tratamiento}.`;
+      const url = `https://wa.me/573017730077?text=${encodeURIComponent(mensaje)}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body></html>
